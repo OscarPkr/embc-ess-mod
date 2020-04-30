@@ -2,9 +2,8 @@ import { NgModule } from '@angular/core';
 import { Routes, RouterModule } from '@angular/router';
 import { SupplierSubmissionComponent } from './supplierSubmission.component';
 
-
 const routes: Routes = [
-    {path: '', component: SupplierSubmissionComponent}
+    {path: '', component: SupplierSubmissionComponent},
 ];
 
 @NgModule({
