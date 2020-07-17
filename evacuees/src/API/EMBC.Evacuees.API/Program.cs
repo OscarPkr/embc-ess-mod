@@ -32,48 +32,48 @@ namespace EMBC.Evacuees.API
         }
 
         public static IHostBuilder CreateHostBuilder(string[] args) =>
-      Host.CreateDefaultBuilder(args)
-          .UseSerilog((hostingContext, loggerConfiguration) =>
-          {
-              loggerConfiguration
-                 .ReadFrom.Configuration(hostingContext.Configuration)
-                 .Enrich.WithMachineName()
-                 .Enrich.WithProcessId()
-                 .Enrich.WithProcessName()
-                 .Enrich.FromLogContext()
-                 .Enrich.WithExceptionDetails()
-                 ;
+            Host.CreateDefaultBuilder(args)
+              .UseSerilog((hostingContext, loggerConfiguration) =>
+              {
+                  loggerConfiguration
+                     .ReadFrom.Configuration(hostingContext.Configuration)
+                     .Enrich.WithMachineName()
+                     .Enrich.WithProcessId()
+                     .Enrich.WithProcessName()
+                     .Enrich.FromLogContext()
+                     .Enrich.WithExceptionDetails()
+                     ;
 
-              if (hostingContext.HostingEnvironment.IsDevelopment())
-              {
-                  loggerConfiguration.WriteTo.Console();
-              }
-              else
-              {
-                  loggerConfiguration.WriteTo.Console(formatter: new RenderedCompactJsonFormatter());
-                  var splunkUrl = hostingContext.Configuration.GetValue("SPLUNK_URL", string.Empty);
-                  var splunkToken = hostingContext.Configuration.GetValue("SPLUNK_TOKEN", string.Empty);
-                  if (string.IsNullOrWhiteSpace(splunkToken) || string.IsNullOrWhiteSpace(splunkUrl))
+                  if (hostingContext.HostingEnvironment.IsDevelopment())
                   {
-                      Log.Warning($"Splunk logging sink is not configured properly, check SPLUNK_TOKEN and SPLUNK_URL env vars");
+                      loggerConfiguration.WriteTo.Console();
                   }
                   else
                   {
-                      loggerConfiguration
-                          .WriteTo.EventCollector(
-                              splunkHost: splunkUrl,
-                              eventCollectorToken: splunkToken,
-                              messageHandler: new HttpClientHandler
-                              {
-                                  ServerCertificateCustomValidationCallback = (message, cert, chain, errors) => true
-                              },
-                              renderTemplate: false);
+                      loggerConfiguration.WriteTo.Console(formatter: new RenderedCompactJsonFormatter());
+                      var splunkUrl = hostingContext.Configuration.GetValue("SPLUNK_URL", string.Empty);
+                      var splunkToken = hostingContext.Configuration.GetValue("SPLUNK_TOKEN", string.Empty);
+                      if (string.IsNullOrWhiteSpace(splunkToken) || string.IsNullOrWhiteSpace(splunkUrl))
+                      {
+                          Log.Warning($"Splunk logging sink is not configured properly, check SPLUNK_TOKEN and SPLUNK_URL env vars");
+                      }
+                      else
+                      {
+                          loggerConfiguration
+                              .WriteTo.EventCollector(
+                                  splunkHost: splunkUrl,
+                                  eventCollectorToken: splunkToken,
+                                  messageHandler: new HttpClientHandler
+                                  {
+                                      ServerCertificateCustomValidationCallback = (message, cert, chain, errors) => true
+                                  },
+                                  renderTemplate: false);
+                      }
                   }
-              }
-          })
-          .ConfigureWebHostDefaults(webBuilder =>
-          {
-              webBuilder.UseStartup<Startup>();
-          });
+              })
+              .ConfigureWebHostDefaults(webBuilder =>
+              {
+                  webBuilder.UseStartup<Startup>();
+              });
     }
 }
