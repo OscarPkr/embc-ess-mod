@@ -15,7 +15,6 @@
 // -------------------------------------------------------------------------
 
 using AutoMapper;
-using EMBC.ESS.Shared.Contracts.Admin;
 
 namespace EMBC.ESS.Managers.Admin
 {
@@ -23,11 +22,15 @@ namespace EMBC.ESS.Managers.Admin
     {
         public MappingProfile()
         {
-            CreateMap<TeamMember, Resources.Team.TeamMember>()
+            CreateMap<Shared.Contracts.Team.TeamMember, Resources.Team.TeamMember>()
                 .ForMember(d => d.Role, opts => opts.MapFrom(s => s.Role.Name))
                 .ReverseMap()
-                .ForMember(d => d.Role, opts => opts.MapFrom(s => new TeamRole { Name = s.Role }))
+                .ForMember(d => d.Role, opts => opts.MapFrom(s => new Shared.Contracts.Team.TeamRole { Name = s.Role }))
                 ;
+
+            CreateMap<Shared.Contracts.Location.Country, Resources.Location.Country>().ReverseMap();
+            CreateMap<Shared.Contracts.Location.StateProvince, Resources.Location.StateProvince>().ReverseMap();
+            CreateMap<Shared.Contracts.Location.Community, Resources.Location.Community>().ReverseMap();
         }
     }
 }
