@@ -27,10 +27,6 @@ namespace EMBC.ESS.Managers.Admin
                 .ReverseMap()
                 .ForMember(d => d.Role, opts => opts.MapFrom(s => new Shared.Contracts.Team.TeamRole { Name = s.Role }))
                 ;
-
-            CreateMap<Shared.Contracts.Location.Country, Resources.Location.Country>().ReverseMap();
-            CreateMap<Shared.Contracts.Location.StateProvince, Resources.Location.StateProvince>().ReverseMap();
-            CreateMap<Shared.Contracts.Location.Community, Resources.Location.Community>().ReverseMap();
         }
     }
 }
