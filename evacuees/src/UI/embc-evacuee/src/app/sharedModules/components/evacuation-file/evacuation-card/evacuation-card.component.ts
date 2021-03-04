@@ -1,6 +1,5 @@
 import { Component, OnInit, Input, EventEmitter, Output } from '@angular/core';
 import { NeedsAssessment } from 'src/app/core/api/models';
-import { EvacuationCard } from '../evacuation-file-list/evacuation-file-list.component';
 
 @Component({
   selector: 'app-evacuation-card',
