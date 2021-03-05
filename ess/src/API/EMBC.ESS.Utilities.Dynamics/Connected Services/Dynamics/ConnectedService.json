@@ -1,15 +1,15 @@
 ﻿{
   "ProviderId": "Microsoft.OData.ConnectedService",
-  "Version": "0.11.1.0",
+  "Version": "0.12.0.0",
   "GettingStartedDocument": {
     "Uri": "http://odata.github.io/odata.net/"
   },
   "ExtendedData": {
+    "EnableNamingAlias": false,
+    "IgnoreUnexpectedElementsAndAttributes": true,
+    "IncludeT4File": false,
     "ExcludedOperationImports": [],
     "ExcludedBoundOperations": [],
-    "EnableNamingAlias": false,
-    "IgnoreUnexpectedElementsAndAttributes": false,
-    "IncludeT4File": false,
     "ServiceName": "Dynamics",
     "Endpoint": "https://embc-ess.dev.jag.gov.bc.ca/api/data/v9.0/$metadata",
     "EdmxVersion": {
@@ -21,10 +21,10 @@
       "MinorRevision": 0
     },
     "GeneratedFileNamePrefix": "Reference",
-    "UseNamespacePrefix": false,
-    "NamespacePrefix": null,
+    "UseNamespacePrefix": true,
+    "NamespacePrefix": "EMBC.ESS.Utilities.Dynamics",
     "UseDataServiceCollection": false,
-    "MakeTypesInternal": true,
+    "MakeTypesInternal": false,
     "OpenGeneratedFilesInIDE": false,
     "GenerateMultipleFiles": false,
     "CustomHttpHeaders": null,
