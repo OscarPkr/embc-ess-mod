@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-// Generation date: 2021-03-04 2:27:58 PM
+// Generation date: 2021-03-08 10:31:58 AM
 namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
 {
         /// <summary>
@@ -541673,6 +541673,26 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
             return this.Context.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.RetrieveUserLicenseInfoResponse>(string.Join("/", global::System.Linq.Enumerable.Select(global::System.Linq.Enumerable.Skip(requestUri.Segments, this.Context.BaseUri.Segments.Length), s => s.Trim('/'))), "Microsoft.Dynamics.CRM.RetrieveUserLicenseInfo", false);
         }
         /// <summary>
+        /// There are no comments for RetrieveUserPrivilegeByPrivilegeId in the schema.
+        /// </summary>
+        public virtual  global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.RetrieveUserPrivilegeByPrivilegeIdResponse> RetrieveUserPrivilegeByPrivilegeId(global::System.Guid PrivilegeId)
+        {
+            global::System.Uri requestUri;
+            Context.TryGetUri(this, out requestUri);
+
+            return this.Context.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.RetrieveUserPrivilegeByPrivilegeIdResponse>(string.Join("/", global::System.Linq.Enumerable.Select(global::System.Linq.Enumerable.Skip(requestUri.Segments, this.Context.BaseUri.Segments.Length), s => s.Trim('/'))), "Microsoft.Dynamics.CRM.RetrieveUserPrivilegeByPrivilegeId", false, new global::Microsoft.OData.Client.UriOperationParameter("PrivilegeId", PrivilegeId));
+        }
+        /// <summary>
+        /// There are no comments for RetrieveUserPrivilegeByPrivilegeName in the schema.
+        /// </summary>
+        public virtual  global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.RetrieveUserPrivilegeByPrivilegeNameResponse> RetrieveUserPrivilegeByPrivilegeName(string PrivilegeName)
+        {
+            global::System.Uri requestUri;
+            Context.TryGetUri(this, out requestUri);
+
+            return this.Context.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.RetrieveUserPrivilegeByPrivilegeNameResponse>(string.Join("/", global::System.Linq.Enumerable.Select(global::System.Linq.Enumerable.Skip(requestUri.Segments, this.Context.BaseUri.Segments.Length), s => s.Trim('/'))), "Microsoft.Dynamics.CRM.RetrieveUserPrivilegeByPrivilegeName", false, new global::Microsoft.OData.Client.UriOperationParameter("PrivilegeName", PrivilegeName));
+        }
+        /// <summary>
         /// There are no comments for RetrieveUserPrivileges in the schema.
         /// </summary>
         public virtual  global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.RetrieveUserPrivilegesResponse> RetrieveUserPrivileges()
@@ -588022,6 +588042,60 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void OnlicenseInfoChanged();
     }
         /// <summary>
+        /// There are no comments for RetrieveUserPrivilegeByPrivilegeIdResponse in the schema.
+        /// </summary>
+    public partial class RetrieveUserPrivilegeByPrivilegeIdResponse
+    {
+        /// <summary>
+        /// There are no comments for Property RolePrivileges in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.RolePrivilege> RolePrivileges
+        {
+            get
+            {
+                return this._RolePrivileges;
+            }
+            set
+            {
+                this.OnRolePrivilegesChanging(value);
+                this._RolePrivileges = value;
+                this.OnRolePrivilegesChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.RolePrivilege> _RolePrivileges = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.RolePrivilege>();
+        partial void OnRolePrivilegesChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.RolePrivilege> value);
+        partial void OnRolePrivilegesChanged();
+    }
+        /// <summary>
+        /// There are no comments for RetrieveUserPrivilegeByPrivilegeNameResponse in the schema.
+        /// </summary>
+    public partial class RetrieveUserPrivilegeByPrivilegeNameResponse
+    {
+        /// <summary>
+        /// There are no comments for Property RolePrivileges in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.RolePrivilege> RolePrivileges
+        {
+            get
+            {
+                return this._RolePrivileges;
+            }
+            set
+            {
+                this.OnRolePrivilegesChanging(value);
+                this._RolePrivileges = value;
+                this.OnRolePrivilegesChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.RolePrivilege> _RolePrivileges = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.RolePrivilege>();
+        partial void OnRolePrivilegesChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.RolePrivilege> value);
+        partial void OnRolePrivilegesChanged();
+    }
+        /// <summary>
         /// There are no comments for RetrieveUserPrivilegesResponse in the schema.
         /// </summary>
     public partial class RetrieveUserPrivilegesResponse
@@ -626383,6 +626457,30 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
             }
 
             return _source.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.RetrieveUserLicenseInfoResponse>("Microsoft.Dynamics.CRM.RetrieveUserLicenseInfo", false);
+        }
+        /// <summary>
+        /// There are no comments for RetrieveUserPrivilegeByPrivilegeId in the schema.
+        /// </summary>
+        public static global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.RetrieveUserPrivilegeByPrivilegeIdResponse> RetrieveUserPrivilegeByPrivilegeId(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser> _source, global::System.Guid PrivilegeId)
+        {
+            if (!_source.IsComposable)
+            {
+                throw new global::System.NotSupportedException("The previous function is not composable.");
+            }
+
+            return _source.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.RetrieveUserPrivilegeByPrivilegeIdResponse>("Microsoft.Dynamics.CRM.RetrieveUserPrivilegeByPrivilegeId", false, new global::Microsoft.OData.Client.UriOperationParameter("PrivilegeId", PrivilegeId));
+        }
+        /// <summary>
+        /// There are no comments for RetrieveUserPrivilegeByPrivilegeName in the schema.
+        /// </summary>
+        public static global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.RetrieveUserPrivilegeByPrivilegeNameResponse> RetrieveUserPrivilegeByPrivilegeName(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser> _source, string PrivilegeName)
+        {
+            if (!_source.IsComposable)
+            {
+                throw new global::System.NotSupportedException("The previous function is not composable.");
+            }
+
+            return _source.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.RetrieveUserPrivilegeByPrivilegeNameResponse>("Microsoft.Dynamics.CRM.RetrieveUserPrivilegeByPrivilegeName", false, new global::Microsoft.OData.Client.UriOperationParameter("PrivilegeName", PrivilegeName));
         }
         /// <summary>
         /// There are no comments for RetrieveUserPrivileges in the schema.
