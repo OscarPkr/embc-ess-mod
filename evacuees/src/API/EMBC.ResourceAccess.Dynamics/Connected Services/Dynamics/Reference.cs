@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-// Generation date: 2021-02-09 11:55:04 AM
+// Generation date: 2021-02-18 4:36:42 PM
 namespace Microsoft.Dynamics.CRM
 {
         /// <summary>
@@ -193750,6 +193750,27 @@ namespace Microsoft.Dynamics.CRM
         private global::System.Nullable<global::System.DateTimeOffset> _overriddencreatedon;
         partial void OnoverriddencreatedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
         partial void OnoverriddencreatedonChanged();
+        /// <summary>
+        /// There are no comments for Property era_haspetfood in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_haspetfood
+        {
+            get
+            {
+                return this._era_haspetfood;
+            }
+            set
+            {
+                this.Onera_haspetfoodChanging(value);
+                this._era_haspetfood = value;
+                this.Onera_haspetfoodChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_haspetfood;
+        partial void Onera_haspetfoodChanging(global::System.Nullable<int> value);
+        partial void Onera_haspetfoodChanged();
         /// <summary>
         /// There are no comments for Property _ownerid_value in the schema.
         /// </summary>
