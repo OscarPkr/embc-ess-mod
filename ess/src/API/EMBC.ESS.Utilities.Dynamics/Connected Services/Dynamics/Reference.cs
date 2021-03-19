@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-// Generation date: 2021-03-16 2:38:28 PM
+// Generation date: 2021-03-18 10:29:01 AM
 namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
 {
         /// <summary>
@@ -189222,6 +189222,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Nullable<global::System.Guid> __owningteam_value;
         partial void On_owningteam_valueChanging(global::System.Nullable<global::System.Guid> value);
         partial void On_owningteam_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_externalsystemuser in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_externalsystemuser
+        {
+            get
+            {
+                return this._era_externalsystemuser;
+            }
+            set
+            {
+                this.Onera_externalsystemuserChanging(value);
+                this._era_externalsystemuser = value;
+                this.Onera_externalsystemuserChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_externalsystemuser;
+        partial void Onera_externalsystemuserChanging(string value);
+        partial void Onera_externalsystemuserChanged();
         /// <summary>
         /// There are no comments for Property utcconversiontimezonecode in the schema.
         /// </summary>
