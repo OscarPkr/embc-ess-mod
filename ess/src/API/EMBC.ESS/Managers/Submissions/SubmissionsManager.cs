@@ -14,10 +14,31 @@
 //  limitations under the License.
 // -------------------------------------------------------------------------
 
+using System.Threading.Tasks;
+using EMBC.ESS.Shared.Contracts.Submissions;
+
 namespace EMBC.ESS.Managers.Submissions
 {
     public class SubmissionsManager
     {
-        //public async Task<> Handle()
+        public async Task<string> Handle(SubmitAnonymousFileCommand cmd)
+        {
+            return await Task.FromResult("new ess number");
+        }
+
+        public async Task<string> Handle(SubmitFileCommand cmd)
+        {
+            return await Task.FromResult("new ess number");
+        }
+
+        public async Task<EvacuationFilesQueryResult> Handle(EvacuationFilesQuery query)
+        {
+            return await Task.FromResult(new EvacuationFilesQueryResult());
+        }
+
+        public async Task<RegistrantsQueryResult> Handle(RegistrantsQuery query)
+        {
+            return await Task.FromResult(new RegistrantsQueryResult());
+        }
     }
 }

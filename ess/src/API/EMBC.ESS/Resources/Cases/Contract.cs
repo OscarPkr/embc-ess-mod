@@ -18,20 +18,44 @@ using System;
 using System.Collections.Generic;
 using System.Threading.Tasks;
 
-namespace EMBC.ESS.Resources.Evacuation
+namespace EMBC.ESS.Resources.Cases
 {
     public interface ICaseRepository
     {
-        Task<string> Create(Case @case);
+        Task<ManageCaseCommandResult> ManageCase(ManageCaseCommand cmd);
 
-        Task<IEnumerable<Case>> Read(string caseId);
+        Task<CaseQueryResult> QueryCase(CaseQuery query);
+    }
 
-        Task<string> Update(Case @case);
+    public abstract class ManageCaseCommand { }
 
-        Task<bool> Delete(string caseId);
+    public class ManageCaseCommandResult
+    {
+        public string CaseId { get; set; }
+    }
+
+    public class CaseQuery
+    {
+        public string ById { get; set; }
+        public string ByIdentifier { get; set; }
+    }
+
+    public class CaseQueryResult
+    {
+        public IEnumerable<Case> Items { get; set; }
     }
 
     public abstract class Case
+    {
+        public string Id { get; set; }
+    }
+
+    public class SaveEvacuationFile : ManageCaseCommand
+    {
+        public EvacuationFile EvacuationFile { get; set; }
+    }
+
+    public class DeleteEvacuationFile : ManageCaseCommand
     {
         public string Id { get; set; }
     }
