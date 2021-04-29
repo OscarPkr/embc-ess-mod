@@ -14,6 +14,7 @@
 //  limitations under the License.
 // -------------------------------------------------------------------------
 
+using System;
 using EMBC.ESS.Utilities.Messaging;
 using Microsoft.Extensions.DependencyInjection;
 
@@ -25,6 +26,17 @@ namespace EMBC.ESS.Managers.Submissions
         {
             services.AddTransient<SubmissionsManager>();
             services.Configure<MessageHandlerRegistryOptions>(opts => opts.Add(typeof(SubmissionsManager)));
+            services.AddTransient<EmailTemplateProvider>();
+            services.AddTransient<ITemplateProviderResolver>(sp =>
+           {
+               Func<NotificationChannelType, ITemplateProvider> resolverFunc = (type) => type switch
+               {
+                   NotificationChannelType.Email => sp.GetRequiredService<EmailTemplateProvider>(),
+                   _ => throw new NotImplementedException($"No template provider was registered for {type}")
+               };
+               return new TemplateProviderResolver(resolverFunc);
+           });
+
             return services;
         }
     }
