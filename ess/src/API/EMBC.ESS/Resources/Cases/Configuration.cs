@@ -14,6 +14,7 @@
 //  limitations under the License.
 // -------------------------------------------------------------------------
 
+using EMBC.ESS.Resources.Cases.Evacuations;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace EMBC.ESS.Resources.Cases
@@ -23,6 +24,7 @@ namespace EMBC.ESS.Resources.Cases
         public static IServiceCollection AddCaseRepository(this IServiceCollection services)
         {
             services.AddTransient<ICaseRepository, CaseRepository>();
+
             return services;
         }
     }
