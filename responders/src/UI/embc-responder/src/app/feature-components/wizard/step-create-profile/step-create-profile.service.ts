@@ -15,7 +15,7 @@ export class StepCreateProfileService {
 
   public setTabStatus(name: string, status: string): void {
     this.tabs.map((tab) => {
-      if (tab.route === name) {
+      if (tab.name === name) {
         tab.status = status;
       }
       return tab;
