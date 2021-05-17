@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-// Generation date: 2021-05-07 12:48:36 PM
+// Generation date: 2021-05-13 3:41:26 PM
 namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
 {
         /// <summary>
@@ -125312,6 +125312,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void OnprocessidChanging(global::System.Nullable<global::System.Guid> value);
         partial void OnprocessidChanged();
         /// <summary>
+        /// There are no comments for Property era_securityquestiontext1 in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_securityquestiontext1
+        {
+            get
+            {
+                return this._era_securityquestiontext1;
+            }
+            set
+            {
+                this.Onera_securityquestiontext1Changing(value);
+                this._era_securityquestiontext1 = value;
+                this.Onera_securityquestiontext1Changed();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_securityquestiontext1;
+        partial void Onera_securityquestiontext1Changing(string value);
+        partial void Onera_securityquestiontext1Changed();
+        /// <summary>
         /// There are no comments for Property address2_latitude in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -126929,6 +126950,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void On_preferredequipmentid_valueChanging(global::System.Nullable<global::System.Guid> value);
         partial void On_preferredequipmentid_valueChanged();
         /// <summary>
+        /// There are no comments for Property era_securityquestiontext2 in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_securityquestiontext2
+        {
+            get
+            {
+                return this._era_securityquestiontext2;
+            }
+            set
+            {
+                this.Onera_securityquestiontext2Changing(value);
+                this._era_securityquestiontext2 = value;
+                this.Onera_securityquestiontext2Changed();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_securityquestiontext2;
+        partial void Onera_securityquestiontext2Changing(string value);
+        partial void Onera_securityquestiontext2Changed();
+        /// <summary>
         /// There are no comments for Property _owninguser_value in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -127285,6 +127327,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Nullable<int> _era_securityquestion1;
         partial void Onera_securityquestion1Changing(global::System.Nullable<int> value);
         partial void Onera_securityquestion1Changed();
+        /// <summary>
+        /// There are no comments for Property era_securityquestiontext3 in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_securityquestiontext3
+        {
+            get
+            {
+                return this._era_securityquestiontext3;
+            }
+            set
+            {
+                this.Onera_securityquestiontext3Changing(value);
+                this._era_securityquestiontext3 = value;
+                this.Onera_securityquestiontext3Changed();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_securityquestiontext3;
+        partial void Onera_securityquestiontext3Changing(string value);
+        partial void Onera_securityquestiontext3Changed();
         /// <summary>
         /// There are no comments for Property _ownerid_value in the schema.
         /// </summary>
