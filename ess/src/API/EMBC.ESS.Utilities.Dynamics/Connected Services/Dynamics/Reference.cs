@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-// Generation date: 2021-05-13 3:41:26 PM
+// Generation date: 2021-06-01 11:52:56 AM
 namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
 {
         /// <summary>
@@ -196713,6 +196713,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Nullable<global::System.Guid> __createdonbehalfby_value;
         partial void On_createdonbehalfby_valueChanging(global::System.Nullable<global::System.Guid> value);
         partial void On_createdonbehalfby_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_petcareplans in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_petcareplans
+        {
+            get
+            {
+                return this._era_petcareplans;
+            }
+            set
+            {
+                this.Onera_petcareplansChanging(value);
+                this._era_petcareplans = value;
+                this.Onera_petcareplansChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_petcareplans;
+        partial void Onera_petcareplansChanging(string value);
+        partial void Onera_petcareplansChanged();
         /// <summary>
         /// There are no comments for Property era_hasinquiryreferral in the schema.
         /// </summary>
