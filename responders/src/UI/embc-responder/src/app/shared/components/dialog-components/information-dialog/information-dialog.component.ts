@@ -7,7 +7,7 @@ import { Component, EventEmitter, Input, OnInit, Output } from '@angular/core';
 })
 export class InformationDialogComponent implements OnInit {
   @Output() outputEvent = new EventEmitter<string>();
-  @Input() inputEvent: string;
+  @Input() inputEvent: any;
 
   constructor() {}
 
