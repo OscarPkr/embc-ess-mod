@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-// Generation date: 2021-08-17 1:20:44 PM
+// Generation date: 2021-08-19 7:42:22 AM
 namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
 {
         /// <summary>
@@ -194647,6 +194647,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private string _era_lodgingname;
         partial void Onera_lodgingnameChanging(string value);
         partial void Onera_lodgingnameChanged();
+        /// <summary>
+        /// There are no comments for Property era_supporttype in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_supporttype
+        {
+            get
+            {
+                return this._era_supporttype;
+            }
+            set
+            {
+                this.Onera_supporttypeChanging(value);
+                this._era_supporttype = value;
+                this.Onera_supporttypeChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_supporttype;
+        partial void Onera_supporttypeChanging(global::System.Nullable<int> value);
+        partial void Onera_supporttypeChanged();
         /// <summary>
         /// There are no comments for Property _createdby_value in the schema.
         /// </summary>
