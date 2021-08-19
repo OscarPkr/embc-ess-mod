@@ -10,9 +10,8 @@ export interface Supplier {
   gstNumber?: null | string;
   id?: null | string;
   legalName?: null | string;
-  mutualAid?: boolean;
   name?: null | string;
+  sharedWithTeams?: null | Array<Team>;
   status?: SupplierStatus;
-  supplierId?: null | string;
   team?: null | Team;
 }
