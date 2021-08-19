@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-// Generation date: 2021-06-29 9:06:46 AM
+// Generation date: 2021-08-19 11:02:12 AM
 namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
 {
         /// <summary>
@@ -1650,6 +1650,23 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<era_embcregion> _era_embcregions;
         /// <summary>
+        /// There are no comments for era_era_evacueesupport_era_householdmemberset in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<era_era_evacueesupport_era_householdmember> era_era_evacueesupport_era_householdmemberset
+        {
+            get
+            {
+                if ((this._era_era_evacueesupport_era_householdmemberset == null))
+                {
+                    this._era_era_evacueesupport_era_householdmemberset = base.CreateQuery<era_era_evacueesupport_era_householdmember>("era_era_evacueesupport_era_householdmemberset");
+                }
+                return this._era_era_evacueesupport_era_householdmemberset;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<era_era_evacueesupport_era_householdmember> _era_era_evacueesupport_era_householdmemberset;
+        /// <summary>
         /// There are no comments for era_era_householdmember_era_needassessmentset in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -1683,6 +1700,23 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<era_essfilenote> _era_essfilenotes;
+        /// <summary>
+        /// There are no comments for era_esssupportrates in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<era_esssupportrate> era_esssupportrates
+        {
+            get
+            {
+                if ((this._era_esssupportrates == null))
+                {
+                    this._era_esssupportrates = base.CreateQuery<era_esssupportrate>("era_esssupportrates");
+                }
+                return this._era_esssupportrates;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<era_esssupportrate> _era_esssupportrates;
         /// <summary>
         /// There are no comments for era_essteamareas in the schema.
         /// </summary>
@@ -1768,6 +1802,23 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<era_evacuationfile> _era_evacuationfiles;
+        /// <summary>
+        /// There are no comments for era_evacueesupports in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<era_evacueesupport> era_evacueesupports
+        {
+            get
+            {
+                if ((this._era_evacueesupports == null))
+                {
+                    this._era_evacueesupports = base.CreateQuery<era_evacueesupport>("era_evacueesupports");
+                }
+                return this._era_evacueesupports;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<era_evacueesupport> _era_evacueesupports;
         /// <summary>
         /// There are no comments for era_householdmembers in the schema.
         /// </summary>
@@ -2772,23 +2823,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<mailmergetemplate> _mailmergetemplates;
         /// <summary>
-        /// There are no comments for mbs_pluginprofiles in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<mbs_pluginprofile> mbs_pluginprofiles
-        {
-            get
-            {
-                if ((this._mbs_pluginprofiles == null))
-                {
-                    this._mbs_pluginprofiles = base.CreateQuery<mbs_pluginprofile>("mbs_pluginprofiles");
-                }
-                return this._mbs_pluginprofiles;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<mbs_pluginprofile> _mbs_pluginprofiles;
-        /// <summary>
         /// There are no comments for metrics in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -3077,23 +3111,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<adminsettingsentity> _new_admin_settings_entities;
-        /// <summary>
-        /// There are no comments for new_casresponses in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<new_casresponse> new_casresponses
-        {
-            get
-            {
-                if ((this._new_casresponses == null))
-                {
-                    this._new_casresponses = base.CreateQuery<new_casresponse>("new_casresponses");
-                }
-                return this._new_casresponses;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<new_casresponse> _new_casresponses;
         /// <summary>
         /// There are no comments for newprocesses in the schema.
         /// </summary>
@@ -6168,6 +6185,14 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
             base.AddObject("era_embcregions", era_embcregion);
         }
         /// <summary>
+        /// There are no comments for era_era_evacueesupport_era_householdmemberset in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual void AddToera_era_evacueesupport_era_householdmemberset(era_era_evacueesupport_era_householdmember era_era_evacueesupport_era_householdmember)
+        {
+            base.AddObject("era_era_evacueesupport_era_householdmemberset", era_era_evacueesupport_era_householdmember);
+        }
+        /// <summary>
         /// There are no comments for era_era_householdmember_era_needassessmentset in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -6182,6 +6207,14 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         public virtual void AddToera_essfilenotes(era_essfilenote era_essfilenote)
         {
             base.AddObject("era_essfilenotes", era_essfilenote);
+        }
+        /// <summary>
+        /// There are no comments for era_esssupportrates in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual void AddToera_esssupportrates(era_esssupportrate era_esssupportrate)
+        {
+            base.AddObject("era_esssupportrates", era_esssupportrate);
         }
         /// <summary>
         /// There are no comments for era_essteamareas in the schema.
@@ -6222,6 +6255,14 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         public virtual void AddToera_evacuationfiles(era_evacuationfile era_evacuationfile)
         {
             base.AddObject("era_evacuationfiles", era_evacuationfile);
+        }
+        /// <summary>
+        /// There are no comments for era_evacueesupports in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual void AddToera_evacueesupports(era_evacueesupport era_evacueesupport)
+        {
+            base.AddObject("era_evacueesupports", era_evacueesupport);
         }
         /// <summary>
         /// There are no comments for era_householdmembers in the schema.
@@ -6696,14 +6737,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
             base.AddObject("mailmergetemplates", mailmergetemplate);
         }
         /// <summary>
-        /// There are no comments for mbs_pluginprofiles in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual void AddTombs_pluginprofiles(mbs_pluginprofile mbs_pluginprofile)
-        {
-            base.AddObject("mbs_pluginprofiles", mbs_pluginprofile);
-        }
-        /// <summary>
         /// There are no comments for metrics in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -6838,14 +6871,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         public virtual void AddTonew_admin_settings_entities(adminsettingsentity adminsettingsentity)
         {
             base.AddObject("new_admin_settings_entities", adminsettingsentity);
-        }
-        /// <summary>
-        /// There are no comments for new_casresponses in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual void AddTonew_casresponses(new_casresponse new_casresponse)
-        {
-            base.AddObject("new_casresponses", new_casresponse);
         }
         /// <summary>
         /// There are no comments for newprocesses in the schema.
@@ -9223,6 +9248,16 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                     new global::Microsoft.OData.Client.BodyOperationParameter("sendEmail", sendEmail),
                     new global::Microsoft.OData.Client.BodyOperationParameter("PostWorkflowEvent", PostWorkflowEvent),
                     new global::Microsoft.OData.Client.BodyOperationParameter("QueueId", QueueId));
+        }
+        /// <summary>
+        /// There are no comments for era_EvacueeSearch in the schema.
+        /// </summary>
+        public virtual global::Microsoft.OData.Client.DataServiceActionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_EvacueeSearchResponse> era_EvacueeSearch(string FirstName, string LastName, global::System.Nullable<global::System.DateTimeOffset> DateOfBirth, string SearchType)
+        {
+            return new global::Microsoft.OData.Client.DataServiceActionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_EvacueeSearchResponse>(this, this.BaseUri.OriginalString.Trim('/') + "/era_EvacueeSearch", new global::Microsoft.OData.Client.BodyOperationParameter("FirstName", FirstName),
+                    new global::Microsoft.OData.Client.BodyOperationParameter("LastName", LastName),
+                    new global::Microsoft.OData.Client.BodyOperationParameter("DateOfBirth", DateOfBirth),
+                    new global::Microsoft.OData.Client.BodyOperationParameter("SearchType", SearchType));
         }
         /// <summary>
         /// There are no comments for era_SubmitUnauthInvoices in the schema.
@@ -40636,27 +40671,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.knowledgebaserecordSingle _regardingobjectid_knowledgebaserecord;
         /// <summary>
-        /// There are no comments for regardingobjectid_mbs_pluginprofile in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofileSingle regardingobjectid_mbs_pluginprofile
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._regardingobjectid_mbs_pluginprofile == null))
-                {
-                    this._regardingobjectid_mbs_pluginprofile = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofileSingle(this.Context, GetPath("regardingobjectid_mbs_pluginprofile"));
-                }
-                return this._regardingobjectid_mbs_pluginprofile;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofileSingle _regardingobjectid_mbs_pluginprofile;
-        /// <summary>
         /// There are no comments for regardingobjectid_territory in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -43135,27 +43149,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmemberSingle _regardingobjectid_era_householdmember;
         /// <summary>
-        /// There are no comments for regardingobjectid_new_casresponse in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle regardingobjectid_new_casresponse
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._regardingobjectid_new_casresponse == null))
-                {
-                    this._regardingobjectid_new_casresponse = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle(this.Context, GetPath("regardingobjectid_new_casresponse"));
-                }
-                return this._regardingobjectid_new_casresponse;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle _regardingobjectid_new_casresponse;
-        /// <summary>
         /// There are no comments for regardingobjectid_era_essfilenote in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -43197,6 +43190,48 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animalSingle _regardingobjectid_era_animal;
+        /// <summary>
+        /// There are no comments for regardingobjectid_era_evacueesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle regardingobjectid_era_evacueesupport
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._regardingobjectid_era_evacueesupport == null))
+                {
+                    this._regardingobjectid_era_evacueesupport = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle(this.Context, GetPath("regardingobjectid_era_evacueesupport"));
+                }
+                return this._regardingobjectid_era_evacueesupport;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle _regardingobjectid_era_evacueesupport;
+        /// <summary>
+        /// There are no comments for regardingobjectid_era_esssupportrate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle regardingobjectid_era_esssupportrate
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._regardingobjectid_era_esssupportrate == null))
+                {
+                    this._regardingobjectid_era_esssupportrate = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle(this.Context, GetPath("regardingobjectid_era_esssupportrate"));
+                }
+                return this._regardingobjectid_era_esssupportrate;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle _regardingobjectid_era_esssupportrate;
         /// <summary>
         /// There are no comments for regardingobjectid_report in the schema.
         /// </summary>
@@ -44835,7 +44870,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <param name="regardingobjectid_position">Initial value of regardingobjectid_position.</param>
         /// <param name="regardingobjectid_similarityrule">Initial value of regardingobjectid_similarityrule.</param>
         /// <param name="regardingobjectid_knowledgebaserecord">Initial value of regardingobjectid_knowledgebaserecord.</param>
-        /// <param name="regardingobjectid_mbs_pluginprofile">Initial value of regardingobjectid_mbs_pluginprofile.</param>
         /// <param name="regardingobjectid_territory">Initial value of regardingobjectid_territory.</param>
         /// <param name="regardingobjectid_accountleads">Initial value of regardingobjectid_accountleads.</param>
         /// <param name="regardingobjectid_contactleads">Initial value of regardingobjectid_contactleads.</param>
@@ -44954,9 +44988,10 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <param name="regardingobjectid_era_essteamsupplier">Initial value of regardingobjectid_era_essteamsupplier.</param>
         /// <param name="regardingobjectid_era_needsassessmentanimal">Initial value of regardingobjectid_era_needsassessmentanimal.</param>
         /// <param name="regardingobjectid_era_householdmember">Initial value of regardingobjectid_era_householdmember.</param>
-        /// <param name="regardingobjectid_new_casresponse">Initial value of regardingobjectid_new_casresponse.</param>
         /// <param name="regardingobjectid_era_essfilenote">Initial value of regardingobjectid_era_essfilenote.</param>
         /// <param name="regardingobjectid_era_animal">Initial value of regardingobjectid_era_animal.</param>
+        /// <param name="regardingobjectid_era_evacueesupport">Initial value of regardingobjectid_era_evacueesupport.</param>
+        /// <param name="regardingobjectid_era_esssupportrate">Initial value of regardingobjectid_era_esssupportrate.</param>
         /// <param name="regardingobjectid_report">Initial value of regardingobjectid_report.</param>
         /// <param name="regardingobjectid_recurringappointmentmaster">Initial value of regardingobjectid_recurringappointmentmaster.</param>
         /// <param name="regardingobjectid_privilege">Initial value of regardingobjectid_privilege.</param>
@@ -45036,7 +45071,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.position regardingobjectid_position, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.similarityrule regardingobjectid_similarityrule, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.knowledgebaserecord regardingobjectid_knowledgebaserecord, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile regardingobjectid_mbs_pluginprofile, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.territory regardingobjectid_territory, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.accountleads regardingobjectid_accountleads, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.contactleads regardingobjectid_contactleads, 
@@ -45155,9 +45189,10 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamsupplier regardingobjectid_era_essteamsupplier, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_needsassessmentanimal regardingobjectid_era_needsassessmentanimal, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember regardingobjectid_era_householdmember, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse regardingobjectid_new_casresponse, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essfilenote regardingobjectid_era_essfilenote, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal regardingobjectid_era_animal, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport regardingobjectid_era_evacueesupport, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate regardingobjectid_era_esssupportrate, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.report regardingobjectid_report, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.recurringappointmentmaster regardingobjectid_recurringappointmentmaster, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.privilege regardingobjectid_privilege, 
@@ -45270,11 +45305,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 throw new global::System.ArgumentNullException("regardingobjectid_knowledgebaserecord");
             }
             asyncoperation.regardingobjectid_knowledgebaserecord = regardingobjectid_knowledgebaserecord;
-            if ((regardingobjectid_mbs_pluginprofile == null))
-            {
-                throw new global::System.ArgumentNullException("regardingobjectid_mbs_pluginprofile");
-            }
-            asyncoperation.regardingobjectid_mbs_pluginprofile = regardingobjectid_mbs_pluginprofile;
             if ((regardingobjectid_territory == null))
             {
                 throw new global::System.ArgumentNullException("regardingobjectid_territory");
@@ -45865,11 +45895,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 throw new global::System.ArgumentNullException("regardingobjectid_era_householdmember");
             }
             asyncoperation.regardingobjectid_era_householdmember = regardingobjectid_era_householdmember;
-            if ((regardingobjectid_new_casresponse == null))
-            {
-                throw new global::System.ArgumentNullException("regardingobjectid_new_casresponse");
-            }
-            asyncoperation.regardingobjectid_new_casresponse = regardingobjectid_new_casresponse;
             if ((regardingobjectid_era_essfilenote == null))
             {
                 throw new global::System.ArgumentNullException("regardingobjectid_era_essfilenote");
@@ -45880,6 +45905,16 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 throw new global::System.ArgumentNullException("regardingobjectid_era_animal");
             }
             asyncoperation.regardingobjectid_era_animal = regardingobjectid_era_animal;
+            if ((regardingobjectid_era_evacueesupport == null))
+            {
+                throw new global::System.ArgumentNullException("regardingobjectid_era_evacueesupport");
+            }
+            asyncoperation.regardingobjectid_era_evacueesupport = regardingobjectid_era_evacueesupport;
+            if ((regardingobjectid_era_esssupportrate == null))
+            {
+                throw new global::System.ArgumentNullException("regardingobjectid_era_esssupportrate");
+            }
+            asyncoperation.regardingobjectid_era_esssupportrate = regardingobjectid_era_esssupportrate;
             if ((regardingobjectid_report == null))
             {
                 throw new global::System.ArgumentNullException("regardingobjectid_report");
@@ -47345,27 +47380,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.knowledgebaserecord _regardingobjectid_knowledgebaserecord;
         partial void Onregardingobjectid_knowledgebaserecordChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.knowledgebaserecord value);
         partial void Onregardingobjectid_knowledgebaserecordChanged();
-        /// <summary>
-        /// There are no comments for Property regardingobjectid_mbs_pluginprofile in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile regardingobjectid_mbs_pluginprofile
-        {
-            get
-            {
-                return this._regardingobjectid_mbs_pluginprofile;
-            }
-            set
-            {
-                this.Onregardingobjectid_mbs_pluginprofileChanging(value);
-                this._regardingobjectid_mbs_pluginprofile = value;
-                this.Onregardingobjectid_mbs_pluginprofileChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile _regardingobjectid_mbs_pluginprofile;
-        partial void Onregardingobjectid_mbs_pluginprofileChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile value);
-        partial void Onregardingobjectid_mbs_pluginprofileChanged();
         /// <summary>
         /// There are no comments for Property regardingobjectid_territory in the schema.
         /// </summary>
@@ -49845,27 +49859,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onregardingobjectid_era_householdmemberChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember value);
         partial void Onregardingobjectid_era_householdmemberChanged();
         /// <summary>
-        /// There are no comments for Property regardingobjectid_new_casresponse in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse regardingobjectid_new_casresponse
-        {
-            get
-            {
-                return this._regardingobjectid_new_casresponse;
-            }
-            set
-            {
-                this.Onregardingobjectid_new_casresponseChanging(value);
-                this._regardingobjectid_new_casresponse = value;
-                this.Onregardingobjectid_new_casresponseChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse _regardingobjectid_new_casresponse;
-        partial void Onregardingobjectid_new_casresponseChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse value);
-        partial void Onregardingobjectid_new_casresponseChanged();
-        /// <summary>
         /// There are no comments for Property regardingobjectid_era_essfilenote in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -49907,6 +49900,48 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal _regardingobjectid_era_animal;
         partial void Onregardingobjectid_era_animalChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal value);
         partial void Onregardingobjectid_era_animalChanged();
+        /// <summary>
+        /// There are no comments for Property regardingobjectid_era_evacueesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport regardingobjectid_era_evacueesupport
+        {
+            get
+            {
+                return this._regardingobjectid_era_evacueesupport;
+            }
+            set
+            {
+                this.Onregardingobjectid_era_evacueesupportChanging(value);
+                this._regardingobjectid_era_evacueesupport = value;
+                this.Onregardingobjectid_era_evacueesupportChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport _regardingobjectid_era_evacueesupport;
+        partial void Onregardingobjectid_era_evacueesupportChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport value);
+        partial void Onregardingobjectid_era_evacueesupportChanged();
+        /// <summary>
+        /// There are no comments for Property regardingobjectid_era_esssupportrate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate regardingobjectid_era_esssupportrate
+        {
+            get
+            {
+                return this._regardingobjectid_era_esssupportrate;
+            }
+            set
+            {
+                this.Onregardingobjectid_era_esssupportrateChanging(value);
+                this._regardingobjectid_era_esssupportrate = value;
+                this.Onregardingobjectid_era_esssupportrateChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate _regardingobjectid_era_esssupportrate;
+        partial void Onregardingobjectid_era_esssupportrateChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate value);
+        partial void Onregardingobjectid_era_esssupportrateChanged();
         /// <summary>
         /// There are no comments for Property regardingobjectid_report in the schema.
         /// </summary>
@@ -65942,27 +65977,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.knowledgebaserecordSingle _regardingobjectid_knowledgebaserecord;
         /// <summary>
-        /// There are no comments for regardingobjectid_mbs_pluginprofile in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofileSingle regardingobjectid_mbs_pluginprofile
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._regardingobjectid_mbs_pluginprofile == null))
-                {
-                    this._regardingobjectid_mbs_pluginprofile = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofileSingle(this.Context, GetPath("regardingobjectid_mbs_pluginprofile"));
-                }
-                return this._regardingobjectid_mbs_pluginprofile;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofileSingle _regardingobjectid_mbs_pluginprofile;
-        /// <summary>
         /// There are no comments for regardingobjectid_territory in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -68441,27 +68455,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmemberSingle _regardingobjectid_era_householdmember;
         /// <summary>
-        /// There are no comments for regardingobjectid_new_casresponse in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle regardingobjectid_new_casresponse
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._regardingobjectid_new_casresponse == null))
-                {
-                    this._regardingobjectid_new_casresponse = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle(this.Context, GetPath("regardingobjectid_new_casresponse"));
-                }
-                return this._regardingobjectid_new_casresponse;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle _regardingobjectid_new_casresponse;
-        /// <summary>
         /// There are no comments for regardingobjectid_era_essfilenote in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -68503,6 +68496,48 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animalSingle _regardingobjectid_era_animal;
+        /// <summary>
+        /// There are no comments for regardingobjectid_era_evacueesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle regardingobjectid_era_evacueesupport
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._regardingobjectid_era_evacueesupport == null))
+                {
+                    this._regardingobjectid_era_evacueesupport = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle(this.Context, GetPath("regardingobjectid_era_evacueesupport"));
+                }
+                return this._regardingobjectid_era_evacueesupport;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle _regardingobjectid_era_evacueesupport;
+        /// <summary>
+        /// There are no comments for regardingobjectid_era_esssupportrate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle regardingobjectid_era_esssupportrate
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._regardingobjectid_era_esssupportrate == null))
+                {
+                    this._regardingobjectid_era_esssupportrate = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle(this.Context, GetPath("regardingobjectid_era_esssupportrate"));
+                }
+                return this._regardingobjectid_era_esssupportrate;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle _regardingobjectid_era_esssupportrate;
         /// <summary>
         /// There are no comments for regardingobjectid_customeraddress in the schema.
         /// </summary>
@@ -69508,7 +69543,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <param name="regardingobjectid_knowledgearticle">Initial value of regardingobjectid_knowledgearticle.</param>
         /// <param name="regardingobjectid_post">Initial value of regardingobjectid_post.</param>
         /// <param name="regardingobjectid_knowledgebaserecord">Initial value of regardingobjectid_knowledgebaserecord.</param>
-        /// <param name="regardingobjectid_mbs_pluginprofile">Initial value of regardingobjectid_mbs_pluginprofile.</param>
         /// <param name="regardingobjectid_territory">Initial value of regardingobjectid_territory.</param>
         /// <param name="regardingobjectid_accountleads">Initial value of regardingobjectid_accountleads.</param>
         /// <param name="regardingobjectid_contactleads">Initial value of regardingobjectid_contactleads.</param>
@@ -69627,9 +69661,10 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <param name="regardingobjectid_era_essteamsupplier">Initial value of regardingobjectid_era_essteamsupplier.</param>
         /// <param name="regardingobjectid_era_needsassessmentanimal">Initial value of regardingobjectid_era_needsassessmentanimal.</param>
         /// <param name="regardingobjectid_era_householdmember">Initial value of regardingobjectid_era_householdmember.</param>
-        /// <param name="regardingobjectid_new_casresponse">Initial value of regardingobjectid_new_casresponse.</param>
         /// <param name="regardingobjectid_era_essfilenote">Initial value of regardingobjectid_era_essfilenote.</param>
         /// <param name="regardingobjectid_era_animal">Initial value of regardingobjectid_era_animal.</param>
+        /// <param name="regardingobjectid_era_evacueesupport">Initial value of regardingobjectid_era_evacueesupport.</param>
+        /// <param name="regardingobjectid_era_esssupportrate">Initial value of regardingobjectid_era_esssupportrate.</param>
         /// <param name="regardingobjectid_customeraddress">Initial value of regardingobjectid_customeraddress.</param>
         /// <param name="regardingobjectid_annualfiscalcalendar">Initial value of regardingobjectid_annualfiscalcalendar.</param>
         /// <param name="regardingobjectid_fax">Initial value of regardingobjectid_fax.</param>
@@ -69683,7 +69718,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.knowledgearticle regardingobjectid_knowledgearticle, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.post regardingobjectid_post, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.knowledgebaserecord regardingobjectid_knowledgebaserecord, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile regardingobjectid_mbs_pluginprofile, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.territory regardingobjectid_territory, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.accountleads regardingobjectid_accountleads, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.contactleads regardingobjectid_contactleads, 
@@ -69802,9 +69836,10 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamsupplier regardingobjectid_era_essteamsupplier, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_needsassessmentanimal regardingobjectid_era_needsassessmentanimal, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember regardingobjectid_era_householdmember, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse regardingobjectid_new_casresponse, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essfilenote regardingobjectid_era_essfilenote, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal regardingobjectid_era_animal, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport regardingobjectid_era_evacueesupport, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate regardingobjectid_era_esssupportrate, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.customeraddress regardingobjectid_customeraddress, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.annualfiscalcalendar regardingobjectid_annualfiscalcalendar, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.fax regardingobjectid_fax, 
@@ -69879,11 +69914,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 throw new global::System.ArgumentNullException("regardingobjectid_knowledgebaserecord");
             }
             bulkdeletefailure.regardingobjectid_knowledgebaserecord = regardingobjectid_knowledgebaserecord;
-            if ((regardingobjectid_mbs_pluginprofile == null))
-            {
-                throw new global::System.ArgumentNullException("regardingobjectid_mbs_pluginprofile");
-            }
-            bulkdeletefailure.regardingobjectid_mbs_pluginprofile = regardingobjectid_mbs_pluginprofile;
             if ((regardingobjectid_territory == null))
             {
                 throw new global::System.ArgumentNullException("regardingobjectid_territory");
@@ -70474,11 +70504,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 throw new global::System.ArgumentNullException("regardingobjectid_era_householdmember");
             }
             bulkdeletefailure.regardingobjectid_era_householdmember = regardingobjectid_era_householdmember;
-            if ((regardingobjectid_new_casresponse == null))
-            {
-                throw new global::System.ArgumentNullException("regardingobjectid_new_casresponse");
-            }
-            bulkdeletefailure.regardingobjectid_new_casresponse = regardingobjectid_new_casresponse;
             if ((regardingobjectid_era_essfilenote == null))
             {
                 throw new global::System.ArgumentNullException("regardingobjectid_era_essfilenote");
@@ -70489,6 +70514,16 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 throw new global::System.ArgumentNullException("regardingobjectid_era_animal");
             }
             bulkdeletefailure.regardingobjectid_era_animal = regardingobjectid_era_animal;
+            if ((regardingobjectid_era_evacueesupport == null))
+            {
+                throw new global::System.ArgumentNullException("regardingobjectid_era_evacueesupport");
+            }
+            bulkdeletefailure.regardingobjectid_era_evacueesupport = regardingobjectid_era_evacueesupport;
+            if ((regardingobjectid_era_esssupportrate == null))
+            {
+                throw new global::System.ArgumentNullException("regardingobjectid_era_esssupportrate");
+            }
+            bulkdeletefailure.regardingobjectid_era_esssupportrate = regardingobjectid_era_esssupportrate;
             if ((regardingobjectid_customeraddress == null))
             {
                 throw new global::System.ArgumentNullException("regardingobjectid_customeraddress");
@@ -71041,27 +71076,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.knowledgebaserecord _regardingobjectid_knowledgebaserecord;
         partial void Onregardingobjectid_knowledgebaserecordChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.knowledgebaserecord value);
         partial void Onregardingobjectid_knowledgebaserecordChanged();
-        /// <summary>
-        /// There are no comments for Property regardingobjectid_mbs_pluginprofile in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile regardingobjectid_mbs_pluginprofile
-        {
-            get
-            {
-                return this._regardingobjectid_mbs_pluginprofile;
-            }
-            set
-            {
-                this.Onregardingobjectid_mbs_pluginprofileChanging(value);
-                this._regardingobjectid_mbs_pluginprofile = value;
-                this.Onregardingobjectid_mbs_pluginprofileChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile _regardingobjectid_mbs_pluginprofile;
-        partial void Onregardingobjectid_mbs_pluginprofileChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile value);
-        partial void Onregardingobjectid_mbs_pluginprofileChanged();
         /// <summary>
         /// There are no comments for Property regardingobjectid_territory in the schema.
         /// </summary>
@@ -73541,27 +73555,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onregardingobjectid_era_householdmemberChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember value);
         partial void Onregardingobjectid_era_householdmemberChanged();
         /// <summary>
-        /// There are no comments for Property regardingobjectid_new_casresponse in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse regardingobjectid_new_casresponse
-        {
-            get
-            {
-                return this._regardingobjectid_new_casresponse;
-            }
-            set
-            {
-                this.Onregardingobjectid_new_casresponseChanging(value);
-                this._regardingobjectid_new_casresponse = value;
-                this.Onregardingobjectid_new_casresponseChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse _regardingobjectid_new_casresponse;
-        partial void Onregardingobjectid_new_casresponseChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse value);
-        partial void Onregardingobjectid_new_casresponseChanged();
-        /// <summary>
         /// There are no comments for Property regardingobjectid_era_essfilenote in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -73603,6 +73596,48 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal _regardingobjectid_era_animal;
         partial void Onregardingobjectid_era_animalChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal value);
         partial void Onregardingobjectid_era_animalChanged();
+        /// <summary>
+        /// There are no comments for Property regardingobjectid_era_evacueesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport regardingobjectid_era_evacueesupport
+        {
+            get
+            {
+                return this._regardingobjectid_era_evacueesupport;
+            }
+            set
+            {
+                this.Onregardingobjectid_era_evacueesupportChanging(value);
+                this._regardingobjectid_era_evacueesupport = value;
+                this.Onregardingobjectid_era_evacueesupportChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport _regardingobjectid_era_evacueesupport;
+        partial void Onregardingobjectid_era_evacueesupportChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport value);
+        partial void Onregardingobjectid_era_evacueesupportChanged();
+        /// <summary>
+        /// There are no comments for Property regardingobjectid_era_esssupportrate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate regardingobjectid_era_esssupportrate
+        {
+            get
+            {
+                return this._regardingobjectid_era_esssupportrate;
+            }
+            set
+            {
+                this.Onregardingobjectid_era_esssupportrateChanging(value);
+                this._regardingobjectid_era_esssupportrate = value;
+                this.Onregardingobjectid_era_esssupportrateChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate _regardingobjectid_era_esssupportrate;
+        partial void Onregardingobjectid_era_esssupportrateChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate value);
+        partial void Onregardingobjectid_era_esssupportrateChanged();
         /// <summary>
         /// There are no comments for Property regardingobjectid_customeraddress in the schema.
         /// </summary>
@@ -81691,27 +81726,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.recurrencerule> _business_unit_recurrencerule;
         /// <summary>
-        /// There are no comments for mbs_businessunit_mbs_pluginprofile in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> mbs_businessunit_mbs_pluginprofile
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._mbs_businessunit_mbs_pluginprofile == null))
-                {
-                    this._mbs_businessunit_mbs_pluginprofile = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile>(GetPath("mbs_businessunit_mbs_pluginprofile"));
-                }
-                return this._mbs_businessunit_mbs_pluginprofile;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> _mbs_businessunit_mbs_pluginprofile;
-        /// <summary>
         /// There are no comments for business_unit_leads in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -82930,27 +82944,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember> _business_unit_era_householdmember;
         /// <summary>
-        /// There are no comments for business_unit_new_casresponse in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> business_unit_new_casresponse
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._business_unit_new_casresponse == null))
-                {
-                    this._business_unit_new_casresponse = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse>(GetPath("business_unit_new_casresponse"));
-                }
-                return this._business_unit_new_casresponse;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> _business_unit_new_casresponse;
-        /// <summary>
         /// There are no comments for business_unit_era_essfilenote in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -82992,6 +82985,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal> _business_unit_era_animal;
+        /// <summary>
+        /// There are no comments for business_unit_era_evacueesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> business_unit_era_evacueesupport
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._business_unit_era_evacueesupport == null))
+                {
+                    this._business_unit_era_evacueesupport = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>(GetPath("business_unit_era_evacueesupport"));
+                }
+                return this._business_unit_era_evacueesupport;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _business_unit_era_evacueesupport;
         /// <summary>
         /// There are no comments for BusinessUnit_SyncErrors in the schema.
         /// </summary>
@@ -86133,27 +86147,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onbusiness_unit_recurrenceruleChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.recurrencerule> value);
         partial void Onbusiness_unit_recurrenceruleChanged();
         /// <summary>
-        /// There are no comments for Property mbs_businessunit_mbs_pluginprofile in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> mbs_businessunit_mbs_pluginprofile
-        {
-            get
-            {
-                return this._mbs_businessunit_mbs_pluginprofile;
-            }
-            set
-            {
-                this.Onmbs_businessunit_mbs_pluginprofileChanging(value);
-                this._mbs_businessunit_mbs_pluginprofile = value;
-                this.Onmbs_businessunit_mbs_pluginprofileChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> _mbs_businessunit_mbs_pluginprofile = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile>();
-        partial void Onmbs_businessunit_mbs_pluginprofileChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> value);
-        partial void Onmbs_businessunit_mbs_pluginprofileChanged();
-        /// <summary>
         /// There are no comments for Property business_unit_leads in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -87372,27 +87365,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onbusiness_unit_era_householdmemberChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember> value);
         partial void Onbusiness_unit_era_householdmemberChanged();
         /// <summary>
-        /// There are no comments for Property business_unit_new_casresponse in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> business_unit_new_casresponse
-        {
-            get
-            {
-                return this._business_unit_new_casresponse;
-            }
-            set
-            {
-                this.Onbusiness_unit_new_casresponseChanging(value);
-                this._business_unit_new_casresponse = value;
-                this.Onbusiness_unit_new_casresponseChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> _business_unit_new_casresponse = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse>();
-        partial void Onbusiness_unit_new_casresponseChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> value);
-        partial void Onbusiness_unit_new_casresponseChanged();
-        /// <summary>
         /// There are no comments for Property business_unit_era_essfilenote in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -87434,6 +87406,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal> _business_unit_era_animal = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal>();
         partial void Onbusiness_unit_era_animalChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal> value);
         partial void Onbusiness_unit_era_animalChanged();
+        /// <summary>
+        /// There are no comments for Property business_unit_era_evacueesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> business_unit_era_evacueesupport
+        {
+            get
+            {
+                return this._business_unit_era_evacueesupport;
+            }
+            set
+            {
+                this.Onbusiness_unit_era_evacueesupportChanging(value);
+                this._business_unit_era_evacueesupport = value;
+                this.Onbusiness_unit_era_evacueesupportChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _business_unit_era_evacueesupport = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>();
+        partial void Onbusiness_unit_era_evacueesupportChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> value);
+        partial void Onbusiness_unit_era_evacueesupportChanged();
         /// <summary>
         /// There are no comments for Property BusinessUnit_SyncErrors in the schema.
         /// </summary>
@@ -147807,10 +147800,10 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmemberSingle _baserecordid_era_householdmember;
         /// <summary>
-        /// There are no comments for duplicaterecordid_new_casresponse in the schema.
+        /// There are no comments for duplicaterecordid_era_evacueesupport in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle duplicaterecordid_new_casresponse
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle duplicaterecordid_era_evacueesupport
         {
             get
             {
@@ -147818,20 +147811,20 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 {
                     throw new global::System.NotSupportedException("The previous function is not composable.");
                 }
-                if ((this._duplicaterecordid_new_casresponse == null))
+                if ((this._duplicaterecordid_era_evacueesupport == null))
                 {
-                    this._duplicaterecordid_new_casresponse = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle(this.Context, GetPath("duplicaterecordid_new_casresponse"));
+                    this._duplicaterecordid_era_evacueesupport = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle(this.Context, GetPath("duplicaterecordid_era_evacueesupport"));
                 }
-                return this._duplicaterecordid_new_casresponse;
+                return this._duplicaterecordid_era_evacueesupport;
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle _duplicaterecordid_new_casresponse;
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle _duplicaterecordid_era_evacueesupport;
         /// <summary>
-        /// There are no comments for baserecordid_new_casresponse in the schema.
+        /// There are no comments for baserecordid_era_evacueesupport in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle baserecordid_new_casresponse
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle baserecordid_era_evacueesupport
         {
             get
             {
@@ -147839,15 +147832,57 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 {
                     throw new global::System.NotSupportedException("The previous function is not composable.");
                 }
-                if ((this._baserecordid_new_casresponse == null))
+                if ((this._baserecordid_era_evacueesupport == null))
                 {
-                    this._baserecordid_new_casresponse = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle(this.Context, GetPath("baserecordid_new_casresponse"));
+                    this._baserecordid_era_evacueesupport = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle(this.Context, GetPath("baserecordid_era_evacueesupport"));
                 }
-                return this._baserecordid_new_casresponse;
+                return this._baserecordid_era_evacueesupport;
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle _baserecordid_new_casresponse;
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle _baserecordid_era_evacueesupport;
+        /// <summary>
+        /// There are no comments for duplicaterecordid_era_esssupportrate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle duplicaterecordid_era_esssupportrate
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._duplicaterecordid_era_esssupportrate == null))
+                {
+                    this._duplicaterecordid_era_esssupportrate = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle(this.Context, GetPath("duplicaterecordid_era_esssupportrate"));
+                }
+                return this._duplicaterecordid_era_esssupportrate;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle _duplicaterecordid_era_esssupportrate;
+        /// <summary>
+        /// There are no comments for baserecordid_era_esssupportrate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle baserecordid_era_esssupportrate
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._baserecordid_era_esssupportrate == null))
+                {
+                    this._baserecordid_era_esssupportrate = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle(this.Context, GetPath("baserecordid_era_esssupportrate"));
+                }
+                return this._baserecordid_era_esssupportrate;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle _baserecordid_era_esssupportrate;
         /// <summary>
         /// There are no comments for baserecordid_goalrollupquery in the schema.
         /// </summary>
@@ -148937,8 +148972,10 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <param name="baserecordid_era_needsassessmentanimal">Initial value of baserecordid_era_needsassessmentanimal.</param>
         /// <param name="duplicaterecordid_era_householdmember">Initial value of duplicaterecordid_era_householdmember.</param>
         /// <param name="baserecordid_era_householdmember">Initial value of baserecordid_era_householdmember.</param>
-        /// <param name="duplicaterecordid_new_casresponse">Initial value of duplicaterecordid_new_casresponse.</param>
-        /// <param name="baserecordid_new_casresponse">Initial value of baserecordid_new_casresponse.</param>
+        /// <param name="duplicaterecordid_era_evacueesupport">Initial value of duplicaterecordid_era_evacueesupport.</param>
+        /// <param name="baserecordid_era_evacueesupport">Initial value of baserecordid_era_evacueesupport.</param>
+        /// <param name="duplicaterecordid_era_esssupportrate">Initial value of duplicaterecordid_era_esssupportrate.</param>
+        /// <param name="baserecordid_era_esssupportrate">Initial value of baserecordid_era_esssupportrate.</param>
         /// <param name="baserecordid_goalrollupquery">Initial value of baserecordid_goalrollupquery.</param>
         /// <param name="duplicaterecordid_publisher">Initial value of duplicaterecordid_publisher.</param>
         /// <param name="baserecordid_transactioncurrency">Initial value of baserecordid_transactioncurrency.</param>
@@ -149096,8 +149133,10 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_needsassessmentanimal baserecordid_era_needsassessmentanimal, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember duplicaterecordid_era_householdmember, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember baserecordid_era_householdmember, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse duplicaterecordid_new_casresponse, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse baserecordid_new_casresponse, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport duplicaterecordid_era_evacueesupport, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport baserecordid_era_evacueesupport, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate duplicaterecordid_era_esssupportrate, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate baserecordid_era_esssupportrate, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.goalrollupquery baserecordid_goalrollupquery, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.publisher duplicaterecordid_publisher, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.transactioncurrency baserecordid_transactioncurrency, 
@@ -149696,16 +149735,26 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 throw new global::System.ArgumentNullException("baserecordid_era_householdmember");
             }
             duplicaterecord.baserecordid_era_householdmember = baserecordid_era_householdmember;
-            if ((duplicaterecordid_new_casresponse == null))
+            if ((duplicaterecordid_era_evacueesupport == null))
             {
-                throw new global::System.ArgumentNullException("duplicaterecordid_new_casresponse");
+                throw new global::System.ArgumentNullException("duplicaterecordid_era_evacueesupport");
             }
-            duplicaterecord.duplicaterecordid_new_casresponse = duplicaterecordid_new_casresponse;
-            if ((baserecordid_new_casresponse == null))
+            duplicaterecord.duplicaterecordid_era_evacueesupport = duplicaterecordid_era_evacueesupport;
+            if ((baserecordid_era_evacueesupport == null))
             {
-                throw new global::System.ArgumentNullException("baserecordid_new_casresponse");
+                throw new global::System.ArgumentNullException("baserecordid_era_evacueesupport");
             }
-            duplicaterecord.baserecordid_new_casresponse = baserecordid_new_casresponse;
+            duplicaterecord.baserecordid_era_evacueesupport = baserecordid_era_evacueesupport;
+            if ((duplicaterecordid_era_esssupportrate == null))
+            {
+                throw new global::System.ArgumentNullException("duplicaterecordid_era_esssupportrate");
+            }
+            duplicaterecord.duplicaterecordid_era_esssupportrate = duplicaterecordid_era_esssupportrate;
+            if ((baserecordid_era_esssupportrate == null))
+            {
+                throw new global::System.ArgumentNullException("baserecordid_era_esssupportrate");
+            }
+            duplicaterecord.baserecordid_era_esssupportrate = baserecordid_era_esssupportrate;
             if ((baserecordid_goalrollupquery == null))
             {
                 throw new global::System.ArgumentNullException("baserecordid_goalrollupquery");
@@ -152438,47 +152487,89 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onbaserecordid_era_householdmemberChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember value);
         partial void Onbaserecordid_era_householdmemberChanged();
         /// <summary>
-        /// There are no comments for Property duplicaterecordid_new_casresponse in the schema.
+        /// There are no comments for Property duplicaterecordid_era_evacueesupport in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse duplicaterecordid_new_casresponse
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport duplicaterecordid_era_evacueesupport
         {
             get
             {
-                return this._duplicaterecordid_new_casresponse;
+                return this._duplicaterecordid_era_evacueesupport;
             }
             set
             {
-                this.Onduplicaterecordid_new_casresponseChanging(value);
-                this._duplicaterecordid_new_casresponse = value;
-                this.Onduplicaterecordid_new_casresponseChanged();
+                this.Onduplicaterecordid_era_evacueesupportChanging(value);
+                this._duplicaterecordid_era_evacueesupport = value;
+                this.Onduplicaterecordid_era_evacueesupportChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse _duplicaterecordid_new_casresponse;
-        partial void Onduplicaterecordid_new_casresponseChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse value);
-        partial void Onduplicaterecordid_new_casresponseChanged();
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport _duplicaterecordid_era_evacueesupport;
+        partial void Onduplicaterecordid_era_evacueesupportChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport value);
+        partial void Onduplicaterecordid_era_evacueesupportChanged();
         /// <summary>
-        /// There are no comments for Property baserecordid_new_casresponse in the schema.
+        /// There are no comments for Property baserecordid_era_evacueesupport in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse baserecordid_new_casresponse
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport baserecordid_era_evacueesupport
         {
             get
             {
-                return this._baserecordid_new_casresponse;
+                return this._baserecordid_era_evacueesupport;
             }
             set
             {
-                this.Onbaserecordid_new_casresponseChanging(value);
-                this._baserecordid_new_casresponse = value;
-                this.Onbaserecordid_new_casresponseChanged();
+                this.Onbaserecordid_era_evacueesupportChanging(value);
+                this._baserecordid_era_evacueesupport = value;
+                this.Onbaserecordid_era_evacueesupportChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse _baserecordid_new_casresponse;
-        partial void Onbaserecordid_new_casresponseChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse value);
-        partial void Onbaserecordid_new_casresponseChanged();
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport _baserecordid_era_evacueesupport;
+        partial void Onbaserecordid_era_evacueesupportChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport value);
+        partial void Onbaserecordid_era_evacueesupportChanged();
+        /// <summary>
+        /// There are no comments for Property duplicaterecordid_era_esssupportrate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate duplicaterecordid_era_esssupportrate
+        {
+            get
+            {
+                return this._duplicaterecordid_era_esssupportrate;
+            }
+            set
+            {
+                this.Onduplicaterecordid_era_esssupportrateChanging(value);
+                this._duplicaterecordid_era_esssupportrate = value;
+                this.Onduplicaterecordid_era_esssupportrateChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate _duplicaterecordid_era_esssupportrate;
+        partial void Onduplicaterecordid_era_esssupportrateChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate value);
+        partial void Onduplicaterecordid_era_esssupportrateChanged();
+        /// <summary>
+        /// There are no comments for Property baserecordid_era_esssupportrate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate baserecordid_era_esssupportrate
+        {
+            get
+            {
+                return this._baserecordid_era_esssupportrate;
+            }
+            set
+            {
+                this.Onbaserecordid_era_esssupportrateChanging(value);
+                this._baserecordid_era_esssupportrate = value;
+                this.Onbaserecordid_era_esssupportrateChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate _baserecordid_era_esssupportrate;
+        partial void Onbaserecordid_era_esssupportrateChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate value);
+        partial void Onbaserecordid_era_esssupportrateChanged();
         /// <summary>
         /// There are no comments for Property baserecordid_goalrollupquery in the schema.
         /// </summary>
@@ -182210,6 +182301,48 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_regionaldistrict> _era_regionaldistrict_EMBCRegion;
+        /// <summary>
+        /// There are no comments for era_era_embcregion_era_supplierpayments_EMBCRegion in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments> era_era_embcregion_era_supplierpayments_EMBCRegion
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_era_embcregion_era_supplierpayments_EMBCRegion == null))
+                {
+                    this._era_era_embcregion_era_supplierpayments_EMBCRegion = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments>(GetPath("era_era_embcregion_era_supplierpayments_EMBCRegion"));
+                }
+                return this._era_era_embcregion_era_supplierpayments_EMBCRegion;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments> _era_era_embcregion_era_supplierpayments_EMBCRegion;
+        /// <summary>
+        /// There are no comments for era_era_embcregion_era_supplierinvoice_EMBCRegion in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice> era_era_embcregion_era_supplierinvoice_EMBCRegion
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_era_embcregion_era_supplierinvoice_EMBCRegion == null))
+                {
+                    this._era_era_embcregion_era_supplierinvoice_EMBCRegion = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice>(GetPath("era_era_embcregion_era_supplierinvoice_EMBCRegion"));
+                }
+                return this._era_era_embcregion_era_supplierinvoice_EMBCRegion;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice> _era_era_embcregion_era_supplierinvoice_EMBCRegion;
     }
         /// <summary>
         /// There are no comments for era_embcregion in the schema.
@@ -182952,6 +183085,166 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_regionaldistrict> _era_regionaldistrict_EMBCRegion = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_regionaldistrict>();
         partial void Onera_regionaldistrict_EMBCRegionChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_regionaldistrict> value);
         partial void Onera_regionaldistrict_EMBCRegionChanged();
+        /// <summary>
+        /// There are no comments for Property era_era_embcregion_era_supplierpayments_EMBCRegion in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments> era_era_embcregion_era_supplierpayments_EMBCRegion
+        {
+            get
+            {
+                return this._era_era_embcregion_era_supplierpayments_EMBCRegion;
+            }
+            set
+            {
+                this.Onera_era_embcregion_era_supplierpayments_EMBCRegionChanging(value);
+                this._era_era_embcregion_era_supplierpayments_EMBCRegion = value;
+                this.Onera_era_embcregion_era_supplierpayments_EMBCRegionChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments> _era_era_embcregion_era_supplierpayments_EMBCRegion = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments>();
+        partial void Onera_era_embcregion_era_supplierpayments_EMBCRegionChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments> value);
+        partial void Onera_era_embcregion_era_supplierpayments_EMBCRegionChanged();
+        /// <summary>
+        /// There are no comments for Property era_era_embcregion_era_supplierinvoice_EMBCRegion in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice> era_era_embcregion_era_supplierinvoice_EMBCRegion
+        {
+            get
+            {
+                return this._era_era_embcregion_era_supplierinvoice_EMBCRegion;
+            }
+            set
+            {
+                this.Onera_era_embcregion_era_supplierinvoice_EMBCRegionChanging(value);
+                this._era_era_embcregion_era_supplierinvoice_EMBCRegion = value;
+                this.Onera_era_embcregion_era_supplierinvoice_EMBCRegionChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice> _era_era_embcregion_era_supplierinvoice_EMBCRegion = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice>();
+        partial void Onera_era_embcregion_era_supplierinvoice_EMBCRegionChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice> value);
+        partial void Onera_era_embcregion_era_supplierinvoice_EMBCRegionChanged();
+    }
+        /// <summary>
+        /// There are no comments for era_era_evacueesupport_era_householdmemberSingle in the schema.
+        /// </summary>
+    public partial class era_era_evacueesupport_era_householdmemberSingle : global::Microsoft.OData.Client.DataServiceQuerySingle<era_era_evacueesupport_era_householdmember>
+    {
+        /// <summary>
+        /// Initialize a new era_era_evacueesupport_era_householdmemberSingle object.
+        /// </summary>
+        public era_era_evacueesupport_era_householdmemberSingle(global::Microsoft.OData.Client.DataServiceContext context, string path)
+            : base(context, path) {}
+
+        /// <summary>
+        /// Initialize a new era_era_evacueesupport_era_householdmemberSingle object.
+        /// </summary>
+        public era_era_evacueesupport_era_householdmemberSingle(global::Microsoft.OData.Client.DataServiceContext context, string path, bool isComposable)
+            : base(context, path, isComposable) {}
+
+        /// <summary>
+        /// Initialize a new era_era_evacueesupport_era_householdmemberSingle object.
+        /// </summary>
+        public era_era_evacueesupport_era_householdmemberSingle(global::Microsoft.OData.Client.DataServiceQuerySingle<era_era_evacueesupport_era_householdmember> query)
+            : base(query) {}
+
+    }
+        /// <summary>
+        /// There are no comments for era_era_evacueesupport_era_householdmember in the schema.
+        /// </summary>
+    /// <KeyProperties>
+    /// era_era_evacueesupport_era_householdmemberid
+    /// </KeyProperties>
+    [global::Microsoft.OData.Client.Key("era_era_evacueesupport_era_householdmemberid")]
+    public partial class era_era_evacueesupport_era_householdmember : crmbaseentity
+    {
+        /// <summary>
+        /// There are no comments for Property versionnumber in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<long> versionnumber
+        {
+            get
+            {
+                return this._versionnumber;
+            }
+            set
+            {
+                this.OnversionnumberChanging(value);
+                this._versionnumber = value;
+                this.OnversionnumberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<long> _versionnumber;
+        partial void OnversionnumberChanging(global::System.Nullable<long> value);
+        partial void OnversionnumberChanged();
+        /// <summary>
+        /// There are no comments for Property era_householdmemberid in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> era_householdmemberid
+        {
+            get
+            {
+                return this._era_householdmemberid;
+            }
+            set
+            {
+                this.Onera_householdmemberidChanging(value);
+                this._era_householdmemberid = value;
+                this.Onera_householdmemberidChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> _era_householdmemberid;
+        partial void Onera_householdmemberidChanging(global::System.Nullable<global::System.Guid> value);
+        partial void Onera_householdmemberidChanged();
+        /// <summary>
+        /// There are no comments for Property era_evacueesupportid in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> era_evacueesupportid
+        {
+            get
+            {
+                return this._era_evacueesupportid;
+            }
+            set
+            {
+                this.Onera_evacueesupportidChanging(value);
+                this._era_evacueesupportid = value;
+                this.Onera_evacueesupportidChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> _era_evacueesupportid;
+        partial void Onera_evacueesupportidChanging(global::System.Nullable<global::System.Guid> value);
+        partial void Onera_evacueesupportidChanged();
+        /// <summary>
+        /// There are no comments for Property era_era_evacueesupport_era_householdmemberid in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> era_era_evacueesupport_era_householdmemberid
+        {
+            get
+            {
+                return this._era_era_evacueesupport_era_householdmemberid;
+            }
+            set
+            {
+                this.Onera_era_evacueesupport_era_householdmemberidChanging(value);
+                this._era_era_evacueesupport_era_householdmemberid = value;
+                this.Onera_era_evacueesupport_era_householdmemberidChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> _era_era_evacueesupport_era_householdmemberid;
+        partial void Onera_era_evacueesupport_era_householdmemberidChanging(global::System.Nullable<global::System.Guid> value);
+        partial void Onera_era_evacueesupport_era_householdmemberidChanged();
     }
         /// <summary>
         /// There are no comments for era_era_householdmember_era_needassessmentSingle in the schema.
@@ -184337,6 +184630,1168 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacuationfile _era_ESSFileID;
         partial void Onera_ESSFileIDChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacuationfile value);
         partial void Onera_ESSFileIDChanged();
+    }
+        /// <summary>
+        /// There are no comments for era_esssupportrateSingle in the schema.
+        /// </summary>
+    public partial class era_esssupportrateSingle : global::Microsoft.OData.Client.DataServiceQuerySingle<era_esssupportrate>
+    {
+        /// <summary>
+        /// Initialize a new era_esssupportrateSingle object.
+        /// </summary>
+        public era_esssupportrateSingle(global::Microsoft.OData.Client.DataServiceContext context, string path)
+            : base(context, path) {}
+
+        /// <summary>
+        /// Initialize a new era_esssupportrateSingle object.
+        /// </summary>
+        public era_esssupportrateSingle(global::Microsoft.OData.Client.DataServiceContext context, string path, bool isComposable)
+            : base(context, path, isComposable) {}
+
+        /// <summary>
+        /// Initialize a new era_esssupportrateSingle object.
+        /// </summary>
+        public era_esssupportrateSingle(global::Microsoft.OData.Client.DataServiceQuerySingle<era_esssupportrate> query)
+            : base(query) {}
+
+        /// <summary>
+        /// There are no comments for createdby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle createdby
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._createdby == null))
+                {
+                    this._createdby = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle(this.Context, GetPath("createdby"));
+                }
+                return this._createdby;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle _createdby;
+        /// <summary>
+        /// There are no comments for createdonbehalfby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle createdonbehalfby
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._createdonbehalfby == null))
+                {
+                    this._createdonbehalfby = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle(this.Context, GetPath("createdonbehalfby"));
+                }
+                return this._createdonbehalfby;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle _createdonbehalfby;
+        /// <summary>
+        /// There are no comments for modifiedby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle modifiedby
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._modifiedby == null))
+                {
+                    this._modifiedby = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle(this.Context, GetPath("modifiedby"));
+                }
+                return this._modifiedby;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle _modifiedby;
+        /// <summary>
+        /// There are no comments for modifiedonbehalfby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle modifiedonbehalfby
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._modifiedonbehalfby == null))
+                {
+                    this._modifiedonbehalfby = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle(this.Context, GetPath("modifiedonbehalfby"));
+                }
+                return this._modifiedonbehalfby;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle _modifiedonbehalfby;
+        /// <summary>
+        /// There are no comments for organizationid in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.organizationSingle organizationid
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._organizationid == null))
+                {
+                    this._organizationid = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.organizationSingle(this.Context, GetPath("organizationid"));
+                }
+                return this._organizationid;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.organizationSingle _organizationid;
+        /// <summary>
+        /// There are no comments for era_esssupportrate_SyncErrors in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror> era_esssupportrate_SyncErrors
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_esssupportrate_SyncErrors == null))
+                {
+                    this._era_esssupportrate_SyncErrors = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror>(GetPath("era_esssupportrate_SyncErrors"));
+                }
+                return this._era_esssupportrate_SyncErrors;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror> _era_esssupportrate_SyncErrors;
+        /// <summary>
+        /// There are no comments for era_esssupportrate_DuplicateMatchingRecord in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> era_esssupportrate_DuplicateMatchingRecord
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_esssupportrate_DuplicateMatchingRecord == null))
+                {
+                    this._era_esssupportrate_DuplicateMatchingRecord = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord>(GetPath("era_esssupportrate_DuplicateMatchingRecord"));
+                }
+                return this._era_esssupportrate_DuplicateMatchingRecord;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> _era_esssupportrate_DuplicateMatchingRecord;
+        /// <summary>
+        /// There are no comments for era_esssupportrate_DuplicateBaseRecord in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> era_esssupportrate_DuplicateBaseRecord
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_esssupportrate_DuplicateBaseRecord == null))
+                {
+                    this._era_esssupportrate_DuplicateBaseRecord = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord>(GetPath("era_esssupportrate_DuplicateBaseRecord"));
+                }
+                return this._era_esssupportrate_DuplicateBaseRecord;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> _era_esssupportrate_DuplicateBaseRecord;
+        /// <summary>
+        /// There are no comments for era_esssupportrate_AsyncOperations in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation> era_esssupportrate_AsyncOperations
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_esssupportrate_AsyncOperations == null))
+                {
+                    this._era_esssupportrate_AsyncOperations = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation>(GetPath("era_esssupportrate_AsyncOperations"));
+                }
+                return this._era_esssupportrate_AsyncOperations;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation> _era_esssupportrate_AsyncOperations;
+        /// <summary>
+        /// There are no comments for era_esssupportrate_MailboxTrackingFolders in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder> era_esssupportrate_MailboxTrackingFolders
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_esssupportrate_MailboxTrackingFolders == null))
+                {
+                    this._era_esssupportrate_MailboxTrackingFolders = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder>(GetPath("era_esssupportrate_MailboxTrackingFolders"));
+                }
+                return this._era_esssupportrate_MailboxTrackingFolders;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder> _era_esssupportrate_MailboxTrackingFolders;
+        /// <summary>
+        /// There are no comments for era_esssupportrate_ProcessSession in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession> era_esssupportrate_ProcessSession
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_esssupportrate_ProcessSession == null))
+                {
+                    this._era_esssupportrate_ProcessSession = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession>(GetPath("era_esssupportrate_ProcessSession"));
+                }
+                return this._era_esssupportrate_ProcessSession;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession> _era_esssupportrate_ProcessSession;
+        /// <summary>
+        /// There are no comments for era_esssupportrate_BulkDeleteFailures in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure> era_esssupportrate_BulkDeleteFailures
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_esssupportrate_BulkDeleteFailures == null))
+                {
+                    this._era_esssupportrate_BulkDeleteFailures = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure>(GetPath("era_esssupportrate_BulkDeleteFailures"));
+                }
+                return this._era_esssupportrate_BulkDeleteFailures;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure> _era_esssupportrate_BulkDeleteFailures;
+        /// <summary>
+        /// There are no comments for era_esssupportrate_PrincipalObjectAttributeAccesses in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess> era_esssupportrate_PrincipalObjectAttributeAccesses
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_esssupportrate_PrincipalObjectAttributeAccesses == null))
+                {
+                    this._era_esssupportrate_PrincipalObjectAttributeAccesses = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess>(GetPath("era_esssupportrate_PrincipalObjectAttributeAccesses"));
+                }
+                return this._era_esssupportrate_PrincipalObjectAttributeAccesses;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess> _era_esssupportrate_PrincipalObjectAttributeAccesses;
+        /// <summary>
+        /// There are no comments for era_SupportTypeId in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supportSingle era_SupportTypeId
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_SupportTypeId == null))
+                {
+                    this._era_SupportTypeId = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supportSingle(this.Context, GetPath("era_SupportTypeId"));
+                }
+                return this._era_SupportTypeId;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supportSingle _era_SupportTypeId;
+        /// <summary>
+        /// There are no comments for transactioncurrencyid in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.transactioncurrencySingle transactioncurrencyid
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._transactioncurrencyid == null))
+                {
+                    this._transactioncurrencyid = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.transactioncurrencySingle(this.Context, GetPath("transactioncurrencyid"));
+                }
+                return this._transactioncurrencyid;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.transactioncurrencySingle _transactioncurrencyid;
+    }
+        /// <summary>
+        /// There are no comments for era_esssupportrate in the schema.
+        /// </summary>
+    /// <KeyProperties>
+    /// era_esssupportrateid
+    /// </KeyProperties>
+    [global::Microsoft.OData.Client.Key("era_esssupportrateid")]
+    public partial class era_esssupportrate : crmbaseentity
+    {
+        /// <summary>
+        /// Create a new era_esssupportrate object.
+        /// </summary>
+        /// <param name="createdby">Initial value of createdby.</param>
+        /// <param name="createdonbehalfby">Initial value of createdonbehalfby.</param>
+        /// <param name="modifiedby">Initial value of modifiedby.</param>
+        /// <param name="modifiedonbehalfby">Initial value of modifiedonbehalfby.</param>
+        /// <param name="organizationid">Initial value of organizationid.</param>
+        /// <param name="era_SupportTypeId">Initial value of era_SupportTypeId.</param>
+        /// <param name="transactioncurrencyid">Initial value of transactioncurrencyid.</param>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public static era_esssupportrate Createera_esssupportrate(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser createdby, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser createdonbehalfby, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser modifiedby, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser modifiedonbehalfby, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.organization organizationid, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_support era_SupportTypeId, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.transactioncurrency transactioncurrencyid)
+        {
+            era_esssupportrate era_esssupportrate = new era_esssupportrate();
+            if ((createdby == null))
+            {
+                throw new global::System.ArgumentNullException("createdby");
+            }
+            era_esssupportrate.createdby = createdby;
+            if ((createdonbehalfby == null))
+            {
+                throw new global::System.ArgumentNullException("createdonbehalfby");
+            }
+            era_esssupportrate.createdonbehalfby = createdonbehalfby;
+            if ((modifiedby == null))
+            {
+                throw new global::System.ArgumentNullException("modifiedby");
+            }
+            era_esssupportrate.modifiedby = modifiedby;
+            if ((modifiedonbehalfby == null))
+            {
+                throw new global::System.ArgumentNullException("modifiedonbehalfby");
+            }
+            era_esssupportrate.modifiedonbehalfby = modifiedonbehalfby;
+            if ((organizationid == null))
+            {
+                throw new global::System.ArgumentNullException("organizationid");
+            }
+            era_esssupportrate.organizationid = organizationid;
+            if ((era_SupportTypeId == null))
+            {
+                throw new global::System.ArgumentNullException("era_SupportTypeId");
+            }
+            era_esssupportrate.era_SupportTypeId = era_SupportTypeId;
+            if ((transactioncurrencyid == null))
+            {
+                throw new global::System.ArgumentNullException("transactioncurrencyid");
+            }
+            era_esssupportrate.transactioncurrencyid = transactioncurrencyid;
+            return era_esssupportrate;
+        }
+        /// <summary>
+        /// There are no comments for Property _createdby_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _createdby_value
+        {
+            get
+            {
+                return this.__createdby_value;
+            }
+            set
+            {
+                this.On_createdby_valueChanging(value);
+                this.__createdby_value = value;
+                this.On_createdby_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __createdby_value;
+        partial void On_createdby_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_createdby_valueChanged();
+        /// <summary>
+        /// There are no comments for Property timezoneruleversionnumber in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> timezoneruleversionnumber
+        {
+            get
+            {
+                return this._timezoneruleversionnumber;
+            }
+            set
+            {
+                this.OntimezoneruleversionnumberChanging(value);
+                this._timezoneruleversionnumber = value;
+                this.OntimezoneruleversionnumberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _timezoneruleversionnumber;
+        partial void OntimezoneruleversionnumberChanging(global::System.Nullable<int> value);
+        partial void OntimezoneruleversionnumberChanged();
+        /// <summary>
+        /// There are no comments for Property era_name in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_name
+        {
+            get
+            {
+                return this._era_name;
+            }
+            set
+            {
+                this.Onera_nameChanging(value);
+                this._era_name = value;
+                this.Onera_nameChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_name;
+        partial void Onera_nameChanging(string value);
+        partial void Onera_nameChanged();
+        /// <summary>
+        /// There are no comments for Property _modifiedby_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _modifiedby_value
+        {
+            get
+            {
+                return this.__modifiedby_value;
+            }
+            set
+            {
+                this.On_modifiedby_valueChanging(value);
+                this.__modifiedby_value = value;
+                this.On_modifiedby_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __modifiedby_value;
+        partial void On_modifiedby_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_modifiedby_valueChanged();
+        /// <summary>
+        /// There are no comments for Property importsequencenumber in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> importsequencenumber
+        {
+            get
+            {
+                return this._importsequencenumber;
+            }
+            set
+            {
+                this.OnimportsequencenumberChanging(value);
+                this._importsequencenumber = value;
+                this.OnimportsequencenumberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _importsequencenumber;
+        partial void OnimportsequencenumberChanging(global::System.Nullable<int> value);
+        partial void OnimportsequencenumberChanged();
+        /// <summary>
+        /// There are no comments for Property exchangerate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<decimal> exchangerate
+        {
+            get
+            {
+                return this._exchangerate;
+            }
+            set
+            {
+                this.OnexchangerateChanging(value);
+                this._exchangerate = value;
+                this.OnexchangerateChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<decimal> _exchangerate;
+        partial void OnexchangerateChanging(global::System.Nullable<decimal> value);
+        partial void OnexchangerateChanged();
+        /// <summary>
+        /// There are no comments for Property statuscode in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> statuscode
+        {
+            get
+            {
+                return this._statuscode;
+            }
+            set
+            {
+                this.OnstatuscodeChanging(value);
+                this._statuscode = value;
+                this.OnstatuscodeChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _statuscode;
+        partial void OnstatuscodeChanging(global::System.Nullable<int> value);
+        partial void OnstatuscodeChanged();
+        /// <summary>
+        /// There are no comments for Property era_ratevalue in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<decimal> era_ratevalue
+        {
+            get
+            {
+                return this._era_ratevalue;
+            }
+            set
+            {
+                this.Onera_ratevalueChanging(value);
+                this._era_ratevalue = value;
+                this.Onera_ratevalueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<decimal> _era_ratevalue;
+        partial void Onera_ratevalueChanging(global::System.Nullable<decimal> value);
+        partial void Onera_ratevalueChanged();
+        /// <summary>
+        /// There are no comments for Property _transactioncurrencyid_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _transactioncurrencyid_value
+        {
+            get
+            {
+                return this.__transactioncurrencyid_value;
+            }
+            set
+            {
+                this.On_transactioncurrencyid_valueChanging(value);
+                this.__transactioncurrencyid_value = value;
+                this.On_transactioncurrencyid_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __transactioncurrencyid_value;
+        partial void On_transactioncurrencyid_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_transactioncurrencyid_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_esssupportrateid in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> era_esssupportrateid
+        {
+            get
+            {
+                return this._era_esssupportrateid;
+            }
+            set
+            {
+                this.Onera_esssupportrateidChanging(value);
+                this._era_esssupportrateid = value;
+                this.Onera_esssupportrateidChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> _era_esssupportrateid;
+        partial void Onera_esssupportrateidChanging(global::System.Nullable<global::System.Guid> value);
+        partial void Onera_esssupportrateidChanged();
+        /// <summary>
+        /// There are no comments for Property _modifiedonbehalfby_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _modifiedonbehalfby_value
+        {
+            get
+            {
+                return this.__modifiedonbehalfby_value;
+            }
+            set
+            {
+                this.On_modifiedonbehalfby_valueChanging(value);
+                this.__modifiedonbehalfby_value = value;
+                this.On_modifiedonbehalfby_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __modifiedonbehalfby_value;
+        partial void On_modifiedonbehalfby_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_modifiedonbehalfby_valueChanged();
+        /// <summary>
+        /// There are no comments for Property createdon in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.DateTimeOffset> createdon
+        {
+            get
+            {
+                return this._createdon;
+            }
+            set
+            {
+                this.OncreatedonChanging(value);
+                this._createdon = value;
+                this.OncreatedonChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.DateTimeOffset> _createdon;
+        partial void OncreatedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void OncreatedonChanged();
+        /// <summary>
+        /// There are no comments for Property overriddencreatedon in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.DateTimeOffset> overriddencreatedon
+        {
+            get
+            {
+                return this._overriddencreatedon;
+            }
+            set
+            {
+                this.OnoverriddencreatedonChanging(value);
+                this._overriddencreatedon = value;
+                this.OnoverriddencreatedonChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.DateTimeOffset> _overriddencreatedon;
+        partial void OnoverriddencreatedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void OnoverriddencreatedonChanged();
+        /// <summary>
+        /// There are no comments for Property era_ratevalue_base in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<decimal> era_ratevalue_base
+        {
+            get
+            {
+                return this._era_ratevalue_base;
+            }
+            set
+            {
+                this.Onera_ratevalue_baseChanging(value);
+                this._era_ratevalue_base = value;
+                this.Onera_ratevalue_baseChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<decimal> _era_ratevalue_base;
+        partial void Onera_ratevalue_baseChanging(global::System.Nullable<decimal> value);
+        partial void Onera_ratevalue_baseChanged();
+        /// <summary>
+        /// There are no comments for Property _createdonbehalfby_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _createdonbehalfby_value
+        {
+            get
+            {
+                return this.__createdonbehalfby_value;
+            }
+            set
+            {
+                this.On_createdonbehalfby_valueChanging(value);
+                this.__createdonbehalfby_value = value;
+                this.On_createdonbehalfby_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __createdonbehalfby_value;
+        partial void On_createdonbehalfby_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_createdonbehalfby_valueChanged();
+        /// <summary>
+        /// There are no comments for Property _organizationid_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _organizationid_value
+        {
+            get
+            {
+                return this.__organizationid_value;
+            }
+            set
+            {
+                this.On_organizationid_valueChanging(value);
+                this.__organizationid_value = value;
+                this.On_organizationid_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __organizationid_value;
+        partial void On_organizationid_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_organizationid_valueChanged();
+        /// <summary>
+        /// There are no comments for Property utcconversiontimezonecode in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> utcconversiontimezonecode
+        {
+            get
+            {
+                return this._utcconversiontimezonecode;
+            }
+            set
+            {
+                this.OnutcconversiontimezonecodeChanging(value);
+                this._utcconversiontimezonecode = value;
+                this.OnutcconversiontimezonecodeChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _utcconversiontimezonecode;
+        partial void OnutcconversiontimezonecodeChanging(global::System.Nullable<int> value);
+        partial void OnutcconversiontimezonecodeChanged();
+        /// <summary>
+        /// There are no comments for Property statecode in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> statecode
+        {
+            get
+            {
+                return this._statecode;
+            }
+            set
+            {
+                this.OnstatecodeChanging(value);
+                this._statecode = value;
+                this.OnstatecodeChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _statecode;
+        partial void OnstatecodeChanging(global::System.Nullable<int> value);
+        partial void OnstatecodeChanged();
+        /// <summary>
+        /// There are no comments for Property _era_supporttypeid_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _era_supporttypeid_value
+        {
+            get
+            {
+                return this.__era_supporttypeid_value;
+            }
+            set
+            {
+                this.On_era_supporttypeid_valueChanging(value);
+                this.__era_supporttypeid_value = value;
+                this.On_era_supporttypeid_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __era_supporttypeid_value;
+        partial void On_era_supporttypeid_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_era_supporttypeid_valueChanged();
+        /// <summary>
+        /// There are no comments for Property versionnumber in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<long> versionnumber
+        {
+            get
+            {
+                return this._versionnumber;
+            }
+            set
+            {
+                this.OnversionnumberChanging(value);
+                this._versionnumber = value;
+                this.OnversionnumberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<long> _versionnumber;
+        partial void OnversionnumberChanging(global::System.Nullable<long> value);
+        partial void OnversionnumberChanged();
+        /// <summary>
+        /// There are no comments for Property modifiedon in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.DateTimeOffset> modifiedon
+        {
+            get
+            {
+                return this._modifiedon;
+            }
+            set
+            {
+                this.OnmodifiedonChanging(value);
+                this._modifiedon = value;
+                this.OnmodifiedonChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.DateTimeOffset> _modifiedon;
+        partial void OnmodifiedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void OnmodifiedonChanged();
+        /// <summary>
+        /// There are no comments for Property createdby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser createdby
+        {
+            get
+            {
+                return this._createdby;
+            }
+            set
+            {
+                this.OncreatedbyChanging(value);
+                this._createdby = value;
+                this.OncreatedbyChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser _createdby;
+        partial void OncreatedbyChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser value);
+        partial void OncreatedbyChanged();
+        /// <summary>
+        /// There are no comments for Property createdonbehalfby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser createdonbehalfby
+        {
+            get
+            {
+                return this._createdonbehalfby;
+            }
+            set
+            {
+                this.OncreatedonbehalfbyChanging(value);
+                this._createdonbehalfby = value;
+                this.OncreatedonbehalfbyChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser _createdonbehalfby;
+        partial void OncreatedonbehalfbyChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser value);
+        partial void OncreatedonbehalfbyChanged();
+        /// <summary>
+        /// There are no comments for Property modifiedby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser modifiedby
+        {
+            get
+            {
+                return this._modifiedby;
+            }
+            set
+            {
+                this.OnmodifiedbyChanging(value);
+                this._modifiedby = value;
+                this.OnmodifiedbyChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser _modifiedby;
+        partial void OnmodifiedbyChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser value);
+        partial void OnmodifiedbyChanged();
+        /// <summary>
+        /// There are no comments for Property modifiedonbehalfby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser modifiedonbehalfby
+        {
+            get
+            {
+                return this._modifiedonbehalfby;
+            }
+            set
+            {
+                this.OnmodifiedonbehalfbyChanging(value);
+                this._modifiedonbehalfby = value;
+                this.OnmodifiedonbehalfbyChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser _modifiedonbehalfby;
+        partial void OnmodifiedonbehalfbyChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser value);
+        partial void OnmodifiedonbehalfbyChanged();
+        /// <summary>
+        /// There are no comments for Property organizationid in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.organization organizationid
+        {
+            get
+            {
+                return this._organizationid;
+            }
+            set
+            {
+                this.OnorganizationidChanging(value);
+                this._organizationid = value;
+                this.OnorganizationidChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.organization _organizationid;
+        partial void OnorganizationidChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.organization value);
+        partial void OnorganizationidChanged();
+        /// <summary>
+        /// There are no comments for Property era_esssupportrate_SyncErrors in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror> era_esssupportrate_SyncErrors
+        {
+            get
+            {
+                return this._era_esssupportrate_SyncErrors;
+            }
+            set
+            {
+                this.Onera_esssupportrate_SyncErrorsChanging(value);
+                this._era_esssupportrate_SyncErrors = value;
+                this.Onera_esssupportrate_SyncErrorsChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror> _era_esssupportrate_SyncErrors = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror>();
+        partial void Onera_esssupportrate_SyncErrorsChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror> value);
+        partial void Onera_esssupportrate_SyncErrorsChanged();
+        /// <summary>
+        /// There are no comments for Property era_esssupportrate_DuplicateMatchingRecord in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> era_esssupportrate_DuplicateMatchingRecord
+        {
+            get
+            {
+                return this._era_esssupportrate_DuplicateMatchingRecord;
+            }
+            set
+            {
+                this.Onera_esssupportrate_DuplicateMatchingRecordChanging(value);
+                this._era_esssupportrate_DuplicateMatchingRecord = value;
+                this.Onera_esssupportrate_DuplicateMatchingRecordChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> _era_esssupportrate_DuplicateMatchingRecord = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord>();
+        partial void Onera_esssupportrate_DuplicateMatchingRecordChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> value);
+        partial void Onera_esssupportrate_DuplicateMatchingRecordChanged();
+        /// <summary>
+        /// There are no comments for Property era_esssupportrate_DuplicateBaseRecord in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> era_esssupportrate_DuplicateBaseRecord
+        {
+            get
+            {
+                return this._era_esssupportrate_DuplicateBaseRecord;
+            }
+            set
+            {
+                this.Onera_esssupportrate_DuplicateBaseRecordChanging(value);
+                this._era_esssupportrate_DuplicateBaseRecord = value;
+                this.Onera_esssupportrate_DuplicateBaseRecordChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> _era_esssupportrate_DuplicateBaseRecord = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord>();
+        partial void Onera_esssupportrate_DuplicateBaseRecordChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> value);
+        partial void Onera_esssupportrate_DuplicateBaseRecordChanged();
+        /// <summary>
+        /// There are no comments for Property era_esssupportrate_AsyncOperations in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation> era_esssupportrate_AsyncOperations
+        {
+            get
+            {
+                return this._era_esssupportrate_AsyncOperations;
+            }
+            set
+            {
+                this.Onera_esssupportrate_AsyncOperationsChanging(value);
+                this._era_esssupportrate_AsyncOperations = value;
+                this.Onera_esssupportrate_AsyncOperationsChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation> _era_esssupportrate_AsyncOperations = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation>();
+        partial void Onera_esssupportrate_AsyncOperationsChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation> value);
+        partial void Onera_esssupportrate_AsyncOperationsChanged();
+        /// <summary>
+        /// There are no comments for Property era_esssupportrate_MailboxTrackingFolders in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder> era_esssupportrate_MailboxTrackingFolders
+        {
+            get
+            {
+                return this._era_esssupportrate_MailboxTrackingFolders;
+            }
+            set
+            {
+                this.Onera_esssupportrate_MailboxTrackingFoldersChanging(value);
+                this._era_esssupportrate_MailboxTrackingFolders = value;
+                this.Onera_esssupportrate_MailboxTrackingFoldersChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder> _era_esssupportrate_MailboxTrackingFolders = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder>();
+        partial void Onera_esssupportrate_MailboxTrackingFoldersChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder> value);
+        partial void Onera_esssupportrate_MailboxTrackingFoldersChanged();
+        /// <summary>
+        /// There are no comments for Property era_esssupportrate_ProcessSession in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession> era_esssupportrate_ProcessSession
+        {
+            get
+            {
+                return this._era_esssupportrate_ProcessSession;
+            }
+            set
+            {
+                this.Onera_esssupportrate_ProcessSessionChanging(value);
+                this._era_esssupportrate_ProcessSession = value;
+                this.Onera_esssupportrate_ProcessSessionChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession> _era_esssupportrate_ProcessSession = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession>();
+        partial void Onera_esssupportrate_ProcessSessionChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession> value);
+        partial void Onera_esssupportrate_ProcessSessionChanged();
+        /// <summary>
+        /// There are no comments for Property era_esssupportrate_BulkDeleteFailures in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure> era_esssupportrate_BulkDeleteFailures
+        {
+            get
+            {
+                return this._era_esssupportrate_BulkDeleteFailures;
+            }
+            set
+            {
+                this.Onera_esssupportrate_BulkDeleteFailuresChanging(value);
+                this._era_esssupportrate_BulkDeleteFailures = value;
+                this.Onera_esssupportrate_BulkDeleteFailuresChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure> _era_esssupportrate_BulkDeleteFailures = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure>();
+        partial void Onera_esssupportrate_BulkDeleteFailuresChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure> value);
+        partial void Onera_esssupportrate_BulkDeleteFailuresChanged();
+        /// <summary>
+        /// There are no comments for Property era_esssupportrate_PrincipalObjectAttributeAccesses in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess> era_esssupportrate_PrincipalObjectAttributeAccesses
+        {
+            get
+            {
+                return this._era_esssupportrate_PrincipalObjectAttributeAccesses;
+            }
+            set
+            {
+                this.Onera_esssupportrate_PrincipalObjectAttributeAccessesChanging(value);
+                this._era_esssupportrate_PrincipalObjectAttributeAccesses = value;
+                this.Onera_esssupportrate_PrincipalObjectAttributeAccessesChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess> _era_esssupportrate_PrincipalObjectAttributeAccesses = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess>();
+        partial void Onera_esssupportrate_PrincipalObjectAttributeAccessesChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess> value);
+        partial void Onera_esssupportrate_PrincipalObjectAttributeAccessesChanged();
+        /// <summary>
+        /// There are no comments for Property era_SupportTypeId in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_support era_SupportTypeId
+        {
+            get
+            {
+                return this._era_SupportTypeId;
+            }
+            set
+            {
+                this.Onera_SupportTypeIdChanging(value);
+                this._era_SupportTypeId = value;
+                this.Onera_SupportTypeIdChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_support _era_SupportTypeId;
+        partial void Onera_SupportTypeIdChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_support value);
+        partial void Onera_SupportTypeIdChanged();
+        /// <summary>
+        /// There are no comments for Property transactioncurrencyid in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.transactioncurrency transactioncurrencyid
+        {
+            get
+            {
+                return this._transactioncurrencyid;
+            }
+            set
+            {
+                this.OntransactioncurrencyidChanging(value);
+                this._transactioncurrencyid = value;
+                this.OntransactioncurrencyidChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.transactioncurrency _transactioncurrencyid;
+        partial void OntransactioncurrencyidChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.transactioncurrency value);
+        partial void OntransactioncurrencyidChanged();
     }
         /// <summary>
         /// There are no comments for era_essteamareaSingle in the schema.
@@ -188778,6 +190233,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.contact> _era_era_essteamuser_contact_ReviewedBy;
+        /// <summary>
+        /// There are no comments for era_era_essteamuser_era_evacueesupport_IssuedBy in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> era_era_essteamuser_era_evacueesupport_IssuedBy
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_era_essteamuser_era_evacueesupport_IssuedBy == null))
+                {
+                    this._era_era_essteamuser_era_evacueesupport_IssuedBy = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>(GetPath("era_era_essteamuser_era_evacueesupport_IssuedBy"));
+                }
+                return this._era_era_essteamuser_era_evacueesupport_IssuedBy;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _era_era_essteamuser_era_evacueesupport_IssuedBy;
     }
         /// <summary>
         /// There are no comments for era_essteamuser in the schema.
@@ -189930,6 +191406,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.contact> _era_era_essteamuser_contact_ReviewedBy = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.contact>();
         partial void Onera_era_essteamuser_contact_ReviewedByChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.contact> value);
         partial void Onera_era_essteamuser_contact_ReviewedByChanged();
+        /// <summary>
+        /// There are no comments for Property era_era_essteamuser_era_evacueesupport_IssuedBy in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> era_era_essteamuser_era_evacueesupport_IssuedBy
+        {
+            get
+            {
+                return this._era_era_essteamuser_era_evacueesupport_IssuedBy;
+            }
+            set
+            {
+                this.Onera_era_essteamuser_era_evacueesupport_IssuedByChanging(value);
+                this._era_era_essteamuser_era_evacueesupport_IssuedBy = value;
+                this.Onera_era_essteamuser_era_evacueesupport_IssuedByChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _era_era_essteamuser_era_evacueesupport_IssuedBy = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>();
+        partial void Onera_era_essteamuser_era_evacueesupport_IssuedByChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> value);
+        partial void Onera_era_essteamuser_era_evacueesupport_IssuedByChanged();
     }
         /// <summary>
         /// There are no comments for era_evacuationfileSingle in the schema.
@@ -190458,6 +191955,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal> _era_era_evacuationfile_era_animal_ESSFileid;
+        /// <summary>
+        /// There are no comments for era_era_evacuationfile_era_evacueesupport_ESSFileId in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> era_era_evacuationfile_era_evacueesupport_ESSFileId
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_era_evacuationfile_era_evacueesupport_ESSFileId == null))
+                {
+                    this._era_era_evacuationfile_era_evacueesupport_ESSFileId = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>(GetPath("era_era_evacuationfile_era_evacueesupport_ESSFileId"));
+                }
+                return this._era_era_evacuationfile_era_evacueesupport_ESSFileId;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _era_era_evacuationfile_era_evacueesupport_ESSFileId;
     }
         /// <summary>
         /// There are no comments for era_evacuationfile in the schema.
@@ -190638,6 +192156,48 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void OnversionnumberChanging(global::System.Nullable<long> value);
         partial void OnversionnumberChanged();
         /// <summary>
+        /// There are no comments for Property era_numberofassessments in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_numberofassessments
+        {
+            get
+            {
+                return this._era_numberofassessments;
+            }
+            set
+            {
+                this.Onera_numberofassessmentsChanging(value);
+                this._era_numberofassessments = value;
+                this.Onera_numberofassessmentsChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_numberofassessments;
+        partial void Onera_numberofassessmentsChanging(global::System.Nullable<int> value);
+        partial void Onera_numberofassessmentsChanged();
+        /// <summary>
+        /// There are no comments for Property era_numberofassessments_state in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_numberofassessments_state
+        {
+            get
+            {
+                return this._era_numberofassessments_state;
+            }
+            set
+            {
+                this.Onera_numberofassessments_stateChanging(value);
+                this._era_numberofassessments_state = value;
+                this.Onera_numberofassessments_stateChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_numberofassessments_state;
+        partial void Onera_numberofassessments_stateChanging(global::System.Nullable<int> value);
+        partial void Onera_numberofassessments_stateChanged();
+        /// <summary>
         /// There are no comments for Property era_securityphrase in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -190701,6 +192261,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_totalhouseholdanimals_stateChanging(global::System.Nullable<int> value);
         partial void Onera_totalhouseholdanimals_stateChanged();
         /// <summary>
+        /// There are no comments for Property _era_currentneedsassessmentid_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _era_currentneedsassessmentid_value
+        {
+            get
+            {
+                return this.__era_currentneedsassessmentid_value;
+            }
+            set
+            {
+                this.On_era_currentneedsassessmentid_valueChanging(value);
+                this.__era_currentneedsassessmentid_value = value;
+                this.On_era_currentneedsassessmentid_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __era_currentneedsassessmentid_value;
+        partial void On_era_currentneedsassessmentid_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_era_currentneedsassessmentid_valueChanged();
+        /// <summary>
         /// There are no comments for Property _modifiedby_value in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -190722,26 +192303,26 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void On_modifiedby_valueChanging(global::System.Nullable<global::System.Guid> value);
         partial void On_modifiedby_valueChanged();
         /// <summary>
-        /// There are no comments for Property _era_currentneedsassessmentid_value in the schema.
+        /// There are no comments for Property statuscode in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _era_currentneedsassessmentid_value
+        public virtual global::System.Nullable<int> statuscode
         {
             get
             {
-                return this.__era_currentneedsassessmentid_value;
+                return this._statuscode;
             }
             set
             {
-                this.On_era_currentneedsassessmentid_valueChanging(value);
-                this.__era_currentneedsassessmentid_value = value;
-                this.On_era_currentneedsassessmentid_valueChanged();
+                this.OnstatuscodeChanging(value);
+                this._statuscode = value;
+                this.OnstatuscodeChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __era_currentneedsassessmentid_value;
-        partial void On_era_currentneedsassessmentid_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_era_currentneedsassessmentid_valueChanged();
+        private global::System.Nullable<int> _statuscode;
+        partial void OnstatuscodeChanging(global::System.Nullable<int> value);
+        partial void OnstatuscodeChanged();
         /// <summary>
         /// There are no comments for Property era_name in the schema.
         /// </summary>
@@ -190931,27 +192512,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Nullable<global::System.DateTimeOffset> _overriddencreatedon;
         partial void OnoverriddencreatedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
         partial void OnoverriddencreatedonChanged();
-        /// <summary>
-        /// There are no comments for Property statuscode in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> statuscode
-        {
-            get
-            {
-                return this._statuscode;
-            }
-            set
-            {
-                this.OnstatuscodeChanging(value);
-                this._statuscode = value;
-                this.OnstatuscodeChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _statuscode;
-        partial void OnstatuscodeChanging(global::System.Nullable<int> value);
-        partial void OnstatuscodeChanged();
         /// <summary>
         /// There are no comments for Property _createdby_value in the schema.
         /// </summary>
@@ -191204,6 +192764,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Nullable<global::System.Guid> __era_registrant_value;
         partial void On_era_registrant_valueChanging(global::System.Nullable<global::System.Guid> value);
         partial void On_era_registrant_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_numberofassessments_date in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.DateTimeOffset> era_numberofassessments_date
+        {
+            get
+            {
+                return this._era_numberofassessments_date;
+            }
+            set
+            {
+                this.Onera_numberofassessments_dateChanging(value);
+                this._era_numberofassessments_date = value;
+                this.Onera_numberofassessments_dateChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.DateTimeOffset> _era_numberofassessments_date;
+        partial void Onera_numberofassessments_dateChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void Onera_numberofassessments_dateChanged();
         /// <summary>
         /// There are no comments for Property era_totalhouseholdanimals in the schema.
         /// </summary>
@@ -191729,6 +193310,2295 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal> _era_era_evacuationfile_era_animal_ESSFileid = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal>();
         partial void Onera_era_evacuationfile_era_animal_ESSFileidChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal> value);
         partial void Onera_era_evacuationfile_era_animal_ESSFileidChanged();
+        /// <summary>
+        /// There are no comments for Property era_era_evacuationfile_era_evacueesupport_ESSFileId in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> era_era_evacuationfile_era_evacueesupport_ESSFileId
+        {
+            get
+            {
+                return this._era_era_evacuationfile_era_evacueesupport_ESSFileId;
+            }
+            set
+            {
+                this.Onera_era_evacuationfile_era_evacueesupport_ESSFileIdChanging(value);
+                this._era_era_evacuationfile_era_evacueesupport_ESSFileId = value;
+                this.Onera_era_evacuationfile_era_evacueesupport_ESSFileIdChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _era_era_evacuationfile_era_evacueesupport_ESSFileId = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>();
+        partial void Onera_era_evacuationfile_era_evacueesupport_ESSFileIdChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> value);
+        partial void Onera_era_evacuationfile_era_evacueesupport_ESSFileIdChanged();
+    }
+        /// <summary>
+        /// There are no comments for era_evacueesupportSingle in the schema.
+        /// </summary>
+    public partial class era_evacueesupportSingle : global::Microsoft.OData.Client.DataServiceQuerySingle<era_evacueesupport>
+    {
+        /// <summary>
+        /// Initialize a new era_evacueesupportSingle object.
+        /// </summary>
+        public era_evacueesupportSingle(global::Microsoft.OData.Client.DataServiceContext context, string path)
+            : base(context, path) {}
+
+        /// <summary>
+        /// Initialize a new era_evacueesupportSingle object.
+        /// </summary>
+        public era_evacueesupportSingle(global::Microsoft.OData.Client.DataServiceContext context, string path, bool isComposable)
+            : base(context, path, isComposable) {}
+
+        /// <summary>
+        /// Initialize a new era_evacueesupportSingle object.
+        /// </summary>
+        public era_evacueesupportSingle(global::Microsoft.OData.Client.DataServiceQuerySingle<era_evacueesupport> query)
+            : base(query) {}
+
+        /// <summary>
+        /// There are no comments for createdby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle createdby
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._createdby == null))
+                {
+                    this._createdby = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle(this.Context, GetPath("createdby"));
+                }
+                return this._createdby;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle _createdby;
+        /// <summary>
+        /// There are no comments for createdonbehalfby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle createdonbehalfby
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._createdonbehalfby == null))
+                {
+                    this._createdonbehalfby = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle(this.Context, GetPath("createdonbehalfby"));
+                }
+                return this._createdonbehalfby;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle _createdonbehalfby;
+        /// <summary>
+        /// There are no comments for modifiedby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle modifiedby
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._modifiedby == null))
+                {
+                    this._modifiedby = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle(this.Context, GetPath("modifiedby"));
+                }
+                return this._modifiedby;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle _modifiedby;
+        /// <summary>
+        /// There are no comments for modifiedonbehalfby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle modifiedonbehalfby
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._modifiedonbehalfby == null))
+                {
+                    this._modifiedonbehalfby = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle(this.Context, GetPath("modifiedonbehalfby"));
+                }
+                return this._modifiedonbehalfby;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle _modifiedonbehalfby;
+        /// <summary>
+        /// There are no comments for owninguser in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle owninguser
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._owninguser == null))
+                {
+                    this._owninguser = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle(this.Context, GetPath("owninguser"));
+                }
+                return this._owninguser;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle _owninguser;
+        /// <summary>
+        /// There are no comments for owningteam in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.teamSingle owningteam
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._owningteam == null))
+                {
+                    this._owningteam = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.teamSingle(this.Context, GetPath("owningteam"));
+                }
+                return this._owningteam;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.teamSingle _owningteam;
+        /// <summary>
+        /// There are no comments for ownerid in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalSingle ownerid
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._ownerid == null))
+                {
+                    this._ownerid = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalSingle(this.Context, GetPath("ownerid"));
+                }
+                return this._ownerid;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalSingle _ownerid;
+        /// <summary>
+        /// There are no comments for owningbusinessunit in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.businessunitSingle owningbusinessunit
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._owningbusinessunit == null))
+                {
+                    this._owningbusinessunit = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.businessunitSingle(this.Context, GetPath("owningbusinessunit"));
+                }
+                return this._owningbusinessunit;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.businessunitSingle _owningbusinessunit;
+        /// <summary>
+        /// There are no comments for era_evacueesupport_SyncErrors in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror> era_evacueesupport_SyncErrors
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_evacueesupport_SyncErrors == null))
+                {
+                    this._era_evacueesupport_SyncErrors = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror>(GetPath("era_evacueesupport_SyncErrors"));
+                }
+                return this._era_evacueesupport_SyncErrors;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror> _era_evacueesupport_SyncErrors;
+        /// <summary>
+        /// There are no comments for era_evacueesupport_DuplicateMatchingRecord in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> era_evacueesupport_DuplicateMatchingRecord
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_evacueesupport_DuplicateMatchingRecord == null))
+                {
+                    this._era_evacueesupport_DuplicateMatchingRecord = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord>(GetPath("era_evacueesupport_DuplicateMatchingRecord"));
+                }
+                return this._era_evacueesupport_DuplicateMatchingRecord;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> _era_evacueesupport_DuplicateMatchingRecord;
+        /// <summary>
+        /// There are no comments for era_evacueesupport_DuplicateBaseRecord in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> era_evacueesupport_DuplicateBaseRecord
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_evacueesupport_DuplicateBaseRecord == null))
+                {
+                    this._era_evacueesupport_DuplicateBaseRecord = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord>(GetPath("era_evacueesupport_DuplicateBaseRecord"));
+                }
+                return this._era_evacueesupport_DuplicateBaseRecord;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> _era_evacueesupport_DuplicateBaseRecord;
+        /// <summary>
+        /// There are no comments for era_evacueesupport_AsyncOperations in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation> era_evacueesupport_AsyncOperations
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_evacueesupport_AsyncOperations == null))
+                {
+                    this._era_evacueesupport_AsyncOperations = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation>(GetPath("era_evacueesupport_AsyncOperations"));
+                }
+                return this._era_evacueesupport_AsyncOperations;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation> _era_evacueesupport_AsyncOperations;
+        /// <summary>
+        /// There are no comments for era_evacueesupport_MailboxTrackingFolders in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder> era_evacueesupport_MailboxTrackingFolders
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_evacueesupport_MailboxTrackingFolders == null))
+                {
+                    this._era_evacueesupport_MailboxTrackingFolders = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder>(GetPath("era_evacueesupport_MailboxTrackingFolders"));
+                }
+                return this._era_evacueesupport_MailboxTrackingFolders;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder> _era_evacueesupport_MailboxTrackingFolders;
+        /// <summary>
+        /// There are no comments for era_evacueesupport_ProcessSession in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession> era_evacueesupport_ProcessSession
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_evacueesupport_ProcessSession == null))
+                {
+                    this._era_evacueesupport_ProcessSession = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession>(GetPath("era_evacueesupport_ProcessSession"));
+                }
+                return this._era_evacueesupport_ProcessSession;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession> _era_evacueesupport_ProcessSession;
+        /// <summary>
+        /// There are no comments for era_evacueesupport_BulkDeleteFailures in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure> era_evacueesupport_BulkDeleteFailures
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_evacueesupport_BulkDeleteFailures == null))
+                {
+                    this._era_evacueesupport_BulkDeleteFailures = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure>(GetPath("era_evacueesupport_BulkDeleteFailures"));
+                }
+                return this._era_evacueesupport_BulkDeleteFailures;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure> _era_evacueesupport_BulkDeleteFailures;
+        /// <summary>
+        /// There are no comments for era_evacueesupport_PrincipalObjectAttributeAccesses in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess> era_evacueesupport_PrincipalObjectAttributeAccesses
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_evacueesupport_PrincipalObjectAttributeAccesses == null))
+                {
+                    this._era_evacueesupport_PrincipalObjectAttributeAccesses = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess>(GetPath("era_evacueesupport_PrincipalObjectAttributeAccesses"));
+                }
+                return this._era_evacueesupport_PrincipalObjectAttributeAccesses;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess> _era_evacueesupport_PrincipalObjectAttributeAccesses;
+        /// <summary>
+        /// There are no comments for era_SupplierId in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierSingle era_SupplierId
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_SupplierId == null))
+                {
+                    this._era_SupplierId = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierSingle(this.Context, GetPath("era_SupplierId"));
+                }
+                return this._era_SupplierId;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierSingle _era_SupplierId;
+        /// <summary>
+        /// There are no comments for transactioncurrencyid in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.transactioncurrencySingle transactioncurrencyid
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._transactioncurrencyid == null))
+                {
+                    this._transactioncurrencyid = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.transactioncurrencySingle(this.Context, GetPath("transactioncurrencyid"));
+                }
+                return this._transactioncurrencyid;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.transactioncurrencySingle _transactioncurrencyid;
+        /// <summary>
+        /// There are no comments for era_SupportTypeId in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supportSingle era_SupportTypeId
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_SupportTypeId == null))
+                {
+                    this._era_SupportTypeId = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supportSingle(this.Context, GetPath("era_SupportTypeId"));
+                }
+                return this._era_SupportTypeId;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supportSingle _era_SupportTypeId;
+        /// <summary>
+        /// There are no comments for era_era_evacueesupport_era_householdmember in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember> era_era_evacueesupport_era_householdmember
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_era_evacueesupport_era_householdmember == null))
+                {
+                    this._era_era_evacueesupport_era_householdmember = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember>(GetPath("era_era_evacueesupport_era_householdmember"));
+                }
+                return this._era_era_evacueesupport_era_householdmember;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember> _era_era_evacueesupport_era_householdmember;
+        /// <summary>
+        /// There are no comments for era_NeedsAssessmentID in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_needassessmentSingle era_NeedsAssessmentID
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_NeedsAssessmentID == null))
+                {
+                    this._era_NeedsAssessmentID = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_needassessmentSingle(this.Context, GetPath("era_NeedsAssessmentID"));
+                }
+                return this._era_NeedsAssessmentID;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_needassessmentSingle _era_NeedsAssessmentID;
+        /// <summary>
+        /// There are no comments for era_EvacuationFileId in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacuationfileSingle era_EvacuationFileId
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_EvacuationFileId == null))
+                {
+                    this._era_EvacuationFileId = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacuationfileSingle(this.Context, GetPath("era_EvacuationFileId"));
+                }
+                return this._era_EvacuationFileId;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacuationfileSingle _era_EvacuationFileId;
+        /// <summary>
+        /// There are no comments for era_GroupLodgingCityID in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_jurisdictionSingle era_GroupLodgingCityID
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_GroupLodgingCityID == null))
+                {
+                    this._era_GroupLodgingCityID = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_jurisdictionSingle(this.Context, GetPath("era_GroupLodgingCityID"));
+                }
+                return this._era_GroupLodgingCityID;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_jurisdictionSingle _era_GroupLodgingCityID;
+        /// <summary>
+        /// There are no comments for era_IssuedById in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamuserSingle era_IssuedById
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_IssuedById == null))
+                {
+                    this._era_IssuedById = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamuserSingle(this.Context, GetPath("era_IssuedById"));
+                }
+                return this._era_IssuedById;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamuserSingle _era_IssuedById;
+    }
+        /// <summary>
+        /// There are no comments for era_evacueesupport in the schema.
+        /// </summary>
+    /// <KeyProperties>
+    /// era_evacueesupportid
+    /// </KeyProperties>
+    [global::Microsoft.OData.Client.Key("era_evacueesupportid")]
+    public partial class era_evacueesupport : crmbaseentity
+    {
+        /// <summary>
+        /// Create a new era_evacueesupport object.
+        /// </summary>
+        /// <param name="createdby">Initial value of createdby.</param>
+        /// <param name="createdonbehalfby">Initial value of createdonbehalfby.</param>
+        /// <param name="modifiedby">Initial value of modifiedby.</param>
+        /// <param name="modifiedonbehalfby">Initial value of modifiedonbehalfby.</param>
+        /// <param name="owninguser">Initial value of owninguser.</param>
+        /// <param name="owningteam">Initial value of owningteam.</param>
+        /// <param name="ownerid">Initial value of ownerid.</param>
+        /// <param name="owningbusinessunit">Initial value of owningbusinessunit.</param>
+        /// <param name="era_SupplierId">Initial value of era_SupplierId.</param>
+        /// <param name="transactioncurrencyid">Initial value of transactioncurrencyid.</param>
+        /// <param name="era_SupportTypeId">Initial value of era_SupportTypeId.</param>
+        /// <param name="era_NeedsAssessmentID">Initial value of era_NeedsAssessmentID.</param>
+        /// <param name="era_EvacuationFileId">Initial value of era_EvacuationFileId.</param>
+        /// <param name="era_GroupLodgingCityID">Initial value of era_GroupLodgingCityID.</param>
+        /// <param name="era_IssuedById">Initial value of era_IssuedById.</param>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public static era_evacueesupport Createera_evacueesupport(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser createdby, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser createdonbehalfby, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser modifiedby, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser modifiedonbehalfby, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser owninguser, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.team owningteam, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principal ownerid, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.businessunit owningbusinessunit, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplier era_SupplierId, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.transactioncurrency transactioncurrencyid, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_support era_SupportTypeId, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_needassessment era_NeedsAssessmentID, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacuationfile era_EvacuationFileId, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_jurisdiction era_GroupLodgingCityID, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamuser era_IssuedById)
+        {
+            era_evacueesupport era_evacueesupport = new era_evacueesupport();
+            if ((createdby == null))
+            {
+                throw new global::System.ArgumentNullException("createdby");
+            }
+            era_evacueesupport.createdby = createdby;
+            if ((createdonbehalfby == null))
+            {
+                throw new global::System.ArgumentNullException("createdonbehalfby");
+            }
+            era_evacueesupport.createdonbehalfby = createdonbehalfby;
+            if ((modifiedby == null))
+            {
+                throw new global::System.ArgumentNullException("modifiedby");
+            }
+            era_evacueesupport.modifiedby = modifiedby;
+            if ((modifiedonbehalfby == null))
+            {
+                throw new global::System.ArgumentNullException("modifiedonbehalfby");
+            }
+            era_evacueesupport.modifiedonbehalfby = modifiedonbehalfby;
+            if ((owninguser == null))
+            {
+                throw new global::System.ArgumentNullException("owninguser");
+            }
+            era_evacueesupport.owninguser = owninguser;
+            if ((owningteam == null))
+            {
+                throw new global::System.ArgumentNullException("owningteam");
+            }
+            era_evacueesupport.owningteam = owningteam;
+            if ((ownerid == null))
+            {
+                throw new global::System.ArgumentNullException("ownerid");
+            }
+            era_evacueesupport.ownerid = ownerid;
+            if ((owningbusinessunit == null))
+            {
+                throw new global::System.ArgumentNullException("owningbusinessunit");
+            }
+            era_evacueesupport.owningbusinessunit = owningbusinessunit;
+            if ((era_SupplierId == null))
+            {
+                throw new global::System.ArgumentNullException("era_SupplierId");
+            }
+            era_evacueesupport.era_SupplierId = era_SupplierId;
+            if ((transactioncurrencyid == null))
+            {
+                throw new global::System.ArgumentNullException("transactioncurrencyid");
+            }
+            era_evacueesupport.transactioncurrencyid = transactioncurrencyid;
+            if ((era_SupportTypeId == null))
+            {
+                throw new global::System.ArgumentNullException("era_SupportTypeId");
+            }
+            era_evacueesupport.era_SupportTypeId = era_SupportTypeId;
+            if ((era_NeedsAssessmentID == null))
+            {
+                throw new global::System.ArgumentNullException("era_NeedsAssessmentID");
+            }
+            era_evacueesupport.era_NeedsAssessmentID = era_NeedsAssessmentID;
+            if ((era_EvacuationFileId == null))
+            {
+                throw new global::System.ArgumentNullException("era_EvacuationFileId");
+            }
+            era_evacueesupport.era_EvacuationFileId = era_EvacuationFileId;
+            if ((era_GroupLodgingCityID == null))
+            {
+                throw new global::System.ArgumentNullException("era_GroupLodgingCityID");
+            }
+            era_evacueesupport.era_GroupLodgingCityID = era_GroupLodgingCityID;
+            if ((era_IssuedById == null))
+            {
+                throw new global::System.ArgumentNullException("era_IssuedById");
+            }
+            era_evacueesupport.era_IssuedById = era_IssuedById;
+            return era_evacueesupport;
+        }
+        /// <summary>
+        /// There are no comments for Property timezoneruleversionnumber in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> timezoneruleversionnumber
+        {
+            get
+            {
+                return this._timezoneruleversionnumber;
+            }
+            set
+            {
+                this.OntimezoneruleversionnumberChanging(value);
+                this._timezoneruleversionnumber = value;
+                this.OntimezoneruleversionnumberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _timezoneruleversionnumber;
+        partial void OntimezoneruleversionnumberChanging(global::System.Nullable<int> value);
+        partial void OntimezoneruleversionnumberChanged();
+        /// <summary>
+        /// There are no comments for Property _transactioncurrencyid_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _transactioncurrencyid_value
+        {
+            get
+            {
+                return this.__transactioncurrencyid_value;
+            }
+            set
+            {
+                this.On_transactioncurrencyid_valueChanging(value);
+                this.__transactioncurrencyid_value = value;
+                this.On_transactioncurrencyid_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __transactioncurrencyid_value;
+        partial void On_transactioncurrencyid_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_transactioncurrencyid_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_fromaddress in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_fromaddress
+        {
+            get
+            {
+                return this._era_fromaddress;
+            }
+            set
+            {
+                this.Onera_fromaddressChanging(value);
+                this._era_fromaddress = value;
+                this.Onera_fromaddressChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_fromaddress;
+        partial void Onera_fromaddressChanging(string value);
+        partial void Onera_fromaddressChanged();
+        /// <summary>
+        /// There are no comments for Property _owningbusinessunit_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _owningbusinessunit_value
+        {
+            get
+            {
+                return this.__owningbusinessunit_value;
+            }
+            set
+            {
+                this.On_owningbusinessunit_valueChanging(value);
+                this.__owningbusinessunit_value = value;
+                this.On_owningbusinessunit_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __owningbusinessunit_value;
+        partial void On_owningbusinessunit_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_owningbusinessunit_valueChanged();
+        /// <summary>
+        /// There are no comments for Property _era_issuedbyid_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _era_issuedbyid_value
+        {
+            get
+            {
+                return this.__era_issuedbyid_value;
+            }
+            set
+            {
+                this.On_era_issuedbyid_valueChanging(value);
+                this.__era_issuedbyid_value = value;
+                this.On_era_issuedbyid_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __era_issuedbyid_value;
+        partial void On_era_issuedbyid_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_era_issuedbyid_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_lodgingcity in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_lodgingcity
+        {
+            get
+            {
+                return this._era_lodgingcity;
+            }
+            set
+            {
+                this.Onera_lodgingcityChanging(value);
+                this._era_lodgingcity = value;
+                this.Onera_lodgingcityChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_lodgingcity;
+        partial void Onera_lodgingcityChanging(string value);
+        partial void Onera_lodgingcityChanged();
+        /// <summary>
+        /// There are no comments for Property era_name in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_name
+        {
+            get
+            {
+                return this._era_name;
+            }
+            set
+            {
+                this.Onera_nameChanging(value);
+                this._era_name = value;
+                this.Onera_nameChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_name;
+        partial void Onera_nameChanging(string value);
+        partial void Onera_nameChanged();
+        /// <summary>
+        /// There are no comments for Property era_validto in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.DateTimeOffset> era_validto
+        {
+            get
+            {
+                return this._era_validto;
+            }
+            set
+            {
+                this.Onera_validtoChanging(value);
+                this._era_validto = value;
+                this.Onera_validtoChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.DateTimeOffset> _era_validto;
+        partial void Onera_validtoChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void Onera_validtoChanged();
+        /// <summary>
+        /// There are no comments for Property modifiedon in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.DateTimeOffset> modifiedon
+        {
+            get
+            {
+                return this._modifiedon;
+            }
+            set
+            {
+                this.OnmodifiedonChanging(value);
+                this._modifiedon = value;
+                this.OnmodifiedonChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.DateTimeOffset> _modifiedon;
+        partial void OnmodifiedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void OnmodifiedonChanged();
+        /// <summary>
+        /// There are no comments for Property era_numberofdinners in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_numberofdinners
+        {
+            get
+            {
+                return this._era_numberofdinners;
+            }
+            set
+            {
+                this.Onera_numberofdinnersChanging(value);
+                this._era_numberofdinners = value;
+                this.Onera_numberofdinnersChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_numberofdinners;
+        partial void Onera_numberofdinnersChanging(global::System.Nullable<int> value);
+        partial void Onera_numberofdinnersChanged();
+        /// <summary>
+        /// There are no comments for Property era_supporttype in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_supporttype
+        {
+            get
+            {
+                return this._era_supporttype;
+            }
+            set
+            {
+                this.Onera_supporttypeChanging(value);
+                this._era_supporttype = value;
+                this.Onera_supporttypeChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_supporttype;
+        partial void Onera_supporttypeChanging(global::System.Nullable<int> value);
+        partial void Onera_supporttypeChanged();
+        /// <summary>
+        /// There are no comments for Property _ownerid_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _ownerid_value
+        {
+            get
+            {
+                return this.__ownerid_value;
+            }
+            set
+            {
+                this.On_ownerid_valueChanging(value);
+                this.__ownerid_value = value;
+                this.On_ownerid_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __ownerid_value;
+        partial void On_ownerid_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_ownerid_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_totalamount_base in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<decimal> era_totalamount_base
+        {
+            get
+            {
+                return this._era_totalamount_base;
+            }
+            set
+            {
+                this.Onera_totalamount_baseChanging(value);
+                this._era_totalamount_base = value;
+                this.Onera_totalamount_baseChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<decimal> _era_totalamount_base;
+        partial void Onera_totalamount_baseChanging(global::System.Nullable<decimal> value);
+        partial void Onera_totalamount_baseChanged();
+        /// <summary>
+        /// There are no comments for Property _era_needsassessmentid_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _era_needsassessmentid_value
+        {
+            get
+            {
+                return this.__era_needsassessmentid_value;
+            }
+            set
+            {
+                this.On_era_needsassessmentid_valueChanging(value);
+                this.__era_needsassessmentid_value = value;
+                this.On_era_needsassessmentid_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __era_needsassessmentid_value;
+        partial void On_era_needsassessmentid_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_era_needsassessmentid_valueChanged();
+        /// <summary>
+        /// There are no comments for Property _owninguser_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _owninguser_value
+        {
+            get
+            {
+                return this.__owninguser_value;
+            }
+            set
+            {
+                this.On_owninguser_valueChanging(value);
+                this.__owninguser_value = value;
+                this.On_owninguser_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __owninguser_value;
+        partial void On_owninguser_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_owninguser_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_extremewinterconditions in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_extremewinterconditions
+        {
+            get
+            {
+                return this._era_extremewinterconditions;
+            }
+            set
+            {
+                this.Onera_extremewinterconditionsChanging(value);
+                this._era_extremewinterconditions = value;
+                this.Onera_extremewinterconditionsChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_extremewinterconditions;
+        partial void Onera_extremewinterconditionsChanging(global::System.Nullable<int> value);
+        partial void Onera_extremewinterconditionsChanged();
+        /// <summary>
+        /// There are no comments for Property importsequencenumber in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> importsequencenumber
+        {
+            get
+            {
+                return this._importsequencenumber;
+            }
+            set
+            {
+                this.OnimportsequencenumberChanging(value);
+                this._importsequencenumber = value;
+                this.OnimportsequencenumberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _importsequencenumber;
+        partial void OnimportsequencenumberChanging(global::System.Nullable<int> value);
+        partial void OnimportsequencenumberChanged();
+        /// <summary>
+        /// There are no comments for Property era_suppliernote in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_suppliernote
+        {
+            get
+            {
+                return this._era_suppliernote;
+            }
+            set
+            {
+                this.Onera_suppliernoteChanging(value);
+                this._era_suppliernote = value;
+                this.Onera_suppliernoteChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_suppliernote;
+        partial void Onera_suppliernoteChanging(string value);
+        partial void Onera_suppliernoteChanged();
+        /// <summary>
+        /// There are no comments for Property era_lodgingaddress in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_lodgingaddress
+        {
+            get
+            {
+                return this._era_lodgingaddress;
+            }
+            set
+            {
+                this.Onera_lodgingaddressChanging(value);
+                this._era_lodgingaddress = value;
+                this.Onera_lodgingaddressChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_lodgingaddress;
+        partial void Onera_lodgingaddressChanging(string value);
+        partial void Onera_lodgingaddressChanged();
+        /// <summary>
+        /// There are no comments for Property era_numberofmeals in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_numberofmeals
+        {
+            get
+            {
+                return this._era_numberofmeals;
+            }
+            set
+            {
+                this.Onera_numberofmealsChanging(value);
+                this._era_numberofmeals = value;
+                this.Onera_numberofmealsChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_numberofmeals;
+        partial void Onera_numberofmealsChanging(global::System.Nullable<int> value);
+        partial void Onera_numberofmealsChanged();
+        /// <summary>
+        /// There are no comments for Property era_voidreason in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_voidreason
+        {
+            get
+            {
+                return this._era_voidreason;
+            }
+            set
+            {
+                this.Onera_voidreasonChanging(value);
+                this._era_voidreason = value;
+                this.Onera_voidreasonChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_voidreason;
+        partial void Onera_voidreasonChanging(global::System.Nullable<int> value);
+        partial void Onera_voidreasonChanged();
+        /// <summary>
+        /// There are no comments for Property era_toaddress in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_toaddress
+        {
+            get
+            {
+                return this._era_toaddress;
+            }
+            set
+            {
+                this.Onera_toaddressChanging(value);
+                this._era_toaddress = value;
+                this.Onera_toaddressChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_toaddress;
+        partial void Onera_toaddressChanging(string value);
+        partial void Onera_toaddressChanged();
+        /// <summary>
+        /// There are no comments for Property era_billetinglodgingcity in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_billetinglodgingcity
+        {
+            get
+            {
+                return this._era_billetinglodgingcity;
+            }
+            set
+            {
+                this.Onera_billetinglodgingcityChanging(value);
+                this._era_billetinglodgingcity = value;
+                this.Onera_billetinglodgingcityChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_billetinglodgingcity;
+        partial void Onera_billetinglodgingcityChanging(string value);
+        partial void Onera_billetinglodgingcityChanged();
+        /// <summary>
+        /// There are no comments for Property _modifiedonbehalfby_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _modifiedonbehalfby_value
+        {
+            get
+            {
+                return this.__modifiedonbehalfby_value;
+            }
+            set
+            {
+                this.On_modifiedonbehalfby_valueChanging(value);
+                this.__modifiedonbehalfby_value = value;
+                this.On_modifiedonbehalfby_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __modifiedonbehalfby_value;
+        partial void On_modifiedonbehalfby_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_modifiedonbehalfby_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_lodgingcontactnumber in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_lodgingcontactnumber
+        {
+            get
+            {
+                return this._era_lodgingcontactnumber;
+            }
+            set
+            {
+                this.Onera_lodgingcontactnumberChanging(value);
+                this._era_lodgingcontactnumber = value;
+                this.Onera_lodgingcontactnumberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_lodgingcontactnumber;
+        partial void Onera_lodgingcontactnumberChanging(string value);
+        partial void Onera_lodgingcontactnumberChanged();
+        /// <summary>
+        /// There are no comments for Property era_validfrom in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.DateTimeOffset> era_validfrom
+        {
+            get
+            {
+                return this._era_validfrom;
+            }
+            set
+            {
+                this.Onera_validfromChanging(value);
+                this._era_validfrom = value;
+                this.Onera_validfromChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.DateTimeOffset> _era_validfrom;
+        partial void Onera_validfromChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void Onera_validfromChanged();
+        /// <summary>
+        /// There are no comments for Property statecode in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> statecode
+        {
+            get
+            {
+                return this._statecode;
+            }
+            set
+            {
+                this.OnstatecodeChanging(value);
+                this._statecode = value;
+                this.OnstatecodeChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _statecode;
+        partial void OnstatecodeChanging(global::System.Nullable<int> value);
+        partial void OnstatecodeChanged();
+        /// <summary>
+        /// There are no comments for Property era_numberofnights in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_numberofnights
+        {
+            get
+            {
+                return this._era_numberofnights;
+            }
+            set
+            {
+                this.Onera_numberofnightsChanging(value);
+                this._era_numberofnights = value;
+                this.Onera_numberofnightsChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_numberofnights;
+        partial void Onera_numberofnightsChanging(global::System.Nullable<int> value);
+        partial void Onera_numberofnightsChanged();
+        /// <summary>
+        /// There are no comments for Property era_totalamount in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<decimal> era_totalamount
+        {
+            get
+            {
+                return this._era_totalamount;
+            }
+            set
+            {
+                this.Onera_totalamountChanging(value);
+                this._era_totalamount = value;
+                this.Onera_totalamountChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<decimal> _era_totalamount;
+        partial void Onera_totalamountChanging(global::System.Nullable<decimal> value);
+        partial void Onera_totalamountChanged();
+        /// <summary>
+        /// There are no comments for Property era_supportdeliverytype in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_supportdeliverytype
+        {
+            get
+            {
+                return this._era_supportdeliverytype;
+            }
+            set
+            {
+                this.Onera_supportdeliverytypeChanging(value);
+                this._era_supportdeliverytype = value;
+                this.Onera_supportdeliverytypeChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_supportdeliverytype;
+        partial void Onera_supportdeliverytypeChanging(global::System.Nullable<int> value);
+        partial void Onera_supportdeliverytypeChanged();
+        /// <summary>
+        /// There are no comments for Property era_lodgingemailaddress in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_lodgingemailaddress
+        {
+            get
+            {
+                return this._era_lodgingemailaddress;
+            }
+            set
+            {
+                this.Onera_lodgingemailaddressChanging(value);
+                this._era_lodgingemailaddress = value;
+                this.Onera_lodgingemailaddressChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_lodgingemailaddress;
+        partial void Onera_lodgingemailaddressChanging(string value);
+        partial void Onera_lodgingemailaddressChanged();
+        /// <summary>
+        /// There are no comments for Property _era_supplierid_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _era_supplierid_value
+        {
+            get
+            {
+                return this.__era_supplierid_value;
+            }
+            set
+            {
+                this.On_era_supplierid_valueChanging(value);
+                this.__era_supplierid_value = value;
+                this.On_era_supplierid_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __era_supplierid_value;
+        partial void On_era_supplierid_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_era_supplierid_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_approveditems in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_approveditems
+        {
+            get
+            {
+                return this._era_approveditems;
+            }
+            set
+            {
+                this.Onera_approveditemsChanging(value);
+                this._era_approveditems = value;
+                this.Onera_approveditemsChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_approveditems;
+        partial void Onera_approveditemsChanging(string value);
+        partial void Onera_approveditemsChanged();
+        /// <summary>
+        /// There are no comments for Property _owningteam_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _owningteam_value
+        {
+            get
+            {
+                return this.__owningteam_value;
+            }
+            set
+            {
+                this.On_owningteam_valueChanging(value);
+                this.__owningteam_value = value;
+                this.On_owningteam_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __owningteam_value;
+        partial void On_owningteam_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_owningteam_valueChanged();
+        /// <summary>
+        /// There are no comments for Property _createdby_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _createdby_value
+        {
+            get
+            {
+                return this.__createdby_value;
+            }
+            set
+            {
+                this.On_createdby_valueChanging(value);
+                this.__createdby_value = value;
+                this.On_createdby_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __createdby_value;
+        partial void On_createdby_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_createdby_valueChanged();
+        /// <summary>
+        /// There are no comments for Property utcconversiontimezonecode in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> utcconversiontimezonecode
+        {
+            get
+            {
+                return this._utcconversiontimezonecode;
+            }
+            set
+            {
+                this.OnutcconversiontimezonecodeChanging(value);
+                this._utcconversiontimezonecode = value;
+                this.OnutcconversiontimezonecodeChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _utcconversiontimezonecode;
+        partial void OnutcconversiontimezonecodeChanging(global::System.Nullable<int> value);
+        partial void OnutcconversiontimezonecodeChanged();
+        /// <summary>
+        /// There are no comments for Property exchangerate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<decimal> exchangerate
+        {
+            get
+            {
+                return this._exchangerate;
+            }
+            set
+            {
+                this.OnexchangerateChanging(value);
+                this._exchangerate = value;
+                this.OnexchangerateChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<decimal> _exchangerate;
+        partial void OnexchangerateChanging(global::System.Nullable<decimal> value);
+        partial void OnexchangerateChanged();
+        /// <summary>
+        /// There are no comments for Property era_numberofrooms in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_numberofrooms
+        {
+            get
+            {
+                return this._era_numberofrooms;
+            }
+            set
+            {
+                this.Onera_numberofroomsChanging(value);
+                this._era_numberofrooms = value;
+                this.Onera_numberofroomsChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_numberofrooms;
+        partial void Onera_numberofroomsChanging(global::System.Nullable<int> value);
+        partial void Onera_numberofroomsChanged();
+        /// <summary>
+        /// There are no comments for Property era_lodgingname in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_lodgingname
+        {
+            get
+            {
+                return this._era_lodgingname;
+            }
+            set
+            {
+                this.Onera_lodgingnameChanging(value);
+                this._era_lodgingname = value;
+                this.Onera_lodgingnameChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_lodgingname;
+        partial void Onera_lodgingnameChanging(string value);
+        partial void Onera_lodgingnameChanged();
+        /// <summary>
+        /// There are no comments for Property statuscode in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> statuscode
+        {
+            get
+            {
+                return this._statuscode;
+            }
+            set
+            {
+                this.OnstatuscodeChanging(value);
+                this._statuscode = value;
+                this.OnstatuscodeChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _statuscode;
+        partial void OnstatuscodeChanging(global::System.Nullable<int> value);
+        partial void OnstatuscodeChanged();
+        /// <summary>
+        /// There are no comments for Property era_evacueesupportid in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> era_evacueesupportid
+        {
+            get
+            {
+                return this._era_evacueesupportid;
+            }
+            set
+            {
+                this.Onera_evacueesupportidChanging(value);
+                this._era_evacueesupportid = value;
+                this.Onera_evacueesupportidChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> _era_evacueesupportid;
+        partial void Onera_evacueesupportidChanging(global::System.Nullable<global::System.Guid> value);
+        partial void Onera_evacueesupportidChanged();
+        /// <summary>
+        /// There are no comments for Property _era_supporttypeid_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _era_supporttypeid_value
+        {
+            get
+            {
+                return this.__era_supporttypeid_value;
+            }
+            set
+            {
+                this.On_era_supporttypeid_valueChanging(value);
+                this.__era_supporttypeid_value = value;
+                this.On_era_supporttypeid_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __era_supporttypeid_value;
+        partial void On_era_supporttypeid_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_era_supporttypeid_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_numberofbreakfasts in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_numberofbreakfasts
+        {
+            get
+            {
+                return this._era_numberofbreakfasts;
+            }
+            set
+            {
+                this.Onera_numberofbreakfastsChanging(value);
+                this._era_numberofbreakfasts = value;
+                this.Onera_numberofbreakfastsChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_numberofbreakfasts;
+        partial void Onera_numberofbreakfastsChanging(global::System.Nullable<int> value);
+        partial void Onera_numberofbreakfastsChanged();
+        /// <summary>
+        /// There are no comments for Property overriddencreatedon in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.DateTimeOffset> overriddencreatedon
+        {
+            get
+            {
+                return this._overriddencreatedon;
+            }
+            set
+            {
+                this.OnoverriddencreatedonChanging(value);
+                this._overriddencreatedon = value;
+                this.OnoverriddencreatedonChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.DateTimeOffset> _overriddencreatedon;
+        partial void OnoverriddencreatedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void OnoverriddencreatedonChanged();
+        /// <summary>
+        /// There are no comments for Property _createdonbehalfby_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _createdonbehalfby_value
+        {
+            get
+            {
+                return this.__createdonbehalfby_value;
+            }
+            set
+            {
+                this.On_createdonbehalfby_valueChanging(value);
+                this.__createdonbehalfby_value = value;
+                this.On_createdonbehalfby_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __createdonbehalfby_value;
+        partial void On_createdonbehalfby_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_createdonbehalfby_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_purchaserofgoods in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_purchaserofgoods
+        {
+            get
+            {
+                return this._era_purchaserofgoods;
+            }
+            set
+            {
+                this.Onera_purchaserofgoodsChanging(value);
+                this._era_purchaserofgoods = value;
+                this.Onera_purchaserofgoodsChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_purchaserofgoods;
+        partial void Onera_purchaserofgoodsChanging(string value);
+        partial void Onera_purchaserofgoodsChanged();
+        /// <summary>
+        /// There are no comments for Property _era_evacuationfileid_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _era_evacuationfileid_value
+        {
+            get
+            {
+                return this.__era_evacuationfileid_value;
+            }
+            set
+            {
+                this.On_era_evacuationfileid_valueChanging(value);
+                this.__era_evacuationfileid_value = value;
+                this.On_era_evacuationfileid_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __era_evacuationfileid_value;
+        partial void On_era_evacuationfileid_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_era_evacuationfileid_valueChanged();
+        /// <summary>
+        /// There are no comments for Property createdon in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.DateTimeOffset> createdon
+        {
+            get
+            {
+                return this._createdon;
+            }
+            set
+            {
+                this.OncreatedonChanging(value);
+                this._createdon = value;
+                this.OncreatedonChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.DateTimeOffset> _createdon;
+        partial void OncreatedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void OncreatedonChanged();
+        /// <summary>
+        /// There are no comments for Property era_transportmode in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_transportmode
+        {
+            get
+            {
+                return this._era_transportmode;
+            }
+            set
+            {
+                this.Onera_transportmodeChanging(value);
+                this._era_transportmode = value;
+                this.Onera_transportmodeChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_transportmode;
+        partial void Onera_transportmodeChanging(string value);
+        partial void Onera_transportmodeChanged();
+        /// <summary>
+        /// There are no comments for Property _era_grouplodgingcityid_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _era_grouplodgingcityid_value
+        {
+            get
+            {
+                return this.__era_grouplodgingcityid_value;
+            }
+            set
+            {
+                this.On_era_grouplodgingcityid_valueChanging(value);
+                this.__era_grouplodgingcityid_value = value;
+                this.On_era_grouplodgingcityid_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __era_grouplodgingcityid_value;
+        partial void On_era_grouplodgingcityid_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_era_grouplodgingcityid_valueChanged();
+        /// <summary>
+        /// There are no comments for Property _modifiedby_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _modifiedby_value
+        {
+            get
+            {
+                return this.__modifiedby_value;
+            }
+            set
+            {
+                this.On_modifiedby_valueChanging(value);
+                this.__modifiedby_value = value;
+                this.On_modifiedby_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __modifiedby_value;
+        partial void On_modifiedby_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_modifiedby_valueChanged();
+        /// <summary>
+        /// There are no comments for Property versionnumber in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<long> versionnumber
+        {
+            get
+            {
+                return this._versionnumber;
+            }
+            set
+            {
+                this.OnversionnumberChanging(value);
+                this._versionnumber = value;
+                this.OnversionnumberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<long> _versionnumber;
+        partial void OnversionnumberChanging(global::System.Nullable<long> value);
+        partial void OnversionnumberChanged();
+        /// <summary>
+        /// There are no comments for Property era_numberoflunches in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_numberoflunches
+        {
+            get
+            {
+                return this._era_numberoflunches;
+            }
+            set
+            {
+                this.Onera_numberoflunchesChanging(value);
+                this._era_numberoflunches = value;
+                this.Onera_numberoflunchesChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_numberoflunches;
+        partial void Onera_numberoflunchesChanging(global::System.Nullable<int> value);
+        partial void Onera_numberoflunchesChanged();
+        /// <summary>
+        /// There are no comments for Property createdby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser createdby
+        {
+            get
+            {
+                return this._createdby;
+            }
+            set
+            {
+                this.OncreatedbyChanging(value);
+                this._createdby = value;
+                this.OncreatedbyChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser _createdby;
+        partial void OncreatedbyChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser value);
+        partial void OncreatedbyChanged();
+        /// <summary>
+        /// There are no comments for Property createdonbehalfby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser createdonbehalfby
+        {
+            get
+            {
+                return this._createdonbehalfby;
+            }
+            set
+            {
+                this.OncreatedonbehalfbyChanging(value);
+                this._createdonbehalfby = value;
+                this.OncreatedonbehalfbyChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser _createdonbehalfby;
+        partial void OncreatedonbehalfbyChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser value);
+        partial void OncreatedonbehalfbyChanged();
+        /// <summary>
+        /// There are no comments for Property modifiedby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser modifiedby
+        {
+            get
+            {
+                return this._modifiedby;
+            }
+            set
+            {
+                this.OnmodifiedbyChanging(value);
+                this._modifiedby = value;
+                this.OnmodifiedbyChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser _modifiedby;
+        partial void OnmodifiedbyChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser value);
+        partial void OnmodifiedbyChanged();
+        /// <summary>
+        /// There are no comments for Property modifiedonbehalfby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser modifiedonbehalfby
+        {
+            get
+            {
+                return this._modifiedonbehalfby;
+            }
+            set
+            {
+                this.OnmodifiedonbehalfbyChanging(value);
+                this._modifiedonbehalfby = value;
+                this.OnmodifiedonbehalfbyChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser _modifiedonbehalfby;
+        partial void OnmodifiedonbehalfbyChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser value);
+        partial void OnmodifiedonbehalfbyChanged();
+        /// <summary>
+        /// There are no comments for Property owninguser in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser owninguser
+        {
+            get
+            {
+                return this._owninguser;
+            }
+            set
+            {
+                this.OnowninguserChanging(value);
+                this._owninguser = value;
+                this.OnowninguserChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser _owninguser;
+        partial void OnowninguserChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser value);
+        partial void OnowninguserChanged();
+        /// <summary>
+        /// There are no comments for Property owningteam in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.team owningteam
+        {
+            get
+            {
+                return this._owningteam;
+            }
+            set
+            {
+                this.OnowningteamChanging(value);
+                this._owningteam = value;
+                this.OnowningteamChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.team _owningteam;
+        partial void OnowningteamChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.team value);
+        partial void OnowningteamChanged();
+        /// <summary>
+        /// There are no comments for Property ownerid in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principal ownerid
+        {
+            get
+            {
+                return this._ownerid;
+            }
+            set
+            {
+                this.OnowneridChanging(value);
+                this._ownerid = value;
+                this.OnowneridChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principal _ownerid;
+        partial void OnowneridChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principal value);
+        partial void OnowneridChanged();
+        /// <summary>
+        /// There are no comments for Property owningbusinessunit in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.businessunit owningbusinessunit
+        {
+            get
+            {
+                return this._owningbusinessunit;
+            }
+            set
+            {
+                this.OnowningbusinessunitChanging(value);
+                this._owningbusinessunit = value;
+                this.OnowningbusinessunitChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.businessunit _owningbusinessunit;
+        partial void OnowningbusinessunitChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.businessunit value);
+        partial void OnowningbusinessunitChanged();
+        /// <summary>
+        /// There are no comments for Property era_evacueesupport_SyncErrors in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror> era_evacueesupport_SyncErrors
+        {
+            get
+            {
+                return this._era_evacueesupport_SyncErrors;
+            }
+            set
+            {
+                this.Onera_evacueesupport_SyncErrorsChanging(value);
+                this._era_evacueesupport_SyncErrors = value;
+                this.Onera_evacueesupport_SyncErrorsChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror> _era_evacueesupport_SyncErrors = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror>();
+        partial void Onera_evacueesupport_SyncErrorsChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror> value);
+        partial void Onera_evacueesupport_SyncErrorsChanged();
+        /// <summary>
+        /// There are no comments for Property era_evacueesupport_DuplicateMatchingRecord in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> era_evacueesupport_DuplicateMatchingRecord
+        {
+            get
+            {
+                return this._era_evacueesupport_DuplicateMatchingRecord;
+            }
+            set
+            {
+                this.Onera_evacueesupport_DuplicateMatchingRecordChanging(value);
+                this._era_evacueesupport_DuplicateMatchingRecord = value;
+                this.Onera_evacueesupport_DuplicateMatchingRecordChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> _era_evacueesupport_DuplicateMatchingRecord = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord>();
+        partial void Onera_evacueesupport_DuplicateMatchingRecordChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> value);
+        partial void Onera_evacueesupport_DuplicateMatchingRecordChanged();
+        /// <summary>
+        /// There are no comments for Property era_evacueesupport_DuplicateBaseRecord in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> era_evacueesupport_DuplicateBaseRecord
+        {
+            get
+            {
+                return this._era_evacueesupport_DuplicateBaseRecord;
+            }
+            set
+            {
+                this.Onera_evacueesupport_DuplicateBaseRecordChanging(value);
+                this._era_evacueesupport_DuplicateBaseRecord = value;
+                this.Onera_evacueesupport_DuplicateBaseRecordChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> _era_evacueesupport_DuplicateBaseRecord = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord>();
+        partial void Onera_evacueesupport_DuplicateBaseRecordChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> value);
+        partial void Onera_evacueesupport_DuplicateBaseRecordChanged();
+        /// <summary>
+        /// There are no comments for Property era_evacueesupport_AsyncOperations in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation> era_evacueesupport_AsyncOperations
+        {
+            get
+            {
+                return this._era_evacueesupport_AsyncOperations;
+            }
+            set
+            {
+                this.Onera_evacueesupport_AsyncOperationsChanging(value);
+                this._era_evacueesupport_AsyncOperations = value;
+                this.Onera_evacueesupport_AsyncOperationsChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation> _era_evacueesupport_AsyncOperations = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation>();
+        partial void Onera_evacueesupport_AsyncOperationsChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation> value);
+        partial void Onera_evacueesupport_AsyncOperationsChanged();
+        /// <summary>
+        /// There are no comments for Property era_evacueesupport_MailboxTrackingFolders in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder> era_evacueesupport_MailboxTrackingFolders
+        {
+            get
+            {
+                return this._era_evacueesupport_MailboxTrackingFolders;
+            }
+            set
+            {
+                this.Onera_evacueesupport_MailboxTrackingFoldersChanging(value);
+                this._era_evacueesupport_MailboxTrackingFolders = value;
+                this.Onera_evacueesupport_MailboxTrackingFoldersChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder> _era_evacueesupport_MailboxTrackingFolders = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder>();
+        partial void Onera_evacueesupport_MailboxTrackingFoldersChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder> value);
+        partial void Onera_evacueesupport_MailboxTrackingFoldersChanged();
+        /// <summary>
+        /// There are no comments for Property era_evacueesupport_ProcessSession in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession> era_evacueesupport_ProcessSession
+        {
+            get
+            {
+                return this._era_evacueesupport_ProcessSession;
+            }
+            set
+            {
+                this.Onera_evacueesupport_ProcessSessionChanging(value);
+                this._era_evacueesupport_ProcessSession = value;
+                this.Onera_evacueesupport_ProcessSessionChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession> _era_evacueesupport_ProcessSession = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession>();
+        partial void Onera_evacueesupport_ProcessSessionChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession> value);
+        partial void Onera_evacueesupport_ProcessSessionChanged();
+        /// <summary>
+        /// There are no comments for Property era_evacueesupport_BulkDeleteFailures in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure> era_evacueesupport_BulkDeleteFailures
+        {
+            get
+            {
+                return this._era_evacueesupport_BulkDeleteFailures;
+            }
+            set
+            {
+                this.Onera_evacueesupport_BulkDeleteFailuresChanging(value);
+                this._era_evacueesupport_BulkDeleteFailures = value;
+                this.Onera_evacueesupport_BulkDeleteFailuresChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure> _era_evacueesupport_BulkDeleteFailures = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure>();
+        partial void Onera_evacueesupport_BulkDeleteFailuresChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure> value);
+        partial void Onera_evacueesupport_BulkDeleteFailuresChanged();
+        /// <summary>
+        /// There are no comments for Property era_evacueesupport_PrincipalObjectAttributeAccesses in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess> era_evacueesupport_PrincipalObjectAttributeAccesses
+        {
+            get
+            {
+                return this._era_evacueesupport_PrincipalObjectAttributeAccesses;
+            }
+            set
+            {
+                this.Onera_evacueesupport_PrincipalObjectAttributeAccessesChanging(value);
+                this._era_evacueesupport_PrincipalObjectAttributeAccesses = value;
+                this.Onera_evacueesupport_PrincipalObjectAttributeAccessesChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess> _era_evacueesupport_PrincipalObjectAttributeAccesses = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess>();
+        partial void Onera_evacueesupport_PrincipalObjectAttributeAccessesChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess> value);
+        partial void Onera_evacueesupport_PrincipalObjectAttributeAccessesChanged();
+        /// <summary>
+        /// There are no comments for Property era_SupplierId in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplier era_SupplierId
+        {
+            get
+            {
+                return this._era_SupplierId;
+            }
+            set
+            {
+                this.Onera_SupplierIdChanging(value);
+                this._era_SupplierId = value;
+                this.Onera_SupplierIdChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplier _era_SupplierId;
+        partial void Onera_SupplierIdChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplier value);
+        partial void Onera_SupplierIdChanged();
+        /// <summary>
+        /// There are no comments for Property transactioncurrencyid in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.transactioncurrency transactioncurrencyid
+        {
+            get
+            {
+                return this._transactioncurrencyid;
+            }
+            set
+            {
+                this.OntransactioncurrencyidChanging(value);
+                this._transactioncurrencyid = value;
+                this.OntransactioncurrencyidChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.transactioncurrency _transactioncurrencyid;
+        partial void OntransactioncurrencyidChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.transactioncurrency value);
+        partial void OntransactioncurrencyidChanged();
+        /// <summary>
+        /// There are no comments for Property era_SupportTypeId in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_support era_SupportTypeId
+        {
+            get
+            {
+                return this._era_SupportTypeId;
+            }
+            set
+            {
+                this.Onera_SupportTypeIdChanging(value);
+                this._era_SupportTypeId = value;
+                this.Onera_SupportTypeIdChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_support _era_SupportTypeId;
+        partial void Onera_SupportTypeIdChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_support value);
+        partial void Onera_SupportTypeIdChanged();
+        /// <summary>
+        /// There are no comments for Property era_era_evacueesupport_era_householdmember in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember> era_era_evacueesupport_era_householdmember
+        {
+            get
+            {
+                return this._era_era_evacueesupport_era_householdmember;
+            }
+            set
+            {
+                this.Onera_era_evacueesupport_era_householdmemberChanging(value);
+                this._era_era_evacueesupport_era_householdmember = value;
+                this.Onera_era_evacueesupport_era_householdmemberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember> _era_era_evacueesupport_era_householdmember = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember>();
+        partial void Onera_era_evacueesupport_era_householdmemberChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember> value);
+        partial void Onera_era_evacueesupport_era_householdmemberChanged();
+        /// <summary>
+        /// There are no comments for Property era_NeedsAssessmentID in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_needassessment era_NeedsAssessmentID
+        {
+            get
+            {
+                return this._era_NeedsAssessmentID;
+            }
+            set
+            {
+                this.Onera_NeedsAssessmentIDChanging(value);
+                this._era_NeedsAssessmentID = value;
+                this.Onera_NeedsAssessmentIDChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_needassessment _era_NeedsAssessmentID;
+        partial void Onera_NeedsAssessmentIDChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_needassessment value);
+        partial void Onera_NeedsAssessmentIDChanged();
+        /// <summary>
+        /// There are no comments for Property era_EvacuationFileId in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacuationfile era_EvacuationFileId
+        {
+            get
+            {
+                return this._era_EvacuationFileId;
+            }
+            set
+            {
+                this.Onera_EvacuationFileIdChanging(value);
+                this._era_EvacuationFileId = value;
+                this.Onera_EvacuationFileIdChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacuationfile _era_EvacuationFileId;
+        partial void Onera_EvacuationFileIdChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacuationfile value);
+        partial void Onera_EvacuationFileIdChanged();
+        /// <summary>
+        /// There are no comments for Property era_GroupLodgingCityID in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_jurisdiction era_GroupLodgingCityID
+        {
+            get
+            {
+                return this._era_GroupLodgingCityID;
+            }
+            set
+            {
+                this.Onera_GroupLodgingCityIDChanging(value);
+                this._era_GroupLodgingCityID = value;
+                this.Onera_GroupLodgingCityIDChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_jurisdiction _era_GroupLodgingCityID;
+        partial void Onera_GroupLodgingCityIDChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_jurisdiction value);
+        partial void Onera_GroupLodgingCityIDChanged();
+        /// <summary>
+        /// There are no comments for Property era_IssuedById in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamuser era_IssuedById
+        {
+            get
+            {
+                return this._era_IssuedById;
+            }
+            set
+            {
+                this.Onera_IssuedByIdChanging(value);
+                this._era_IssuedById = value;
+                this.Onera_IssuedByIdChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamuser _era_IssuedById;
+        partial void Onera_IssuedByIdChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamuser value);
+        partial void Onera_IssuedByIdChanged();
     }
         /// <summary>
         /// There are no comments for era_householdmemberSingle in the schema.
@@ -192152,6 +196022,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacuationfileSingle _era_EvacuationFileid;
+        /// <summary>
+        /// There are no comments for era_era_evacueesupport_era_householdmember in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> era_era_evacueesupport_era_householdmember
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_era_evacueesupport_era_householdmember == null))
+                {
+                    this._era_era_evacueesupport_era_householdmember = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>(GetPath("era_era_evacueesupport_era_householdmember"));
+                }
+                return this._era_era_evacueesupport_era_householdmember;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _era_era_evacueesupport_era_householdmember;
     }
         /// <summary>
         /// There are no comments for era_householdmember in the schema.
@@ -193227,6 +197118,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacuationfile _era_EvacuationFileid;
         partial void Onera_EvacuationFileidChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacuationfile value);
         partial void Onera_EvacuationFileidChanged();
+        /// <summary>
+        /// There are no comments for Property era_era_evacueesupport_era_householdmember in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> era_era_evacueesupport_era_householdmember
+        {
+            get
+            {
+                return this._era_era_evacueesupport_era_householdmember;
+            }
+            set
+            {
+                this.Onera_era_evacueesupport_era_householdmemberChanging(value);
+                this._era_era_evacueesupport_era_householdmember = value;
+                this.Onera_era_evacueesupport_era_householdmemberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _era_era_evacueesupport_era_householdmember = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>();
+        partial void Onera_era_evacueesupport_era_householdmemberChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> value);
+        partial void Onera_era_evacueesupport_era_householdmemberChanged();
     }
         /// <summary>
         /// There are no comments for era_jurisdictionSingle in the schema.
@@ -193797,6 +197709,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_needassessment> _era_era_jurisdiction_era_needassessment_Jurisdiction;
+        /// <summary>
+        /// There are no comments for era_era_jurisdiction_era_evacueesupport_GroupLodgingCityID in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> era_era_jurisdiction_era_evacueesupport_GroupLodgingCityID
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_era_jurisdiction_era_evacueesupport_GroupLodgingCityID == null))
+                {
+                    this._era_era_jurisdiction_era_evacueesupport_GroupLodgingCityID = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>(GetPath("era_era_jurisdiction_era_evacueesupport_GroupLodgingCityID"));
+                }
+                return this._era_era_jurisdiction_era_evacueesupport_GroupLodgingCityID;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _era_era_jurisdiction_era_evacueesupport_GroupLodgingCityID;
     }
         /// <summary>
         /// There are no comments for era_jurisdiction in the schema.
@@ -194921,6 +198854,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_needassessment> _era_era_jurisdiction_era_needassessment_Jurisdiction = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_needassessment>();
         partial void Onera_era_jurisdiction_era_needassessment_JurisdictionChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_needassessment> value);
         partial void Onera_era_jurisdiction_era_needassessment_JurisdictionChanged();
+        /// <summary>
+        /// There are no comments for Property era_era_jurisdiction_era_evacueesupport_GroupLodgingCityID in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> era_era_jurisdiction_era_evacueesupport_GroupLodgingCityID
+        {
+            get
+            {
+                return this._era_era_jurisdiction_era_evacueesupport_GroupLodgingCityID;
+            }
+            set
+            {
+                this.Onera_era_jurisdiction_era_evacueesupport_GroupLodgingCityIDChanging(value);
+                this._era_era_jurisdiction_era_evacueesupport_GroupLodgingCityID = value;
+                this.Onera_era_jurisdiction_era_evacueesupport_GroupLodgingCityIDChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _era_era_jurisdiction_era_evacueesupport_GroupLodgingCityID = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>();
+        partial void Onera_era_jurisdiction_era_evacueesupport_GroupLodgingCityIDChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> value);
+        partial void Onera_era_jurisdiction_era_evacueesupport_GroupLodgingCityIDChanged();
     }
         /// <summary>
         /// There are no comments for era_needassessmentSingle in the schema.
@@ -195428,6 +199382,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamuserSingle _era_ReviewedByid;
+        /// <summary>
+        /// There are no comments for era_era_needassessment_era_evacueesupport_NeedsAssessmentID in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> era_era_needassessment_era_evacueesupport_NeedsAssessmentID
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_era_needassessment_era_evacueesupport_NeedsAssessmentID == null))
+                {
+                    this._era_era_needassessment_era_evacueesupport_NeedsAssessmentID = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>(GetPath("era_era_needassessment_era_evacueesupport_NeedsAssessmentID"));
+                }
+                return this._era_era_needassessment_era_evacueesupport_NeedsAssessmentID;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _era_era_needassessment_era_evacueesupport_NeedsAssessmentID;
     }
         /// <summary>
         /// There are no comments for era_needassessment in the schema.
@@ -197161,6 +201136,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamuser _era_ReviewedByid;
         partial void Onera_ReviewedByidChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamuser value);
         partial void Onera_ReviewedByidChanged();
+        /// <summary>
+        /// There are no comments for Property era_era_needassessment_era_evacueesupport_NeedsAssessmentID in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> era_era_needassessment_era_evacueesupport_NeedsAssessmentID
+        {
+            get
+            {
+                return this._era_era_needassessment_era_evacueesupport_NeedsAssessmentID;
+            }
+            set
+            {
+                this.Onera_era_needassessment_era_evacueesupport_NeedsAssessmentIDChanging(value);
+                this._era_era_needassessment_era_evacueesupport_NeedsAssessmentID = value;
+                this.Onera_era_needassessment_era_evacueesupport_NeedsAssessmentIDChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _era_era_needassessment_era_evacueesupport_NeedsAssessmentID = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>();
+        partial void Onera_era_needassessment_era_evacueesupport_NeedsAssessmentIDChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> value);
+        partial void Onera_era_needassessment_era_evacueesupport_NeedsAssessmentIDChanged();
     }
         /// <summary>
         /// There are no comments for era_needsassessmentanimalSingle in the schema.
@@ -205180,10 +209176,10 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierSingle _era_SendPaymenttoSupplier;
         /// <summary>
-        /// There are no comments for era_QualifiedReceiver in the schema.
+        /// There are no comments for era_ESSTask in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle era_QualifiedReceiver
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_taskSingle era_ESSTask
         {
             get
             {
@@ -205191,20 +209187,20 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 {
                     throw new global::System.NotSupportedException("The previous function is not composable.");
                 }
-                if ((this._era_QualifiedReceiver == null))
+                if ((this._era_ESSTask == null))
                 {
-                    this._era_QualifiedReceiver = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle(this.Context, GetPath("era_QualifiedReceiver"));
+                    this._era_ESSTask = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_taskSingle(this.Context, GetPath("era_ESSTask"));
                 }
-                return this._era_QualifiedReceiver;
+                return this._era_ESSTask;
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle _era_QualifiedReceiver;
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_taskSingle _era_ESSTask;
         /// <summary>
-        /// There are no comments for era_ExpenseAuditor in the schema.
+        /// There are no comments for era_EMBCRegion in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle era_ExpenseAuditor
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_embcregionSingle era_EMBCRegion
         {
             get
             {
@@ -205212,36 +209208,15 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 {
                     throw new global::System.NotSupportedException("The previous function is not composable.");
                 }
-                if ((this._era_ExpenseAuditor == null))
+                if ((this._era_EMBCRegion == null))
                 {
-                    this._era_ExpenseAuditor = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle(this.Context, GetPath("era_ExpenseAuditor"));
+                    this._era_EMBCRegion = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_embcregionSingle(this.Context, GetPath("era_EMBCRegion"));
                 }
-                return this._era_ExpenseAuditor;
+                return this._era_EMBCRegion;
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle _era_ExpenseAuditor;
-        /// <summary>
-        /// There are no comments for new_essTask in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_taskSingle new_essTask
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._new_essTask == null))
-                {
-                    this._new_essTask = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_taskSingle(this.Context, GetPath("new_essTask"));
-                }
-                return this._new_essTask;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_taskSingle _new_essTask;
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_embcregionSingle _era_EMBCRegion;
     }
         /// <summary>
         /// There are no comments for era_supplierinvoice in the schema.
@@ -205269,9 +209244,8 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <param name="transactioncurrencyid">Initial value of transactioncurrencyid.</param>
         /// <param name="era_RelatedJurisdiction">Initial value of era_RelatedJurisdiction.</param>
         /// <param name="era_SendPaymenttoSupplier">Initial value of era_SendPaymenttoSupplier.</param>
-        /// <param name="era_QualifiedReceiver">Initial value of era_QualifiedReceiver.</param>
-        /// <param name="era_ExpenseAuditor">Initial value of era_ExpenseAuditor.</param>
-        /// <param name="new_essTask">Initial value of new_essTask.</param>
+        /// <param name="era_ESSTask">Initial value of era_ESSTask.</param>
+        /// <param name="era_EMBCRegion">Initial value of era_EMBCRegion.</param>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         public static era_supplierinvoice Createera_supplierinvoice(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser createdby, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser createdonbehalfby, 
@@ -205287,9 +209261,8 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.transactioncurrency transactioncurrencyid, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_jurisdiction era_RelatedJurisdiction, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplier era_SendPaymenttoSupplier, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser era_QualifiedReceiver, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser era_ExpenseAuditor, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_task new_essTask)
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_task era_ESSTask, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_embcregion era_EMBCRegion)
         {
             era_supplierinvoice era_supplierinvoice = new era_supplierinvoice();
             if ((createdby == null))
@@ -205362,21 +209335,16 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 throw new global::System.ArgumentNullException("era_SendPaymenttoSupplier");
             }
             era_supplierinvoice.era_SendPaymenttoSupplier = era_SendPaymenttoSupplier;
-            if ((era_QualifiedReceiver == null))
+            if ((era_ESSTask == null))
             {
-                throw new global::System.ArgumentNullException("era_QualifiedReceiver");
+                throw new global::System.ArgumentNullException("era_ESSTask");
             }
-            era_supplierinvoice.era_QualifiedReceiver = era_QualifiedReceiver;
-            if ((era_ExpenseAuditor == null))
+            era_supplierinvoice.era_ESSTask = era_ESSTask;
+            if ((era_EMBCRegion == null))
             {
-                throw new global::System.ArgumentNullException("era_ExpenseAuditor");
+                throw new global::System.ArgumentNullException("era_EMBCRegion");
             }
-            era_supplierinvoice.era_ExpenseAuditor = era_ExpenseAuditor;
-            if ((new_essTask == null))
-            {
-                throw new global::System.ArgumentNullException("new_essTask");
-            }
-            era_supplierinvoice.new_essTask = new_essTask;
+            era_supplierinvoice.era_EMBCRegion = era_EMBCRegion;
             return era_supplierinvoice;
         }
         /// <summary>
@@ -205422,6 +209390,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void OntimezoneruleversionnumberChanging(global::System.Nullable<int> value);
         partial void OntimezoneruleversionnumberChanged();
         /// <summary>
+        /// There are no comments for Property era_totalgst in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<decimal> era_totalgst
+        {
+            get
+            {
+                return this._era_totalgst;
+            }
+            set
+            {
+                this.Onera_totalgstChanging(value);
+                this._era_totalgst = value;
+                this.Onera_totalgstChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<decimal> _era_totalgst;
+        partial void Onera_totalgstChanging(global::System.Nullable<decimal> value);
+        partial void Onera_totalgstChanged();
+        /// <summary>
         /// There are no comments for Property era_contactemail in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -205443,26 +209432,47 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_contactemailChanging(string value);
         partial void Onera_contactemailChanged();
         /// <summary>
-        /// There are no comments for Property _owningbusinessunit_value in the schema.
+        /// There are no comments for Property era_invoicenumber in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _owningbusinessunit_value
+        public virtual string era_invoicenumber
         {
             get
             {
-                return this.__owningbusinessunit_value;
+                return this._era_invoicenumber;
             }
             set
             {
-                this.On_owningbusinessunit_valueChanging(value);
-                this.__owningbusinessunit_value = value;
-                this.On_owningbusinessunit_valueChanged();
+                this.Onera_invoicenumberChanging(value);
+                this._era_invoicenumber = value;
+                this.Onera_invoicenumberChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __owningbusinessunit_value;
-        partial void On_owningbusinessunit_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_owningbusinessunit_valueChanged();
+        private string _era_invoicenumber;
+        partial void Onera_invoicenumberChanging(string value);
+        partial void Onera_invoicenumberChanged();
+        /// <summary>
+        /// There are no comments for Property _era_embcregion_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _era_embcregion_value
+        {
+            get
+            {
+                return this.__era_embcregion_value;
+            }
+            set
+            {
+                this.On_era_embcregion_valueChanging(value);
+                this.__era_embcregion_value = value;
+                this.On_era_embcregion_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __era_embcregion_value;
+        partial void On_era_embcregion_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_era_embcregion_valueChanged();
         /// <summary>
         /// There are no comments for Property era_legalbusinessname in the schema.
         /// </summary>
@@ -205484,6 +209494,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private string _era_legalbusinessname;
         partial void Onera_legalbusinessnameChanging(string value);
         partial void Onera_legalbusinessnameChanged();
+        /// <summary>
+        /// There are no comments for Property era_referencenumber in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_referencenumber
+        {
+            get
+            {
+                return this._era_referencenumber;
+            }
+            set
+            {
+                this.Onera_referencenumberChanging(value);
+                this._era_referencenumber = value;
+                this.Onera_referencenumberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_referencenumber;
+        partial void Onera_referencenumberChanging(string value);
+        partial void Onera_referencenumberChanged();
         /// <summary>
         /// There are no comments for Property era_approvedtotalamount_base in the schema.
         /// </summary>
@@ -205695,27 +209726,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_totalinvoiceamount_baseChanging(global::System.Nullable<decimal> value);
         partial void Onera_totalinvoiceamount_baseChanged();
         /// <summary>
-        /// There are no comments for Property era_invoicenumber in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string era_invoicenumber
-        {
-            get
-            {
-                return this._era_invoicenumber;
-            }
-            set
-            {
-                this.Onera_invoicenumberChanging(value);
-                this._era_invoicenumber = value;
-                this.Onera_invoicenumberChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _era_invoicenumber;
-        partial void Onera_invoicenumberChanging(string value);
-        partial void Onera_invoicenumberChanged();
-        /// <summary>
         /// There are no comments for Property era_storenumber in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -205737,26 +209747,26 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_storenumberChanging(string value);
         partial void Onera_storenumberChanged();
         /// <summary>
-        /// There are no comments for Property era_remitpostalcode in the schema.
+        /// There are no comments for Property era_documentnumber in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string era_remitpostalcode
+        public virtual string era_documentnumber
         {
             get
             {
-                return this._era_remitpostalcode;
+                return this._era_documentnumber;
             }
             set
             {
-                this.Onera_remitpostalcodeChanging(value);
-                this._era_remitpostalcode = value;
-                this.Onera_remitpostalcodeChanged();
+                this.Onera_documentnumberChanging(value);
+                this._era_documentnumber = value;
+                this.Onera_documentnumberChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _era_remitpostalcode;
-        partial void Onera_remitpostalcodeChanging(string value);
-        partial void Onera_remitpostalcodeChanged();
+        private string _era_documentnumber;
+        partial void Onera_documentnumberChanging(string value);
+        partial void Onera_documentnumberChanged();
         /// <summary>
         /// There are no comments for Property _owninguser_value in the schema.
         /// </summary>
@@ -205778,6 +209788,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Nullable<global::System.Guid> __owninguser_value;
         partial void On_owninguser_valueChanging(global::System.Nullable<global::System.Guid> value);
         partial void On_owninguser_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_suppliername in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_suppliername
+        {
+            get
+            {
+                return this._era_suppliername;
+            }
+            set
+            {
+                this.Onera_suppliernameChanging(value);
+                this._era_suppliername = value;
+                this.Onera_suppliernameChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_suppliername;
+        partial void Onera_suppliernameChanging(string value);
+        partial void Onera_suppliernameChanged();
         /// <summary>
         /// There are no comments for Property exchangerate in the schema.
         /// </summary>
@@ -205947,6 +209978,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void On_modifiedonbehalfby_valueChanging(global::System.Nullable<global::System.Guid> value);
         partial void On_modifiedonbehalfby_valueChanged();
         /// <summary>
+        /// There are no comments for Property era_remittancemessage in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_remittancemessage
+        {
+            get
+            {
+                return this._era_remittancemessage;
+            }
+            set
+            {
+                this.Onera_remittancemessageChanging(value);
+                this._era_remittancemessage = value;
+                this.Onera_remittancemessageChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_remittancemessage;
+        partial void Onera_remittancemessageChanging(string value);
+        partial void Onera_remittancemessageChanged();
+        /// <summary>
         /// There are no comments for Property _owningteam_value in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -206009,27 +210061,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Nullable<decimal> _era_totalgst_base;
         partial void Onera_totalgst_baseChanging(global::System.Nullable<decimal> value);
         partial void Onera_totalgst_baseChanged();
-        /// <summary>
-        /// There are no comments for Property _new_esstask_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _new_esstask_value
-        {
-            get
-            {
-                return this.__new_esstask_value;
-            }
-            set
-            {
-                this.On_new_esstask_valueChanging(value);
-                this.__new_esstask_value = value;
-                this.On_new_esstask_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __new_esstask_value;
-        partial void On_new_esstask_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_new_esstask_valueChanged();
         /// <summary>
         /// There are no comments for Property _era_relatedjurisdiction_value in the schema.
         /// </summary>
@@ -206115,26 +210146,26 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_supplierinvoicenumberChanging(string value);
         partial void Onera_supplierinvoicenumberChanged();
         /// <summary>
-        /// There are no comments for Property era_suppliername in the schema.
+        /// There are no comments for Property era_referralno in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string era_suppliername
+        public virtual string era_referralno
         {
             get
             {
-                return this._era_suppliername;
+                return this._era_referralno;
             }
             set
             {
-                this.Onera_suppliernameChanging(value);
-                this._era_suppliername = value;
-                this.Onera_suppliernameChanged();
+                this.Onera_referralnoChanging(value);
+                this._era_referralno = value;
+                this.Onera_referralnoChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _era_suppliername;
-        partial void Onera_suppliernameChanging(string value);
-        partial void Onera_suppliernameChanged();
+        private string _era_referralno;
+        partial void Onera_referralnoChanging(string value);
+        partial void Onera_referralnoChanged();
         /// <summary>
         /// There are no comments for Property era_invoicetype in the schema.
         /// </summary>
@@ -206199,47 +210230,26 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_remitaddress2Changing(string value);
         partial void Onera_remitaddress2Changed();
         /// <summary>
-        /// There are no comments for Property _era_expenseauditor_value in the schema.
+        /// There are no comments for Property _owningbusinessunit_value in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _era_expenseauditor_value
+        public virtual global::System.Nullable<global::System.Guid> _owningbusinessunit_value
         {
             get
             {
-                return this.__era_expenseauditor_value;
+                return this.__owningbusinessunit_value;
             }
             set
             {
-                this.On_era_expenseauditor_valueChanging(value);
-                this.__era_expenseauditor_value = value;
-                this.On_era_expenseauditor_valueChanged();
+                this.On_owningbusinessunit_valueChanging(value);
+                this.__owningbusinessunit_value = value;
+                this.On_owningbusinessunit_valueChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __era_expenseauditor_value;
-        partial void On_era_expenseauditor_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_era_expenseauditor_valueChanged();
-        /// <summary>
-        /// There are no comments for Property era_totalgst in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<decimal> era_totalgst
-        {
-            get
-            {
-                return this._era_totalgst;
-            }
-            set
-            {
-                this.Onera_totalgstChanging(value);
-                this._era_totalgst = value;
-                this.Onera_totalgstChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<decimal> _era_totalgst;
-        partial void Onera_totalgstChanging(global::System.Nullable<decimal> value);
-        partial void Onera_totalgstChanged();
+        private global::System.Nullable<global::System.Guid> __owningbusinessunit_value;
+        partial void On_owningbusinessunit_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_owningbusinessunit_valueChanged();
         /// <summary>
         /// There are no comments for Property era_remitprovincestate in the schema.
         /// </summary>
@@ -206304,47 +210314,47 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_remitaddress1Changing(string value);
         partial void Onera_remitaddress1Changed();
         /// <summary>
-        /// There are no comments for Property new_referralno in the schema.
+        /// There are no comments for Property era_remitpostalcode in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string new_referralno
+        public virtual string era_remitpostalcode
         {
             get
             {
-                return this._new_referralno;
+                return this._era_remitpostalcode;
             }
             set
             {
-                this.Onnew_referralnoChanging(value);
-                this._new_referralno = value;
-                this.Onnew_referralnoChanged();
+                this.Onera_remitpostalcodeChanging(value);
+                this._era_remitpostalcode = value;
+                this.Onera_remitpostalcodeChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _new_referralno;
-        partial void Onnew_referralnoChanging(string value);
-        partial void Onnew_referralnoChanged();
+        private string _era_remitpostalcode;
+        partial void Onera_remitpostalcodeChanging(string value);
+        partial void Onera_remitpostalcodeChanged();
         /// <summary>
-        /// There are no comments for Property _era_qualifiedreceiver_value in the schema.
+        /// There are no comments for Property era_paymenterrormessage in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _era_qualifiedreceiver_value
+        public virtual string era_paymenterrormessage
         {
             get
             {
-                return this.__era_qualifiedreceiver_value;
+                return this._era_paymenterrormessage;
             }
             set
             {
-                this.On_era_qualifiedreceiver_valueChanging(value);
-                this.__era_qualifiedreceiver_value = value;
-                this.On_era_qualifiedreceiver_valueChanged();
+                this.Onera_paymenterrormessageChanging(value);
+                this._era_paymenterrormessage = value;
+                this.Onera_paymenterrormessageChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __era_qualifiedreceiver_value;
-        partial void On_era_qualifiedreceiver_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_era_qualifiedreceiver_valueChanged();
+        private string _era_paymenterrormessage;
+        partial void Onera_paymenterrormessageChanging(string value);
+        partial void Onera_paymenterrormessageChanged();
         /// <summary>
         /// There are no comments for Property era_invoiceref in the schema.
         /// </summary>
@@ -206577,26 +210587,26 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_tasknumberChanging(string value);
         partial void Onera_tasknumberChanged();
         /// <summary>
-        /// There are no comments for Property era_referencenumber in the schema.
+        /// There are no comments for Property _era_esstask_value in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string era_referencenumber
+        public virtual global::System.Nullable<global::System.Guid> _era_esstask_value
         {
             get
             {
-                return this._era_referencenumber;
+                return this.__era_esstask_value;
             }
             set
             {
-                this.Onera_referencenumberChanging(value);
-                this._era_referencenumber = value;
-                this.Onera_referencenumberChanged();
+                this.On_era_esstask_valueChanging(value);
+                this.__era_esstask_value = value;
+                this.On_era_esstask_valueChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _era_referencenumber;
-        partial void Onera_referencenumberChanging(string value);
-        partial void Onera_referencenumberChanged();
+        private global::System.Nullable<global::System.Guid> __era_esstask_value;
+        partial void On_era_esstask_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_era_esstask_valueChanged();
         /// <summary>
         /// There are no comments for Property overriddencreatedon in the schema.
         /// </summary>
@@ -207480,68 +211490,47 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_SendPaymenttoSupplierChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplier value);
         partial void Onera_SendPaymenttoSupplierChanged();
         /// <summary>
-        /// There are no comments for Property era_QualifiedReceiver in the schema.
+        /// There are no comments for Property era_ESSTask in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser era_QualifiedReceiver
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_task era_ESSTask
         {
             get
             {
-                return this._era_QualifiedReceiver;
+                return this._era_ESSTask;
             }
             set
             {
-                this.Onera_QualifiedReceiverChanging(value);
-                this._era_QualifiedReceiver = value;
-                this.Onera_QualifiedReceiverChanged();
+                this.Onera_ESSTaskChanging(value);
+                this._era_ESSTask = value;
+                this.Onera_ESSTaskChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser _era_QualifiedReceiver;
-        partial void Onera_QualifiedReceiverChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser value);
-        partial void Onera_QualifiedReceiverChanged();
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_task _era_ESSTask;
+        partial void Onera_ESSTaskChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_task value);
+        partial void Onera_ESSTaskChanged();
         /// <summary>
-        /// There are no comments for Property era_ExpenseAuditor in the schema.
+        /// There are no comments for Property era_EMBCRegion in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser era_ExpenseAuditor
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_embcregion era_EMBCRegion
         {
             get
             {
-                return this._era_ExpenseAuditor;
+                return this._era_EMBCRegion;
             }
             set
             {
-                this.Onera_ExpenseAuditorChanging(value);
-                this._era_ExpenseAuditor = value;
-                this.Onera_ExpenseAuditorChanged();
+                this.Onera_EMBCRegionChanging(value);
+                this._era_EMBCRegion = value;
+                this.Onera_EMBCRegionChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser _era_ExpenseAuditor;
-        partial void Onera_ExpenseAuditorChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser value);
-        partial void Onera_ExpenseAuditorChanged();
-        /// <summary>
-        /// There are no comments for Property new_essTask in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_task new_essTask
-        {
-            get
-            {
-                return this._new_essTask;
-            }
-            set
-            {
-                this.Onnew_essTaskChanging(value);
-                this._new_essTask = value;
-                this.Onnew_essTaskChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_task _new_essTask;
-        partial void Onnew_essTaskChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_task value);
-        partial void Onnew_essTaskChanged();
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_embcregion _era_EMBCRegion;
+        partial void Onera_EMBCRegionChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_embcregion value);
+        partial void Onera_EMBCRegionChanged();
     }
         /// <summary>
         /// There are no comments for era_supplierpaymentsSingle in the schema.
@@ -207966,10 +211955,10 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.transactioncurrencySingle _transactioncurrencyid;
         /// <summary>
-        /// There are no comments for new_era_supplierpayments_new_casresponse_SupplierPayment in the schema.
+        /// There are no comments for era_ESSTask in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> new_era_supplierpayments_new_casresponse_SupplierPayment
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_taskSingle era_ESSTask
         {
             get
             {
@@ -207977,20 +211966,20 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 {
                     throw new global::System.NotSupportedException("The previous function is not composable.");
                 }
-                if ((this._new_era_supplierpayments_new_casresponse_SupplierPayment == null))
+                if ((this._era_ESSTask == null))
                 {
-                    this._new_era_supplierpayments_new_casresponse_SupplierPayment = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse>(GetPath("new_era_supplierpayments_new_casresponse_SupplierPayment"));
+                    this._era_ESSTask = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_taskSingle(this.Context, GetPath("era_ESSTask"));
                 }
-                return this._new_era_supplierpayments_new_casresponse_SupplierPayment;
+                return this._era_ESSTask;
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> _new_era_supplierpayments_new_casresponse_SupplierPayment;
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_taskSingle _era_ESSTask;
         /// <summary>
-        /// There are no comments for new_CASResponse in the schema.
+        /// There are no comments for era_EMBCRegion in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle new_CASResponse
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_embcregionSingle era_EMBCRegion
         {
             get
             {
@@ -207998,15 +211987,15 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 {
                     throw new global::System.NotSupportedException("The previous function is not composable.");
                 }
-                if ((this._new_CASResponse == null))
+                if ((this._era_EMBCRegion == null))
                 {
-                    this._new_CASResponse = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle(this.Context, GetPath("new_CASResponse"));
+                    this._era_EMBCRegion = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_embcregionSingle(this.Context, GetPath("era_EMBCRegion"));
                 }
-                return this._new_CASResponse;
+                return this._era_EMBCRegion;
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle _new_CASResponse;
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_embcregionSingle _era_EMBCRegion;
     }
         /// <summary>
         /// There are no comments for era_supplierpayments in the schema.
@@ -208031,7 +212020,8 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <param name="era_RelatedSupplierInvoice">Initial value of era_RelatedSupplierInvoice.</param>
         /// <param name="era_relatedsupplier">Initial value of era_relatedsupplier.</param>
         /// <param name="transactioncurrencyid">Initial value of transactioncurrencyid.</param>
-        /// <param name="new_CASResponse">Initial value of new_CASResponse.</param>
+        /// <param name="era_ESSTask">Initial value of era_ESSTask.</param>
+        /// <param name="era_EMBCRegion">Initial value of era_EMBCRegion.</param>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         public static era_supplierpayments Createera_supplierpayments(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser createdby, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser createdonbehalfby, 
@@ -208044,7 +212034,8 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice era_RelatedSupplierInvoice, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplier era_relatedsupplier, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.transactioncurrency transactioncurrencyid, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse new_CASResponse)
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_task era_ESSTask, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_embcregion era_EMBCRegion)
         {
             era_supplierpayments era_supplierpayments = new era_supplierpayments();
             if ((createdby == null))
@@ -208102,412 +212093,18 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 throw new global::System.ArgumentNullException("transactioncurrencyid");
             }
             era_supplierpayments.transactioncurrencyid = transactioncurrencyid;
-            if ((new_CASResponse == null))
+            if ((era_ESSTask == null))
             {
-                throw new global::System.ArgumentNullException("new_CASResponse");
+                throw new global::System.ArgumentNullException("era_ESSTask");
             }
-            era_supplierpayments.new_CASResponse = new_CASResponse;
+            era_supplierpayments.era_ESSTask = era_ESSTask;
+            if ((era_EMBCRegion == null))
+            {
+                throw new global::System.ArgumentNullException("era_EMBCRegion");
+            }
+            era_supplierpayments.era_EMBCRegion = era_EMBCRegion;
             return era_supplierpayments;
         }
-        /// <summary>
-        /// There are no comments for Property utcconversiontimezonecode in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> utcconversiontimezonecode
-        {
-            get
-            {
-                return this._utcconversiontimezonecode;
-            }
-            set
-            {
-                this.OnutcconversiontimezonecodeChanging(value);
-                this._utcconversiontimezonecode = value;
-                this.OnutcconversiontimezonecodeChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _utcconversiontimezonecode;
-        partial void OnutcconversiontimezonecodeChanging(global::System.Nullable<int> value);
-        partial void OnutcconversiontimezonecodeChanged();
-        /// <summary>
-        /// There are no comments for Property _createdonbehalfby_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _createdonbehalfby_value
-        {
-            get
-            {
-                return this.__createdonbehalfby_value;
-            }
-            set
-            {
-                this.On_createdonbehalfby_valueChanging(value);
-                this.__createdonbehalfby_value = value;
-                this.On_createdonbehalfby_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __createdonbehalfby_value;
-        partial void On_createdonbehalfby_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_createdonbehalfby_valueChanged();
-        /// <summary>
-        /// There are no comments for Property statecode in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> statecode
-        {
-            get
-            {
-                return this._statecode;
-            }
-            set
-            {
-                this.OnstatecodeChanging(value);
-                this._statecode = value;
-                this.OnstatecodeChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _statecode;
-        partial void OnstatecodeChanging(global::System.Nullable<int> value);
-        partial void OnstatecodeChanged();
-        /// <summary>
-        /// There are no comments for Property _transactioncurrencyid_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _transactioncurrencyid_value
-        {
-            get
-            {
-                return this.__transactioncurrencyid_value;
-            }
-            set
-            {
-                this.On_transactioncurrencyid_valueChanging(value);
-                this.__transactioncurrencyid_value = value;
-                this.On_transactioncurrencyid_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __transactioncurrencyid_value;
-        partial void On_transactioncurrencyid_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_transactioncurrencyid_valueChanged();
-        /// <summary>
-        /// There are no comments for Property era_resp in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string era_resp
-        {
-            get
-            {
-                return this._era_resp;
-            }
-            set
-            {
-                this.Onera_respChanging(value);
-                this._era_resp = value;
-                this.Onera_respChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _era_resp;
-        partial void Onera_respChanging(string value);
-        partial void Onera_respChanged();
-        /// <summary>
-        /// There are no comments for Property modifiedon in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.DateTimeOffset> modifiedon
-        {
-            get
-            {
-                return this._modifiedon;
-            }
-            set
-            {
-                this.OnmodifiedonChanging(value);
-                this._modifiedon = value;
-                this.OnmodifiedonChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.DateTimeOffset> _modifiedon;
-        partial void OnmodifiedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
-        partial void OnmodifiedonChanged();
-        /// <summary>
-        /// There are no comments for Property era_stob in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string era_stob
-        {
-            get
-            {
-                return this._era_stob;
-            }
-            set
-            {
-                this.Onera_stobChanging(value);
-                this._era_stob = value;
-                this.Onera_stobChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _era_stob;
-        partial void Onera_stobChanging(string value);
-        partial void Onera_stobChanged();
-        /// <summary>
-        /// There are no comments for Property _owninguser_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _owninguser_value
-        {
-            get
-            {
-                return this.__owninguser_value;
-            }
-            set
-            {
-                this.On_owninguser_valueChanging(value);
-                this.__owninguser_value = value;
-                this.On_owninguser_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __owninguser_value;
-        partial void On_owninguser_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_owninguser_valueChanged();
-        /// <summary>
-        /// There are no comments for Property era_documentnumber in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string era_documentnumber
-        {
-            get
-            {
-                return this._era_documentnumber;
-            }
-            set
-            {
-                this.Onera_documentnumberChanging(value);
-                this._era_documentnumber = value;
-                this.Onera_documentnumberChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _era_documentnumber;
-        partial void Onera_documentnumberChanging(string value);
-        partial void Onera_documentnumberChanged();
-        /// <summary>
-        /// There are no comments for Property era_project in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string era_project
-        {
-            get
-            {
-                return this._era_project;
-            }
-            set
-            {
-                this.Onera_projectChanging(value);
-                this._era_project = value;
-                this.Onera_projectChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _era_project;
-        partial void Onera_projectChanging(string value);
-        partial void Onera_projectChanged();
-        /// <summary>
-        /// There are no comments for Property timezoneruleversionnumber in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> timezoneruleversionnumber
-        {
-            get
-            {
-                return this._timezoneruleversionnumber;
-            }
-            set
-            {
-                this.OntimezoneruleversionnumberChanging(value);
-                this._timezoneruleversionnumber = value;
-                this.OntimezoneruleversionnumberChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _timezoneruleversionnumber;
-        partial void OntimezoneruleversionnumberChanging(global::System.Nullable<int> value);
-        partial void OntimezoneruleversionnumberChanged();
-        /// <summary>
-        /// There are no comments for Property era_batchnumber in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string era_batchnumber
-        {
-            get
-            {
-                return this._era_batchnumber;
-            }
-            set
-            {
-                this.Onera_batchnumberChanging(value);
-                this._era_batchnumber = value;
-                this.Onera_batchnumberChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _era_batchnumber;
-        partial void Onera_batchnumberChanging(string value);
-        partial void Onera_batchnumberChanged();
-        /// <summary>
-        /// There are no comments for Property era_account in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string era_account
-        {
-            get
-            {
-                return this._era_account;
-            }
-            set
-            {
-                this.Onera_accountChanging(value);
-                this._era_account = value;
-                this.Onera_accountChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _era_account;
-        partial void Onera_accountChanging(string value);
-        partial void Onera_accountChanged();
-        /// <summary>
-        /// There are no comments for Property _era_relatedsupplierinvoice_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _era_relatedsupplierinvoice_value
-        {
-            get
-            {
-                return this.__era_relatedsupplierinvoice_value;
-            }
-            set
-            {
-                this.On_era_relatedsupplierinvoice_valueChanging(value);
-                this.__era_relatedsupplierinvoice_value = value;
-                this.On_era_relatedsupplierinvoice_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __era_relatedsupplierinvoice_value;
-        partial void On_era_relatedsupplierinvoice_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_era_relatedsupplierinvoice_valueChanged();
-        /// <summary>
-        /// There are no comments for Property exchangerate in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<decimal> exchangerate
-        {
-            get
-            {
-                return this._exchangerate;
-            }
-            set
-            {
-                this.OnexchangerateChanging(value);
-                this._exchangerate = value;
-                this.OnexchangerateChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<decimal> _exchangerate;
-        partial void OnexchangerateChanging(global::System.Nullable<decimal> value);
-        partial void OnexchangerateChanged();
-        /// <summary>
-        /// There are no comments for Property _modifiedonbehalfby_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _modifiedonbehalfby_value
-        {
-            get
-            {
-                return this.__modifiedonbehalfby_value;
-            }
-            set
-            {
-                this.On_modifiedonbehalfby_valueChanging(value);
-                this.__modifiedonbehalfby_value = value;
-                this.On_modifiedonbehalfby_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __modifiedonbehalfby_value;
-        partial void On_modifiedonbehalfby_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_modifiedonbehalfby_valueChanged();
-        /// <summary>
-        /// There are no comments for Property _owningbusinessunit_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _owningbusinessunit_value
-        {
-            get
-            {
-                return this.__owningbusinessunit_value;
-            }
-            set
-            {
-                this.On_owningbusinessunit_valueChanging(value);
-                this.__owningbusinessunit_value = value;
-                this.On_owningbusinessunit_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __owningbusinessunit_value;
-        partial void On_owningbusinessunit_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_owningbusinessunit_valueChanged();
-        /// <summary>
-        /// There are no comments for Property _modifiedby_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _modifiedby_value
-        {
-            get
-            {
-                return this.__modifiedby_value;
-            }
-            set
-            {
-                this.On_modifiedby_valueChanging(value);
-                this.__modifiedby_value = value;
-                this.On_modifiedby_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __modifiedby_value;
-        partial void On_modifiedby_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_modifiedby_valueChanged();
-        /// <summary>
-        /// There are no comments for Property era_actualamount in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<decimal> era_actualamount
-        {
-            get
-            {
-                return this._era_actualamount;
-            }
-            set
-            {
-                this.Onera_actualamountChanging(value);
-                this._era_actualamount = value;
-                this.Onera_actualamountChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<decimal> _era_actualamount;
-        partial void Onera_actualamountChanging(global::System.Nullable<decimal> value);
-        partial void Onera_actualamountChanged();
         /// <summary>
         /// There are no comments for Property versionnumber in the schema.
         /// </summary>
@@ -208530,132 +212127,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void OnversionnumberChanging(global::System.Nullable<long> value);
         partial void OnversionnumberChanged();
         /// <summary>
-        /// There are no comments for Property overriddencreatedon in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.DateTimeOffset> overriddencreatedon
-        {
-            get
-            {
-                return this._overriddencreatedon;
-            }
-            set
-            {
-                this.OnoverriddencreatedonChanging(value);
-                this._overriddencreatedon = value;
-                this.OnoverriddencreatedonChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.DateTimeOffset> _overriddencreatedon;
-        partial void OnoverriddencreatedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
-        partial void OnoverriddencreatedonChanged();
-        /// <summary>
-        /// There are no comments for Property era_name in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string era_name
-        {
-            get
-            {
-                return this._era_name;
-            }
-            set
-            {
-                this.Onera_nameChanging(value);
-                this._era_name = value;
-                this.Onera_nameChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _era_name;
-        partial void Onera_nameChanging(string value);
-        partial void Onera_nameChanged();
-        /// <summary>
-        /// There are no comments for Property importsequencenumber in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> importsequencenumber
-        {
-            get
-            {
-                return this._importsequencenumber;
-            }
-            set
-            {
-                this.OnimportsequencenumberChanging(value);
-                this._importsequencenumber = value;
-                this.OnimportsequencenumberChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _importsequencenumber;
-        partial void OnimportsequencenumberChanging(global::System.Nullable<int> value);
-        partial void OnimportsequencenumberChanged();
-        /// <summary>
-        /// There are no comments for Property new_remittancemessage in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string new_remittancemessage
-        {
-            get
-            {
-                return this._new_remittancemessage;
-            }
-            set
-            {
-                this.Onnew_remittancemessageChanging(value);
-                this._new_remittancemessage = value;
-                this.Onnew_remittancemessageChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _new_remittancemessage;
-        partial void Onnew_remittancemessageChanging(string value);
-        partial void Onnew_remittancemessageChanged();
-        /// <summary>
-        /// There are no comments for Property new_paymenttasknumber in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string new_paymenttasknumber
-        {
-            get
-            {
-                return this._new_paymenttasknumber;
-            }
-            set
-            {
-                this.Onnew_paymenttasknumberChanging(value);
-                this._new_paymenttasknumber = value;
-                this.Onnew_paymenttasknumberChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _new_paymenttasknumber;
-        partial void Onnew_paymenttasknumberChanging(string value);
-        partial void Onnew_paymenttasknumberChanged();
-        /// <summary>
-        /// There are no comments for Property era_tasknumber in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string era_tasknumber
-        {
-            get
-            {
-                return this._era_tasknumber;
-            }
-            set
-            {
-                this.Onera_tasknumberChanging(value);
-                this._era_tasknumber = value;
-                this.Onera_tasknumberChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _era_tasknumber;
-        partial void Onera_tasknumberChanging(string value);
-        partial void Onera_tasknumberChanged();
-        /// <summary>
         /// There are no comments for Property _owningteam_value in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -208677,89 +212148,47 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void On_owningteam_valueChanging(global::System.Nullable<global::System.Guid> value);
         partial void On_owningteam_valueChanged();
         /// <summary>
-        /// There are no comments for Property _ownerid_value in the schema.
+        /// There are no comments for Property era_suppliersitenumber in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _ownerid_value
+        public virtual string era_suppliersitenumber
         {
             get
             {
-                return this.__ownerid_value;
+                return this._era_suppliersitenumber;
             }
             set
             {
-                this.On_ownerid_valueChanging(value);
-                this.__ownerid_value = value;
-                this.On_ownerid_valueChanged();
+                this.Onera_suppliersitenumberChanging(value);
+                this._era_suppliersitenumber = value;
+                this.Onera_suppliersitenumberChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __ownerid_value;
-        partial void On_ownerid_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_ownerid_valueChanged();
+        private string _era_suppliersitenumber;
+        partial void Onera_suppliersitenumberChanging(string value);
+        partial void Onera_suppliersitenumberChanged();
         /// <summary>
-        /// There are no comments for Property _era_relatedsupplier_value in the schema.
+        /// There are no comments for Property era_paymentchequenumber in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _era_relatedsupplier_value
+        public virtual string era_paymentchequenumber
         {
             get
             {
-                return this.__era_relatedsupplier_value;
+                return this._era_paymentchequenumber;
             }
             set
             {
-                this.On_era_relatedsupplier_valueChanging(value);
-                this.__era_relatedsupplier_value = value;
-                this.On_era_relatedsupplier_valueChanged();
+                this.Onera_paymentchequenumberChanging(value);
+                this._era_paymentchequenumber = value;
+                this.Onera_paymentchequenumberChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __era_relatedsupplier_value;
-        partial void On_era_relatedsupplier_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_era_relatedsupplier_valueChanged();
-        /// <summary>
-        /// There are no comments for Property createdon in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.DateTimeOffset> createdon
-        {
-            get
-            {
-                return this._createdon;
-            }
-            set
-            {
-                this.OncreatedonChanging(value);
-                this._createdon = value;
-                this.OncreatedonChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.DateTimeOffset> _createdon;
-        partial void OncreatedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
-        partial void OncreatedonChanged();
-        /// <summary>
-        /// There are no comments for Property era_supplierpaymentsid in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> era_supplierpaymentsid
-        {
-            get
-            {
-                return this._era_supplierpaymentsid;
-            }
-            set
-            {
-                this.Onera_supplierpaymentsidChanging(value);
-                this._era_supplierpaymentsid = value;
-                this.Onera_supplierpaymentsidChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> _era_supplierpaymentsid;
-        partial void Onera_supplierpaymentsidChanging(global::System.Nullable<global::System.Guid> value);
-        partial void Onera_supplierpaymentsidChanged();
+        private string _era_paymentchequenumber;
+        partial void Onera_paymentchequenumberChanging(string value);
+        partial void Onera_paymentchequenumberChanged();
         /// <summary>
         /// There are no comments for Property statuscode in the schema.
         /// </summary>
@@ -208782,26 +212211,425 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void OnstatuscodeChanging(global::System.Nullable<int> value);
         partial void OnstatuscodeChanged();
         /// <summary>
-        /// There are no comments for Property _createdby_value in the schema.
+        /// There are no comments for Property era_invoicedate in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _createdby_value
+        public virtual global::System.Nullable<global::System.DateTimeOffset> era_invoicedate
         {
             get
             {
-                return this.__createdby_value;
+                return this._era_invoicedate;
             }
             set
             {
-                this.On_createdby_valueChanging(value);
-                this.__createdby_value = value;
-                this.On_createdby_valueChanged();
+                this.Onera_invoicedateChanging(value);
+                this._era_invoicedate = value;
+                this.Onera_invoicedateChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __createdby_value;
-        partial void On_createdby_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_createdby_valueChanged();
+        private global::System.Nullable<global::System.DateTimeOffset> _era_invoicedate;
+        partial void Onera_invoicedateChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void Onera_invoicedateChanged();
+        /// <summary>
+        /// There are no comments for Property modifiedon in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.DateTimeOffset> modifiedon
+        {
+            get
+            {
+                return this._modifiedon;
+            }
+            set
+            {
+                this.OnmodifiedonChanging(value);
+                this._modifiedon = value;
+                this.OnmodifiedonChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.DateTimeOffset> _modifiedon;
+        partial void OnmodifiedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void OnmodifiedonChanged();
+        /// <summary>
+        /// There are no comments for Property _createdonbehalfby_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _createdonbehalfby_value
+        {
+            get
+            {
+                return this.__createdonbehalfby_value;
+            }
+            set
+            {
+                this.On_createdonbehalfby_valueChanging(value);
+                this.__createdonbehalfby_value = value;
+                this.On_createdonbehalfby_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __createdonbehalfby_value;
+        partial void On_createdonbehalfby_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_createdonbehalfby_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_suppliernumber in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_suppliernumber
+        {
+            get
+            {
+                return this._era_suppliernumber;
+            }
+            set
+            {
+                this.Onera_suppliernumberChanging(value);
+                this._era_suppliernumber = value;
+                this.Onera_suppliernumberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_suppliernumber;
+        partial void Onera_suppliernumberChanging(string value);
+        partial void Onera_suppliernumberChanged();
+        /// <summary>
+        /// There are no comments for Property era_batchnumber in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_batchnumber
+        {
+            get
+            {
+                return this._era_batchnumber;
+            }
+            set
+            {
+                this.Onera_batchnumberChanging(value);
+                this._era_batchnumber = value;
+                this.Onera_batchnumberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_batchnumber;
+        partial void Onera_batchnumberChanging(string value);
+        partial void Onera_batchnumberChanged();
+        /// <summary>
+        /// There are no comments for Property era_name in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_name
+        {
+            get
+            {
+                return this._era_name;
+            }
+            set
+            {
+                this.Onera_nameChanging(value);
+                this._era_name = value;
+                this.Onera_nameChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_name;
+        partial void Onera_nameChanging(string value);
+        partial void Onera_nameChanged();
+        /// <summary>
+        /// There are no comments for Property _era_relatedsupplier_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _era_relatedsupplier_value
+        {
+            get
+            {
+                return this.__era_relatedsupplier_value;
+            }
+            set
+            {
+                this.On_era_relatedsupplier_valueChanging(value);
+                this.__era_relatedsupplier_value = value;
+                this.On_era_relatedsupplier_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __era_relatedsupplier_value;
+        partial void On_era_relatedsupplier_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_era_relatedsupplier_valueChanged();
+        /// <summary>
+        /// There are no comments for Property _era_esstask_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _era_esstask_value
+        {
+            get
+            {
+                return this.__era_esstask_value;
+            }
+            set
+            {
+                this.On_era_esstask_valueChanging(value);
+                this.__era_esstask_value = value;
+                this.On_era_esstask_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __era_esstask_value;
+        partial void On_era_esstask_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_era_esstask_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_tasknumber in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_tasknumber
+        {
+            get
+            {
+                return this._era_tasknumber;
+            }
+            set
+            {
+                this.Onera_tasknumberChanging(value);
+                this._era_tasknumber = value;
+                this.Onera_tasknumberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_tasknumber;
+        partial void Onera_tasknumberChanging(string value);
+        partial void Onera_tasknumberChanged();
+        /// <summary>
+        /// There are no comments for Property _ownerid_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _ownerid_value
+        {
+            get
+            {
+                return this.__ownerid_value;
+            }
+            set
+            {
+                this.On_ownerid_valueChanging(value);
+                this.__ownerid_value = value;
+                this.On_ownerid_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __ownerid_value;
+        partial void On_ownerid_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_ownerid_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_actualamount in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<decimal> era_actualamount
+        {
+            get
+            {
+                return this._era_actualamount;
+            }
+            set
+            {
+                this.Onera_actualamountChanging(value);
+                this._era_actualamount = value;
+                this.Onera_actualamountChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<decimal> _era_actualamount;
+        partial void Onera_actualamountChanging(global::System.Nullable<decimal> value);
+        partial void Onera_actualamountChanged();
+        /// <summary>
+        /// There are no comments for Property era_casvalidationstatus in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_casvalidationstatus
+        {
+            get
+            {
+                return this._era_casvalidationstatus;
+            }
+            set
+            {
+                this.Onera_casvalidationstatusChanging(value);
+                this._era_casvalidationstatus = value;
+                this.Onera_casvalidationstatusChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_casvalidationstatus;
+        partial void Onera_casvalidationstatusChanging(global::System.Nullable<int> value);
+        partial void Onera_casvalidationstatusChanged();
+        /// <summary>
+        /// There are no comments for Property era_errordetails in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_errordetails
+        {
+            get
+            {
+                return this._era_errordetails;
+            }
+            set
+            {
+                this.Onera_errordetailsChanging(value);
+                this._era_errordetails = value;
+                this.Onera_errordetailsChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_errordetails;
+        partial void Onera_errordetailsChanging(string value);
+        partial void Onera_errordetailsChanged();
+        /// <summary>
+        /// There are no comments for Property _modifiedby_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _modifiedby_value
+        {
+            get
+            {
+                return this.__modifiedby_value;
+            }
+            set
+            {
+                this.On_modifiedby_valueChanging(value);
+                this.__modifiedby_value = value;
+                this.On_modifiedby_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __modifiedby_value;
+        partial void On_modifiedby_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_modifiedby_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_casvalidationerror in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_casvalidationerror
+        {
+            get
+            {
+                return this._era_casvalidationerror;
+            }
+            set
+            {
+                this.Onera_casvalidationerrorChanging(value);
+                this._era_casvalidationerror = value;
+                this.Onera_casvalidationerrorChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_casvalidationerror;
+        partial void Onera_casvalidationerrorChanging(string value);
+        partial void Onera_casvalidationerrorChanged();
+        /// <summary>
+        /// There are no comments for Property era_gldate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.DateTimeOffset> era_gldate
+        {
+            get
+            {
+                return this._era_gldate;
+            }
+            set
+            {
+                this.Onera_gldateChanging(value);
+                this._era_gldate = value;
+                this.Onera_gldateChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.DateTimeOffset> _era_gldate;
+        partial void Onera_gldateChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void Onera_gldateChanged();
+        /// <summary>
+        /// There are no comments for Property era_supplierpaymentsid in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> era_supplierpaymentsid
+        {
+            get
+            {
+                return this._era_supplierpaymentsid;
+            }
+            set
+            {
+                this.Onera_supplierpaymentsidChanging(value);
+                this._era_supplierpaymentsid = value;
+                this.Onera_supplierpaymentsidChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> _era_supplierpaymentsid;
+        partial void Onera_supplierpaymentsidChanging(global::System.Nullable<global::System.Guid> value);
+        partial void Onera_supplierpaymentsidChanged();
+        /// <summary>
+        /// There are no comments for Property era_info1 in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_info1
+        {
+            get
+            {
+                return this._era_info1;
+            }
+            set
+            {
+                this.Onera_info1Changing(value);
+                this._era_info1 = value;
+                this.Onera_info1Changed();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_info1;
+        partial void Onera_info1Changing(string value);
+        partial void Onera_info1Changed();
+        /// <summary>
+        /// There are no comments for Property era_readytocancelpayment in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_readytocancelpayment
+        {
+            get
+            {
+                return this._era_readytocancelpayment;
+            }
+            set
+            {
+                this.Onera_readytocancelpaymentChanging(value);
+                this._era_readytocancelpayment = value;
+                this.Onera_readytocancelpaymentChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_readytocancelpayment;
+        partial void Onera_readytocancelpaymentChanging(global::System.Nullable<int> value);
+        partial void Onera_readytocancelpaymentChanged();
+        /// <summary>
+        /// There are no comments for Property era_account in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_account
+        {
+            get
+            {
+                return this._era_account;
+            }
+            set
+            {
+                this.Onera_accountChanging(value);
+                this._era_account = value;
+                this.Onera_accountChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_account;
+        partial void Onera_accountChanging(string value);
+        partial void Onera_accountChanged();
         /// <summary>
         /// There are no comments for Property era_actualamount_base in the schema.
         /// </summary>
@@ -208824,26 +212652,488 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_actualamount_baseChanging(global::System.Nullable<decimal> value);
         partial void Onera_actualamount_baseChanged();
         /// <summary>
-        /// There are no comments for Property _new_casresponse_value in the schema.
+        /// There are no comments for Property overriddencreatedon in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _new_casresponse_value
+        public virtual global::System.Nullable<global::System.DateTimeOffset> overriddencreatedon
         {
             get
             {
-                return this.__new_casresponse_value;
+                return this._overriddencreatedon;
             }
             set
             {
-                this.On_new_casresponse_valueChanging(value);
-                this.__new_casresponse_value = value;
-                this.On_new_casresponse_valueChanged();
+                this.OnoverriddencreatedonChanging(value);
+                this._overriddencreatedon = value;
+                this.OnoverriddencreatedonChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __new_casresponse_value;
-        partial void On_new_casresponse_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_new_casresponse_valueChanged();
+        private global::System.Nullable<global::System.DateTimeOffset> _overriddencreatedon;
+        partial void OnoverriddencreatedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void OnoverriddencreatedonChanged();
+        /// <summary>
+        /// There are no comments for Property _owningbusinessunit_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _owningbusinessunit_value
+        {
+            get
+            {
+                return this.__owningbusinessunit_value;
+            }
+            set
+            {
+                this.On_owningbusinessunit_valueChanging(value);
+                this.__owningbusinessunit_value = value;
+                this.On_owningbusinessunit_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __owningbusinessunit_value;
+        partial void On_owningbusinessunit_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_owningbusinessunit_valueChanged();
+        /// <summary>
+        /// There are no comments for Property _era_embcregion_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _era_embcregion_value
+        {
+            get
+            {
+                return this.__era_embcregion_value;
+            }
+            set
+            {
+                this.On_era_embcregion_valueChanging(value);
+                this.__era_embcregion_value = value;
+                this.On_era_embcregion_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __era_embcregion_value;
+        partial void On_era_embcregion_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_era_embcregion_valueChanged();
+        /// <summary>
+        /// There are no comments for Property timezoneruleversionnumber in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> timezoneruleversionnumber
+        {
+            get
+            {
+                return this._timezoneruleversionnumber;
+            }
+            set
+            {
+                this.OntimezoneruleversionnumberChanging(value);
+                this._timezoneruleversionnumber = value;
+                this.OntimezoneruleversionnumberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _timezoneruleversionnumber;
+        partial void OntimezoneruleversionnumberChanging(global::System.Nullable<int> value);
+        partial void OntimezoneruleversionnumberChanged();
+        /// <summary>
+        /// There are no comments for Property _modifiedonbehalfby_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _modifiedonbehalfby_value
+        {
+            get
+            {
+                return this.__modifiedonbehalfby_value;
+            }
+            set
+            {
+                this.On_modifiedonbehalfby_valueChanging(value);
+                this.__modifiedonbehalfby_value = value;
+                this.On_modifiedonbehalfby_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __modifiedonbehalfby_value;
+        partial void On_modifiedonbehalfby_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_modifiedonbehalfby_valueChanged();
+        /// <summary>
+        /// There are no comments for Property _era_relatedsupplierinvoice_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _era_relatedsupplierinvoice_value
+        {
+            get
+            {
+                return this.__era_relatedsupplierinvoice_value;
+            }
+            set
+            {
+                this.On_era_relatedsupplierinvoice_valueChanging(value);
+                this.__era_relatedsupplierinvoice_value = value;
+                this.On_era_relatedsupplierinvoice_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __era_relatedsupplierinvoice_value;
+        partial void On_era_relatedsupplierinvoice_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_era_relatedsupplierinvoice_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_casresponse in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_casresponse
+        {
+            get
+            {
+                return this._era_casresponse;
+            }
+            set
+            {
+                this.Onera_casresponseChanging(value);
+                this._era_casresponse = value;
+                this.Onera_casresponseChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_casresponse;
+        partial void Onera_casresponseChanging(string value);
+        partial void Onera_casresponseChanged();
+        /// <summary>
+        /// There are no comments for Property era_approvalresult in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_approvalresult
+        {
+            get
+            {
+                return this._era_approvalresult;
+            }
+            set
+            {
+                this.Onera_approvalresultChanging(value);
+                this._era_approvalresult = value;
+                this.Onera_approvalresultChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_approvalresult;
+        partial void Onera_approvalresultChanging(global::System.Nullable<int> value);
+        partial void Onera_approvalresultChanged();
+        /// <summary>
+        /// There are no comments for Property _owninguser_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _owninguser_value
+        {
+            get
+            {
+                return this.__owninguser_value;
+            }
+            set
+            {
+                this.On_owninguser_valueChanging(value);
+                this.__owninguser_value = value;
+                this.On_owninguser_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __owninguser_value;
+        partial void On_owninguser_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_owninguser_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_paymentdate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.DateTimeOffset> era_paymentdate
+        {
+            get
+            {
+                return this._era_paymentdate;
+            }
+            set
+            {
+                this.Onera_paymentdateChanging(value);
+                this._era_paymentdate = value;
+                this.Onera_paymentdateChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.DateTimeOffset> _era_paymentdate;
+        partial void Onera_paymentdateChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void Onera_paymentdateChanged();
+        /// <summary>
+        /// There are no comments for Property _createdby_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _createdby_value
+        {
+            get
+            {
+                return this.__createdby_value;
+            }
+            set
+            {
+                this.On_createdby_valueChanging(value);
+                this.__createdby_value = value;
+                this.On_createdby_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __createdby_value;
+        partial void On_createdby_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_createdby_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_paymentadvicecomments in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_paymentadvicecomments
+        {
+            get
+            {
+                return this._era_paymentadvicecomments;
+            }
+            set
+            {
+                this.Onera_paymentadvicecommentsChanging(value);
+                this._era_paymentadvicecomments = value;
+                this.Onera_paymentadvicecommentsChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_paymentadvicecomments;
+        partial void Onera_paymentadvicecommentsChanging(string value);
+        partial void Onera_paymentadvicecommentsChanged();
+        /// <summary>
+        /// There are no comments for Property era_documentnumber in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_documentnumber
+        {
+            get
+            {
+                return this._era_documentnumber;
+            }
+            set
+            {
+                this.Onera_documentnumberChanging(value);
+                this._era_documentnumber = value;
+                this.Onera_documentnumberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_documentnumber;
+        partial void Onera_documentnumberChanging(string value);
+        partial void Onera_documentnumberChanged();
+        /// <summary>
+        /// There are no comments for Property utcconversiontimezonecode in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> utcconversiontimezonecode
+        {
+            get
+            {
+                return this._utcconversiontimezonecode;
+            }
+            set
+            {
+                this.OnutcconversiontimezonecodeChanging(value);
+                this._utcconversiontimezonecode = value;
+                this.OnutcconversiontimezonecodeChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _utcconversiontimezonecode;
+        partial void OnutcconversiontimezonecodeChanging(global::System.Nullable<int> value);
+        partial void OnutcconversiontimezonecodeChanged();
+        /// <summary>
+        /// There are no comments for Property era_resp in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_resp
+        {
+            get
+            {
+                return this._era_resp;
+            }
+            set
+            {
+                this.Onera_respChanging(value);
+                this._era_resp = value;
+                this.Onera_respChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_resp;
+        partial void Onera_respChanging(string value);
+        partial void Onera_respChanged();
+        /// <summary>
+        /// There are no comments for Property exchangerate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<decimal> exchangerate
+        {
+            get
+            {
+                return this._exchangerate;
+            }
+            set
+            {
+                this.OnexchangerateChanging(value);
+                this._exchangerate = value;
+                this.OnexchangerateChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<decimal> _exchangerate;
+        partial void OnexchangerateChanging(global::System.Nullable<decimal> value);
+        partial void OnexchangerateChanged();
+        /// <summary>
+        /// There are no comments for Property createdon in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.DateTimeOffset> createdon
+        {
+            get
+            {
+                return this._createdon;
+            }
+            set
+            {
+                this.OncreatedonChanging(value);
+                this._createdon = value;
+                this.OncreatedonChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.DateTimeOffset> _createdon;
+        partial void OncreatedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void OncreatedonChanged();
+        /// <summary>
+        /// There are no comments for Property _transactioncurrencyid_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _transactioncurrencyid_value
+        {
+            get
+            {
+                return this.__transactioncurrencyid_value;
+            }
+            set
+            {
+                this.On_transactioncurrencyid_valueChanging(value);
+                this.__transactioncurrencyid_value = value;
+                this.On_transactioncurrencyid_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __transactioncurrencyid_value;
+        partial void On_transactioncurrencyid_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_transactioncurrencyid_valueChanged();
+        /// <summary>
+        /// There are no comments for Property statecode in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> statecode
+        {
+            get
+            {
+                return this._statecode;
+            }
+            set
+            {
+                this.OnstatecodeChanging(value);
+                this._statecode = value;
+                this.OnstatecodeChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _statecode;
+        partial void OnstatecodeChanging(global::System.Nullable<int> value);
+        partial void OnstatecodeChanged();
+        /// <summary>
+        /// There are no comments for Property era_stob in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_stob
+        {
+            get
+            {
+                return this._era_stob;
+            }
+            set
+            {
+                this.Onera_stobChanging(value);
+                this._era_stob = value;
+                this.Onera_stobChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_stob;
+        partial void Onera_stobChanging(string value);
+        partial void Onera_stobChanged();
+        /// <summary>
+        /// There are no comments for Property era_project in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_project
+        {
+            get
+            {
+                return this._era_project;
+            }
+            set
+            {
+                this.Onera_projectChanging(value);
+                this._era_project = value;
+                this.Onera_projectChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_project;
+        partial void Onera_projectChanging(string value);
+        partial void Onera_projectChanged();
+        /// <summary>
+        /// There are no comments for Property importsequencenumber in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> importsequencenumber
+        {
+            get
+            {
+                return this._importsequencenumber;
+            }
+            set
+            {
+                this.OnimportsequencenumberChanging(value);
+                this._importsequencenumber = value;
+                this.OnimportsequencenumberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _importsequencenumber;
+        partial void OnimportsequencenumberChanging(global::System.Nullable<int> value);
+        partial void OnimportsequencenumberChanged();
+        /// <summary>
+        /// There are no comments for Property era_paygroup in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_paygroup
+        {
+            get
+            {
+                return this._era_paygroup;
+            }
+            set
+            {
+                this.Onera_paygroupChanging(value);
+                this._era_paygroup = value;
+                this.Onera_paygroupChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_paygroup;
+        partial void Onera_paygroupChanging(global::System.Nullable<int> value);
+        partial void Onera_paygroupChanged();
         /// <summary>
         /// There are no comments for Property createdby in the schema.
         /// </summary>
@@ -209244,47 +213534,47 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void OntransactioncurrencyidChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.transactioncurrency value);
         partial void OntransactioncurrencyidChanged();
         /// <summary>
-        /// There are no comments for Property new_era_supplierpayments_new_casresponse_SupplierPayment in the schema.
+        /// There are no comments for Property era_ESSTask in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> new_era_supplierpayments_new_casresponse_SupplierPayment
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_task era_ESSTask
         {
             get
             {
-                return this._new_era_supplierpayments_new_casresponse_SupplierPayment;
+                return this._era_ESSTask;
             }
             set
             {
-                this.Onnew_era_supplierpayments_new_casresponse_SupplierPaymentChanging(value);
-                this._new_era_supplierpayments_new_casresponse_SupplierPayment = value;
-                this.Onnew_era_supplierpayments_new_casresponse_SupplierPaymentChanged();
+                this.Onera_ESSTaskChanging(value);
+                this._era_ESSTask = value;
+                this.Onera_ESSTaskChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> _new_era_supplierpayments_new_casresponse_SupplierPayment = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse>();
-        partial void Onnew_era_supplierpayments_new_casresponse_SupplierPaymentChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> value);
-        partial void Onnew_era_supplierpayments_new_casresponse_SupplierPaymentChanged();
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_task _era_ESSTask;
+        partial void Onera_ESSTaskChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_task value);
+        partial void Onera_ESSTaskChanged();
         /// <summary>
-        /// There are no comments for Property new_CASResponse in the schema.
+        /// There are no comments for Property era_EMBCRegion in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse new_CASResponse
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_embcregion era_EMBCRegion
         {
             get
             {
-                return this._new_CASResponse;
+                return this._era_EMBCRegion;
             }
             set
             {
-                this.Onnew_CASResponseChanging(value);
-                this._new_CASResponse = value;
-                this.Onnew_CASResponseChanged();
+                this.Onera_EMBCRegionChanging(value);
+                this._era_EMBCRegion = value;
+                this.Onera_EMBCRegionChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse _new_CASResponse;
-        partial void Onnew_CASResponseChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse value);
-        partial void Onnew_CASResponseChanged();
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_embcregion _era_EMBCRegion;
+        partial void Onera_EMBCRegionChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_embcregion value);
+        partial void Onera_EMBCRegionChanged();
     }
         /// <summary>
         /// There are no comments for era_supplierSingle in the schema.
@@ -210044,6 +214334,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamsupplier> _era_era_supplier_era_essteamsupplier_SupplierId;
+        /// <summary>
+        /// There are no comments for era_era_supplier_era_evacueesupport_SupplierId in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> era_era_supplier_era_evacueesupport_SupplierId
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_era_supplier_era_evacueesupport_SupplierId == null))
+                {
+                    this._era_era_supplier_era_evacueesupport_SupplierId = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>(GetPath("era_era_supplier_era_evacueesupport_SupplierId"));
+                }
+                return this._era_era_supplier_era_evacueesupport_SupplierId;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _era_era_supplier_era_evacueesupport_SupplierId;
     }
         /// <summary>
         /// There are no comments for era_supplier in the schema.
@@ -210230,6 +214541,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private string _era_supportcategories;
         partial void Onera_supportcategoriesChanging(string value);
         partial void Onera_supportcategoriesChanged();
+        /// <summary>
+        /// There are no comments for Property era_name in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_name
+        {
+            get
+            {
+                return this._era_name;
+            }
+            set
+            {
+                this.Onera_nameChanging(value);
+                this._era_name = value;
+                this.Onera_nameChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_name;
+        partial void Onera_nameChanging(string value);
+        partial void Onera_nameChanged();
         /// <summary>
         /// There are no comments for Property era_storenumber in the schema.
         /// </summary>
@@ -210693,27 +215025,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void On_era_relatedcountry_valueChanging(global::System.Nullable<global::System.Guid> value);
         partial void On_era_relatedcountry_valueChanged();
         /// <summary>
-        /// There are no comments for Property era_name in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string era_name
-        {
-            get
-            {
-                return this._era_name;
-            }
-            set
-            {
-                this.Onera_nameChanging(value);
-                this._era_name = value;
-                this.Onera_nameChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _era_name;
-        partial void Onera_nameChanging(string value);
-        partial void Onera_nameChanged();
-        /// <summary>
         /// There are no comments for Property statuscode in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -210755,6 +215066,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private string _era_gstnumber;
         partial void Onera_gstnumberChanging(string value);
         partial void Onera_gstnumberChanged();
+        /// <summary>
+        /// There are no comments for Property era_preferredmethodofpayment in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_preferredmethodofpayment
+        {
+            get
+            {
+                return this._era_preferredmethodofpayment;
+            }
+            set
+            {
+                this.Onera_preferredmethodofpaymentChanging(value);
+                this._era_preferredmethodofpayment = value;
+                this.Onera_preferredmethodofpaymentChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_preferredmethodofpayment;
+        partial void Onera_preferredmethodofpaymentChanging(global::System.Nullable<int> value);
+        partial void Onera_preferredmethodofpaymentChanged();
         /// <summary>
         /// There are no comments for Property _organizationid_value in the schema.
         /// </summary>
@@ -211553,6 +215885,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamsupplier> _era_era_supplier_era_essteamsupplier_SupplierId = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamsupplier>();
         partial void Onera_era_supplier_era_essteamsupplier_SupplierIdChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamsupplier> value);
         partial void Onera_era_supplier_era_essteamsupplier_SupplierIdChanged();
+        /// <summary>
+        /// There are no comments for Property era_era_supplier_era_evacueesupport_SupplierId in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> era_era_supplier_era_evacueesupport_SupplierId
+        {
+            get
+            {
+                return this._era_era_supplier_era_evacueesupport_SupplierId;
+            }
+            set
+            {
+                this.Onera_era_supplier_era_evacueesupport_SupplierIdChanging(value);
+                this._era_era_supplier_era_evacueesupport_SupplierId = value;
+                this.Onera_era_supplier_era_evacueesupport_SupplierIdChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _era_era_supplier_era_evacueesupport_SupplierId = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>();
+        partial void Onera_era_supplier_era_evacueesupport_SupplierIdChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> value);
+        partial void Onera_era_supplier_era_evacueesupport_SupplierIdChanged();
     }
         /// <summary>
         /// There are no comments for era_supportlineitemSingle in the schema.
@@ -213733,6 +218086,48 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supportlineitem> _era_supportlineitem_SupportProvided;
+        /// <summary>
+        /// There are no comments for era_era_support_era_evacueesupport_SupportType in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> era_era_support_era_evacueesupport_SupportType
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_era_support_era_evacueesupport_SupportType == null))
+                {
+                    this._era_era_support_era_evacueesupport_SupportType = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>(GetPath("era_era_support_era_evacueesupport_SupportType"));
+                }
+                return this._era_era_support_era_evacueesupport_SupportType;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _era_era_support_era_evacueesupport_SupportType;
+        /// <summary>
+        /// There are no comments for era_era_support_era_esssupportrate_SupportTypeId in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> era_era_support_era_esssupportrate_SupportTypeId
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_era_support_era_esssupportrate_SupportTypeId == null))
+                {
+                    this._era_era_support_era_esssupportrate_SupportTypeId = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate>(GetPath("era_era_support_era_esssupportrate_SupportTypeId"));
+                }
+                return this._era_era_support_era_esssupportrate_SupportTypeId;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> _era_era_support_era_esssupportrate_SupportTypeId;
     }
         /// <summary>
         /// There are no comments for era_support in the schema.
@@ -214563,6 +218958,48 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supportlineitem> _era_supportlineitem_SupportProvided = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supportlineitem>();
         partial void Onera_supportlineitem_SupportProvidedChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supportlineitem> value);
         partial void Onera_supportlineitem_SupportProvidedChanged();
+        /// <summary>
+        /// There are no comments for Property era_era_support_era_evacueesupport_SupportType in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> era_era_support_era_evacueesupport_SupportType
+        {
+            get
+            {
+                return this._era_era_support_era_evacueesupport_SupportType;
+            }
+            set
+            {
+                this.Onera_era_support_era_evacueesupport_SupportTypeChanging(value);
+                this._era_era_support_era_evacueesupport_SupportType = value;
+                this.Onera_era_support_era_evacueesupport_SupportTypeChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _era_era_support_era_evacueesupport_SupportType = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>();
+        partial void Onera_era_support_era_evacueesupport_SupportTypeChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> value);
+        partial void Onera_era_support_era_evacueesupport_SupportTypeChanged();
+        /// <summary>
+        /// There are no comments for Property era_era_support_era_esssupportrate_SupportTypeId in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> era_era_support_era_esssupportrate_SupportTypeId
+        {
+            get
+            {
+                return this._era_era_support_era_esssupportrate_SupportTypeId;
+            }
+            set
+            {
+                this.Onera_era_support_era_esssupportrate_SupportTypeIdChanging(value);
+                this._era_era_support_era_esssupportrate_SupportTypeId = value;
+                this.Onera_era_support_era_esssupportrate_SupportTypeIdChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> _era_era_support_era_esssupportrate_SupportTypeId = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate>();
+        partial void Onera_era_support_era_esssupportrate_SupportTypeIdChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> value);
+        partial void Onera_era_support_era_esssupportrate_SupportTypeIdChanged();
     }
         /// <summary>
         /// There are no comments for era_systemconfigSingle in the schema.
@@ -216198,10 +220635,10 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacuationfile> _era_era_task_era_evacuationfileId;
         /// <summary>
-        /// There are no comments for new_era_task_era_supplierinvoice_Task in the schema.
+        /// There are no comments for era_era_task_era_supplierinvoice_ESSTask in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice> new_era_task_era_supplierinvoice_Task
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice> era_era_task_era_supplierinvoice_ESSTask
         {
             get
             {
@@ -216209,15 +220646,36 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 {
                     throw new global::System.NotSupportedException("The previous function is not composable.");
                 }
-                if ((this._new_era_task_era_supplierinvoice_Task == null))
+                if ((this._era_era_task_era_supplierinvoice_ESSTask == null))
                 {
-                    this._new_era_task_era_supplierinvoice_Task = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice>(GetPath("new_era_task_era_supplierinvoice_Task"));
+                    this._era_era_task_era_supplierinvoice_ESSTask = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice>(GetPath("era_era_task_era_supplierinvoice_ESSTask"));
                 }
-                return this._new_era_task_era_supplierinvoice_Task;
+                return this._era_era_task_era_supplierinvoice_ESSTask;
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice> _new_era_task_era_supplierinvoice_Task;
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice> _era_era_task_era_supplierinvoice_ESSTask;
+        /// <summary>
+        /// There are no comments for era_era_task_era_supplierpayments_ESSTask in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments> era_era_task_era_supplierpayments_ESSTask
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_era_task_era_supplierpayments_ESSTask == null))
+                {
+                    this._era_era_task_era_supplierpayments_ESSTask = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments>(GetPath("era_era_task_era_supplierpayments_ESSTask"));
+                }
+                return this._era_era_task_era_supplierpayments_ESSTask;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments> _era_era_task_era_supplierpayments_ESSTask;
     }
         /// <summary>
         /// There are no comments for era_task in the schema.
@@ -216300,47 +220758,47 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
             return era_task;
         }
         /// <summary>
-        /// There are no comments for Property _owninguser_value in the schema.
+        /// There are no comments for Property era_eventsummary in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _owninguser_value
+        public virtual string era_eventsummary
         {
             get
             {
-                return this.__owninguser_value;
+                return this._era_eventsummary;
             }
             set
             {
-                this.On_owninguser_valueChanging(value);
-                this.__owninguser_value = value;
-                this.On_owninguser_valueChanged();
+                this.Onera_eventsummaryChanging(value);
+                this._era_eventsummary = value;
+                this.Onera_eventsummaryChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __owninguser_value;
-        partial void On_owninguser_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_owninguser_valueChanged();
+        private string _era_eventsummary;
+        partial void Onera_eventsummaryChanging(string value);
+        partial void Onera_eventsummaryChanged();
         /// <summary>
-        /// There are no comments for Property modifiedon in the schema.
+        /// There are no comments for Property versionnumber in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.DateTimeOffset> modifiedon
+        public virtual global::System.Nullable<long> versionnumber
         {
             get
             {
-                return this._modifiedon;
+                return this._versionnumber;
             }
             set
             {
-                this.OnmodifiedonChanging(value);
-                this._modifiedon = value;
-                this.OnmodifiedonChanged();
+                this.OnversionnumberChanging(value);
+                this._versionnumber = value;
+                this.OnversionnumberChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.DateTimeOffset> _modifiedon;
-        partial void OnmodifiedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
-        partial void OnmodifiedonChanged();
+        private global::System.Nullable<long> _versionnumber;
+        partial void OnversionnumberChanging(global::System.Nullable<long> value);
+        partial void OnversionnumberChanged();
         /// <summary>
         /// There are no comments for Property era_name in the schema.
         /// </summary>
@@ -216363,195 +220821,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_nameChanging(string value);
         partial void Onera_nameChanged();
         /// <summary>
-        /// There are no comments for Property createdon in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.DateTimeOffset> createdon
-        {
-            get
-            {
-                return this._createdon;
-            }
-            set
-            {
-                this.OncreatedonChanging(value);
-                this._createdon = value;
-                this.OncreatedonChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.DateTimeOffset> _createdon;
-        partial void OncreatedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
-        partial void OncreatedonChanged();
-        /// <summary>
-        /// There are no comments for Property era_taskid in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> era_taskid
-        {
-            get
-            {
-                return this._era_taskid;
-            }
-            set
-            {
-                this.Onera_taskidChanging(value);
-                this._era_taskid = value;
-                this.Onera_taskidChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> _era_taskid;
-        partial void Onera_taskidChanging(global::System.Nullable<global::System.Guid> value);
-        partial void Onera_taskidChanged();
-        /// <summary>
-        /// There are no comments for Property statecode in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> statecode
-        {
-            get
-            {
-                return this._statecode;
-            }
-            set
-            {
-                this.OnstatecodeChanging(value);
-                this._statecode = value;
-                this.OnstatecodeChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _statecode;
-        partial void OnstatecodeChanging(global::System.Nullable<int> value);
-        partial void OnstatecodeChanged();
-        /// <summary>
-        /// There are no comments for Property _modifiedby_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _modifiedby_value
-        {
-            get
-            {
-                return this.__modifiedby_value;
-            }
-            set
-            {
-                this.On_modifiedby_valueChanging(value);
-                this.__modifiedby_value = value;
-                this.On_modifiedby_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __modifiedby_value;
-        partial void On_modifiedby_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_modifiedby_valueChanged();
-        /// <summary>
-        /// There are no comments for Property timezoneruleversionnumber in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> timezoneruleversionnumber
-        {
-            get
-            {
-                return this._timezoneruleversionnumber;
-            }
-            set
-            {
-                this.OntimezoneruleversionnumberChanging(value);
-                this._timezoneruleversionnumber = value;
-                this.OntimezoneruleversionnumberChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _timezoneruleversionnumber;
-        partial void OntimezoneruleversionnumberChanging(global::System.Nullable<int> value);
-        partial void OntimezoneruleversionnumberChanged();
-        /// <summary>
-        /// There are no comments for Property _owningbusinessunit_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _owningbusinessunit_value
-        {
-            get
-            {
-                return this.__owningbusinessunit_value;
-            }
-            set
-            {
-                this.On_owningbusinessunit_valueChanging(value);
-                this.__owningbusinessunit_value = value;
-                this.On_owningbusinessunit_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __owningbusinessunit_value;
-        partial void On_owningbusinessunit_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_owningbusinessunit_valueChanged();
-        /// <summary>
-        /// There are no comments for Property overriddencreatedon in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.DateTimeOffset> overriddencreatedon
-        {
-            get
-            {
-                return this._overriddencreatedon;
-            }
-            set
-            {
-                this.OnoverriddencreatedonChanging(value);
-                this._overriddencreatedon = value;
-                this.OnoverriddencreatedonChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.DateTimeOffset> _overriddencreatedon;
-        partial void OnoverriddencreatedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
-        partial void OnoverriddencreatedonChanged();
-        /// <summary>
-        /// There are no comments for Property statuscode in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> statuscode
-        {
-            get
-            {
-                return this._statuscode;
-            }
-            set
-            {
-                this.OnstatuscodeChanging(value);
-                this._statuscode = value;
-                this.OnstatuscodeChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _statuscode;
-        partial void OnstatuscodeChanging(global::System.Nullable<int> value);
-        partial void OnstatuscodeChanged();
-        /// <summary>
-        /// There are no comments for Property importsequencenumber in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> importsequencenumber
-        {
-            get
-            {
-                return this._importsequencenumber;
-            }
-            set
-            {
-                this.OnimportsequencenumberChanging(value);
-                this._importsequencenumber = value;
-                this.OnimportsequencenumberChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _importsequencenumber;
-        partial void OnimportsequencenumberChanging(global::System.Nullable<int> value);
-        partial void OnimportsequencenumberChanged();
-        /// <summary>
         /// There are no comments for Property utcconversiontimezonecode in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -216572,132 +220841,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Nullable<int> _utcconversiontimezonecode;
         partial void OnutcconversiontimezonecodeChanging(global::System.Nullable<int> value);
         partial void OnutcconversiontimezonecodeChanged();
-        /// <summary>
-        /// There are no comments for Property _ownerid_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _ownerid_value
-        {
-            get
-            {
-                return this.__ownerid_value;
-            }
-            set
-            {
-                this.On_ownerid_valueChanging(value);
-                this.__ownerid_value = value;
-                this.On_ownerid_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __ownerid_value;
-        partial void On_ownerid_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_ownerid_valueChanged();
-        /// <summary>
-        /// There are no comments for Property era_currentdateandtime in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.DateTimeOffset> era_currentdateandtime
-        {
-            get
-            {
-                return this._era_currentdateandtime;
-            }
-            set
-            {
-                this.Onera_currentdateandtimeChanging(value);
-                this._era_currentdateandtime = value;
-                this.Onera_currentdateandtimeChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.DateTimeOffset> _era_currentdateandtime;
-        partial void Onera_currentdateandtimeChanging(global::System.Nullable<global::System.DateTimeOffset> value);
-        partial void Onera_currentdateandtimeChanged();
-        /// <summary>
-        /// There are no comments for Property _era_jurisdictionid_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _era_jurisdictionid_value
-        {
-            get
-            {
-                return this.__era_jurisdictionid_value;
-            }
-            set
-            {
-                this.On_era_jurisdictionid_valueChanging(value);
-                this.__era_jurisdictionid_value = value;
-                this.On_era_jurisdictionid_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __era_jurisdictionid_value;
-        partial void On_era_jurisdictionid_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_era_jurisdictionid_valueChanged();
-        /// <summary>
-        /// There are no comments for Property _owningteam_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _owningteam_value
-        {
-            get
-            {
-                return this.__owningteam_value;
-            }
-            set
-            {
-                this.On_owningteam_valueChanging(value);
-                this.__owningteam_value = value;
-                this.On_owningteam_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __owningteam_value;
-        partial void On_owningteam_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_owningteam_valueChanged();
-        /// <summary>
-        /// There are no comments for Property era_taskdetails in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string era_taskdetails
-        {
-            get
-            {
-                return this._era_taskdetails;
-            }
-            set
-            {
-                this.Onera_taskdetailsChanging(value);
-                this._era_taskdetails = value;
-                this.Onera_taskdetailsChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _era_taskdetails;
-        partial void Onera_taskdetailsChanging(string value);
-        partial void Onera_taskdetailsChanged();
-        /// <summary>
-        /// There are no comments for Property era_taskstartdate in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.DateTimeOffset> era_taskstartdate
-        {
-            get
-            {
-                return this._era_taskstartdate;
-            }
-            set
-            {
-                this.Onera_taskstartdateChanging(value);
-                this._era_taskstartdate = value;
-                this.Onera_taskstartdateChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.DateTimeOffset> _era_taskstartdate;
-        partial void Onera_taskstartdateChanging(global::System.Nullable<global::System.DateTimeOffset> value);
-        partial void Onera_taskstartdateChanged();
         /// <summary>
         /// There are no comments for Property era_isreferencedbyessfile in the schema.
         /// </summary>
@@ -216720,47 +220863,152 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_isreferencedbyessfileChanging(global::System.Nullable<bool> value);
         partial void Onera_isreferencedbyessfileChanged();
         /// <summary>
-        /// There are no comments for Property era_taskenddate in the schema.
+        /// There are no comments for Property _modifiedby_value in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.DateTimeOffset> era_taskenddate
+        public virtual global::System.Nullable<global::System.Guid> _modifiedby_value
         {
             get
             {
-                return this._era_taskenddate;
+                return this.__modifiedby_value;
             }
             set
             {
-                this.Onera_taskenddateChanging(value);
-                this._era_taskenddate = value;
-                this.Onera_taskenddateChanged();
+                this.On_modifiedby_valueChanging(value);
+                this.__modifiedby_value = value;
+                this.On_modifiedby_valueChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.DateTimeOffset> _era_taskenddate;
-        partial void Onera_taskenddateChanging(global::System.Nullable<global::System.DateTimeOffset> value);
-        partial void Onera_taskenddateChanged();
+        private global::System.Nullable<global::System.Guid> __modifiedby_value;
+        partial void On_modifiedby_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_modifiedby_valueChanged();
         /// <summary>
-        /// There are no comments for Property _modifiedonbehalfby_value in the schema.
+        /// There are no comments for Property _era_jurisdictionid_value in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _modifiedonbehalfby_value
+        public virtual global::System.Nullable<global::System.Guid> _era_jurisdictionid_value
         {
             get
             {
-                return this.__modifiedonbehalfby_value;
+                return this.__era_jurisdictionid_value;
             }
             set
             {
-                this.On_modifiedonbehalfby_valueChanging(value);
-                this.__modifiedonbehalfby_value = value;
-                this.On_modifiedonbehalfby_valueChanged();
+                this.On_era_jurisdictionid_valueChanging(value);
+                this.__era_jurisdictionid_value = value;
+                this.On_era_jurisdictionid_valueChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __modifiedonbehalfby_value;
-        partial void On_modifiedonbehalfby_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_modifiedonbehalfby_valueChanged();
+        private global::System.Nullable<global::System.Guid> __era_jurisdictionid_value;
+        partial void On_era_jurisdictionid_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_era_jurisdictionid_valueChanged();
+        /// <summary>
+        /// There are no comments for Property createdon in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.DateTimeOffset> createdon
+        {
+            get
+            {
+                return this._createdon;
+            }
+            set
+            {
+                this.OncreatedonChanging(value);
+                this._createdon = value;
+                this.OncreatedonChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.DateTimeOffset> _createdon;
+        partial void OncreatedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void OncreatedonChanged();
+        /// <summary>
+        /// There are no comments for Property statecode in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> statecode
+        {
+            get
+            {
+                return this._statecode;
+            }
+            set
+            {
+                this.OnstatecodeChanging(value);
+                this._statecode = value;
+                this.OnstatecodeChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _statecode;
+        partial void OnstatecodeChanging(global::System.Nullable<int> value);
+        partial void OnstatecodeChanged();
+        /// <summary>
+        /// There are no comments for Property era_taskdetails in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_taskdetails
+        {
+            get
+            {
+                return this._era_taskdetails;
+            }
+            set
+            {
+                this.Onera_taskdetailsChanging(value);
+                this._era_taskdetails = value;
+                this.Onera_taskdetailsChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_taskdetails;
+        partial void Onera_taskdetailsChanging(string value);
+        partial void Onera_taskdetailsChanged();
+        /// <summary>
+        /// There are no comments for Property era_taskid in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> era_taskid
+        {
+            get
+            {
+                return this._era_taskid;
+            }
+            set
+            {
+                this.Onera_taskidChanging(value);
+                this._era_taskid = value;
+                this.Onera_taskidChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> _era_taskid;
+        partial void Onera_taskidChanging(global::System.Nullable<global::System.Guid> value);
+        partial void Onera_taskidChanged();
+        /// <summary>
+        /// There are no comments for Property modifiedon in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.DateTimeOffset> modifiedon
+        {
+            get
+            {
+                return this._modifiedon;
+            }
+            set
+            {
+                this.OnmodifiedonChanging(value);
+                this._modifiedon = value;
+                this.OnmodifiedonChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.DateTimeOffset> _modifiedon;
+        partial void OnmodifiedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void OnmodifiedonChanged();
         /// <summary>
         /// There are no comments for Property _createdby_value in the schema.
         /// </summary>
@@ -216783,6 +221031,216 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void On_createdby_valueChanging(global::System.Nullable<global::System.Guid> value);
         partial void On_createdby_valueChanged();
         /// <summary>
+        /// There are no comments for Property era_taskstartdate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.DateTimeOffset> era_taskstartdate
+        {
+            get
+            {
+                return this._era_taskstartdate;
+            }
+            set
+            {
+                this.Onera_taskstartdateChanging(value);
+                this._era_taskstartdate = value;
+                this.Onera_taskstartdateChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.DateTimeOffset> _era_taskstartdate;
+        partial void Onera_taskstartdateChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void Onera_taskstartdateChanged();
+        /// <summary>
+        /// There are no comments for Property overriddencreatedon in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.DateTimeOffset> overriddencreatedon
+        {
+            get
+            {
+                return this._overriddencreatedon;
+            }
+            set
+            {
+                this.OnoverriddencreatedonChanging(value);
+                this._overriddencreatedon = value;
+                this.OnoverriddencreatedonChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.DateTimeOffset> _overriddencreatedon;
+        partial void OnoverriddencreatedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void OnoverriddencreatedonChanged();
+        /// <summary>
+        /// There are no comments for Property _owninguser_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _owninguser_value
+        {
+            get
+            {
+                return this.__owninguser_value;
+            }
+            set
+            {
+                this.On_owninguser_valueChanging(value);
+                this.__owninguser_value = value;
+                this.On_owninguser_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __owninguser_value;
+        partial void On_owninguser_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_owninguser_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_currentdateandtime in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.DateTimeOffset> era_currentdateandtime
+        {
+            get
+            {
+                return this._era_currentdateandtime;
+            }
+            set
+            {
+                this.Onera_currentdateandtimeChanging(value);
+                this._era_currentdateandtime = value;
+                this.Onera_currentdateandtimeChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.DateTimeOffset> _era_currentdateandtime;
+        partial void Onera_currentdateandtimeChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void Onera_currentdateandtimeChanged();
+        /// <summary>
+        /// There are no comments for Property era_projectnumber in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_projectnumber
+        {
+            get
+            {
+                return this._era_projectnumber;
+            }
+            set
+            {
+                this.Onera_projectnumberChanging(value);
+                this._era_projectnumber = value;
+                this.Onera_projectnumberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_projectnumber;
+        partial void Onera_projectnumberChanging(string value);
+        partial void Onera_projectnumberChanged();
+        /// <summary>
+        /// There are no comments for Property timezoneruleversionnumber in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> timezoneruleversionnumber
+        {
+            get
+            {
+                return this._timezoneruleversionnumber;
+            }
+            set
+            {
+                this.OntimezoneruleversionnumberChanging(value);
+                this._timezoneruleversionnumber = value;
+                this.OntimezoneruleversionnumberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _timezoneruleversionnumber;
+        partial void OntimezoneruleversionnumberChanging(global::System.Nullable<int> value);
+        partial void OntimezoneruleversionnumberChanged();
+        /// <summary>
+        /// There are no comments for Property importsequencenumber in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> importsequencenumber
+        {
+            get
+            {
+                return this._importsequencenumber;
+            }
+            set
+            {
+                this.OnimportsequencenumberChanging(value);
+                this._importsequencenumber = value;
+                this.OnimportsequencenumberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _importsequencenumber;
+        partial void OnimportsequencenumberChanging(global::System.Nullable<int> value);
+        partial void OnimportsequencenumberChanged();
+        /// <summary>
+        /// There are no comments for Property era_responsiblecenter in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_responsiblecenter
+        {
+            get
+            {
+                return this._era_responsiblecenter;
+            }
+            set
+            {
+                this.Onera_responsiblecenterChanging(value);
+                this._era_responsiblecenter = value;
+                this.Onera_responsiblecenterChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_responsiblecenter;
+        partial void Onera_responsiblecenterChanging(string value);
+        partial void Onera_responsiblecenterChanged();
+        /// <summary>
+        /// There are no comments for Property statuscode in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> statuscode
+        {
+            get
+            {
+                return this._statuscode;
+            }
+            set
+            {
+                this.OnstatuscodeChanging(value);
+                this._statuscode = value;
+                this.OnstatuscodeChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _statuscode;
+        partial void OnstatuscodeChanging(global::System.Nullable<int> value);
+        partial void OnstatuscodeChanged();
+        /// <summary>
+        /// There are no comments for Property _owningteam_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _owningteam_value
+        {
+            get
+            {
+                return this.__owningteam_value;
+            }
+            set
+            {
+                this.On_owningteam_valueChanging(value);
+                this.__owningteam_value = value;
+                this.On_owningteam_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __owningteam_value;
+        partial void On_owningteam_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_owningteam_valueChanged();
+        /// <summary>
         /// There are no comments for Property _createdonbehalfby_value in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -216804,26 +221262,131 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void On_createdonbehalfby_valueChanging(global::System.Nullable<global::System.Guid> value);
         partial void On_createdonbehalfby_valueChanged();
         /// <summary>
-        /// There are no comments for Property versionnumber in the schema.
+        /// There are no comments for Property _ownerid_value in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<long> versionnumber
+        public virtual global::System.Nullable<global::System.Guid> _ownerid_value
         {
             get
             {
-                return this._versionnumber;
+                return this.__ownerid_value;
             }
             set
             {
-                this.OnversionnumberChanging(value);
-                this._versionnumber = value;
-                this.OnversionnumberChanged();
+                this.On_ownerid_valueChanging(value);
+                this.__ownerid_value = value;
+                this.On_ownerid_valueChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<long> _versionnumber;
-        partial void OnversionnumberChanging(global::System.Nullable<long> value);
-        partial void OnversionnumberChanged();
+        private global::System.Nullable<global::System.Guid> __ownerid_value;
+        partial void On_ownerid_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_ownerid_valueChanged();
+        /// <summary>
+        /// There are no comments for Property _owningbusinessunit_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _owningbusinessunit_value
+        {
+            get
+            {
+                return this.__owningbusinessunit_value;
+            }
+            set
+            {
+                this.On_owningbusinessunit_valueChanging(value);
+                this.__owningbusinessunit_value = value;
+                this.On_owningbusinessunit_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __owningbusinessunit_value;
+        partial void On_owningbusinessunit_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_owningbusinessunit_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_stob in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_stob
+        {
+            get
+            {
+                return this._era_stob;
+            }
+            set
+            {
+                this.Onera_stobChanging(value);
+                this._era_stob = value;
+                this.Onera_stobChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_stob;
+        partial void Onera_stobChanging(string value);
+        partial void Onera_stobChanged();
+        /// <summary>
+        /// There are no comments for Property era_taskenddate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.DateTimeOffset> era_taskenddate
+        {
+            get
+            {
+                return this._era_taskenddate;
+            }
+            set
+            {
+                this.Onera_taskenddateChanging(value);
+                this._era_taskenddate = value;
+                this.Onera_taskenddateChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.DateTimeOffset> _era_taskenddate;
+        partial void Onera_taskenddateChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void Onera_taskenddateChanged();
+        /// <summary>
+        /// There are no comments for Property era_serviceline in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_serviceline
+        {
+            get
+            {
+                return this._era_serviceline;
+            }
+            set
+            {
+                this.Onera_servicelineChanging(value);
+                this._era_serviceline = value;
+                this.Onera_servicelineChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_serviceline;
+        partial void Onera_servicelineChanging(string value);
+        partial void Onera_servicelineChanged();
+        /// <summary>
+        /// There are no comments for Property _modifiedonbehalfby_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _modifiedonbehalfby_value
+        {
+            get
+            {
+                return this.__modifiedonbehalfby_value;
+            }
+            set
+            {
+                this.On_modifiedonbehalfby_valueChanging(value);
+                this.__modifiedonbehalfby_value = value;
+                this.On_modifiedonbehalfby_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __modifiedonbehalfby_value;
+        partial void On_modifiedonbehalfby_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_modifiedonbehalfby_valueChanged();
         /// <summary>
         /// There are no comments for Property createdby in the schema.
         /// </summary>
@@ -217203,26 +221766,47 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_era_task_era_evacuationfileIdChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacuationfile> value);
         partial void Onera_era_task_era_evacuationfileIdChanged();
         /// <summary>
-        /// There are no comments for Property new_era_task_era_supplierinvoice_Task in the schema.
+        /// There are no comments for Property era_era_task_era_supplierinvoice_ESSTask in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice> new_era_task_era_supplierinvoice_Task
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice> era_era_task_era_supplierinvoice_ESSTask
         {
             get
             {
-                return this._new_era_task_era_supplierinvoice_Task;
+                return this._era_era_task_era_supplierinvoice_ESSTask;
             }
             set
             {
-                this.Onnew_era_task_era_supplierinvoice_TaskChanging(value);
-                this._new_era_task_era_supplierinvoice_Task = value;
-                this.Onnew_era_task_era_supplierinvoice_TaskChanged();
+                this.Onera_era_task_era_supplierinvoice_ESSTaskChanging(value);
+                this._era_era_task_era_supplierinvoice_ESSTask = value;
+                this.Onera_era_task_era_supplierinvoice_ESSTaskChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice> _new_era_task_era_supplierinvoice_Task = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice>();
-        partial void Onnew_era_task_era_supplierinvoice_TaskChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice> value);
-        partial void Onnew_era_task_era_supplierinvoice_TaskChanged();
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice> _era_era_task_era_supplierinvoice_ESSTask = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice>();
+        partial void Onera_era_task_era_supplierinvoice_ESSTaskChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice> value);
+        partial void Onera_era_task_era_supplierinvoice_ESSTaskChanged();
+        /// <summary>
+        /// There are no comments for Property era_era_task_era_supplierpayments_ESSTask in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments> era_era_task_era_supplierpayments_ESSTask
+        {
+            get
+            {
+                return this._era_era_task_era_supplierpayments_ESSTask;
+            }
+            set
+            {
+                this.Onera_era_task_era_supplierpayments_ESSTaskChanging(value);
+                this._era_era_task_era_supplierpayments_ESSTask = value;
+                this.Onera_era_task_era_supplierpayments_ESSTaskChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments> _era_era_task_era_supplierpayments_ESSTask = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments>();
+        partial void Onera_era_task_era_supplierpayments_ESSTaskChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments> value);
+        partial void Onera_era_task_era_supplierpayments_ESSTaskChanged();
     }
         /// <summary>
         /// There are no comments for exchangesyncidmappingSingle in the schema.
@@ -289062,27 +293646,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
             : base(query) {}
 
         /// <summary>
-        /// There are no comments for regardingobjectid_mbs_pluginprofile in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofileSingle regardingobjectid_mbs_pluginprofile
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._regardingobjectid_mbs_pluginprofile == null))
-                {
-                    this._regardingobjectid_mbs_pluginprofile = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofileSingle(this.Context, GetPath("regardingobjectid_mbs_pluginprofile"));
-                }
-                return this._regardingobjectid_mbs_pluginprofile;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofileSingle _regardingobjectid_mbs_pluginprofile;
-        /// <summary>
         /// There are no comments for regardingobjectid_territory in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -291561,27 +296124,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmemberSingle _regardingobjectid_era_householdmember;
         /// <summary>
-        /// There are no comments for regardingobjectid_new_casresponse in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle regardingobjectid_new_casresponse
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._regardingobjectid_new_casresponse == null))
-                {
-                    this._regardingobjectid_new_casresponse = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle(this.Context, GetPath("regardingobjectid_new_casresponse"));
-                }
-                return this._regardingobjectid_new_casresponse;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle _regardingobjectid_new_casresponse;
-        /// <summary>
         /// There are no comments for regardingobjectid_era_essfilenote in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -291623,6 +296165,48 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animalSingle _regardingobjectid_era_animal;
+        /// <summary>
+        /// There are no comments for regardingobjectid_era_evacueesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle regardingobjectid_era_evacueesupport
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._regardingobjectid_era_evacueesupport == null))
+                {
+                    this._regardingobjectid_era_evacueesupport = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle(this.Context, GetPath("regardingobjectid_era_evacueesupport"));
+                }
+                return this._regardingobjectid_era_evacueesupport;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle _regardingobjectid_era_evacueesupport;
+        /// <summary>
+        /// There are no comments for regardingobjectid_era_esssupportrate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle regardingobjectid_era_esssupportrate
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._regardingobjectid_era_esssupportrate == null))
+                {
+                    this._regardingobjectid_era_esssupportrate = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle(this.Context, GetPath("regardingobjectid_era_esssupportrate"));
+                }
+                return this._regardingobjectid_era_esssupportrate;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle _regardingobjectid_era_esssupportrate;
         /// <summary>
         /// There are no comments for modifiedonbehalfby in the schema.
         /// </summary>
@@ -291888,7 +296472,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <summary>
         /// Create a new mailboxtrackingfolder object.
         /// </summary>
-        /// <param name="regardingobjectid_mbs_pluginprofile">Initial value of regardingobjectid_mbs_pluginprofile.</param>
         /// <param name="regardingobjectid_territory">Initial value of regardingobjectid_territory.</param>
         /// <param name="regardingobjectid_accountleads">Initial value of regardingobjectid_accountleads.</param>
         /// <param name="regardingobjectid_contactleads">Initial value of regardingobjectid_contactleads.</param>
@@ -292007,9 +296590,10 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <param name="regardingobjectid_era_essteamsupplier">Initial value of regardingobjectid_era_essteamsupplier.</param>
         /// <param name="regardingobjectid_era_needsassessmentanimal">Initial value of regardingobjectid_era_needsassessmentanimal.</param>
         /// <param name="regardingobjectid_era_householdmember">Initial value of regardingobjectid_era_householdmember.</param>
-        /// <param name="regardingobjectid_new_casresponse">Initial value of regardingobjectid_new_casresponse.</param>
         /// <param name="regardingobjectid_era_essfilenote">Initial value of regardingobjectid_era_essfilenote.</param>
         /// <param name="regardingobjectid_era_animal">Initial value of regardingobjectid_era_animal.</param>
+        /// <param name="regardingobjectid_era_evacueesupport">Initial value of regardingobjectid_era_evacueesupport.</param>
+        /// <param name="regardingobjectid_era_esssupportrate">Initial value of regardingobjectid_era_esssupportrate.</param>
         /// <param name="modifiedonbehalfby">Initial value of modifiedonbehalfby.</param>
         /// <param name="ownerid">Initial value of ownerid.</param>
         /// <param name="createdonbehalfby">Initial value of createdonbehalfby.</param>
@@ -292023,8 +296607,7 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <param name="owningbusinessunit">Initial value of owningbusinessunit.</param>
         /// <param name="modifiedby">Initial value of modifiedby.</param>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public static mailboxtrackingfolder Createmailboxtrackingfolder(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile regardingobjectid_mbs_pluginprofile, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.territory regardingobjectid_territory, 
+        public static mailboxtrackingfolder Createmailboxtrackingfolder(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.territory regardingobjectid_territory, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.accountleads regardingobjectid_accountleads, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.contactleads regardingobjectid_contactleads, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.leadaddress regardingobjectid_leadaddress, 
@@ -292142,9 +296725,10 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamsupplier regardingobjectid_era_essteamsupplier, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_needsassessmentanimal regardingobjectid_era_needsassessmentanimal, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember regardingobjectid_era_householdmember, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse regardingobjectid_new_casresponse, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essfilenote regardingobjectid_era_essfilenote, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal regardingobjectid_era_animal, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport regardingobjectid_era_evacueesupport, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate regardingobjectid_era_esssupportrate, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser modifiedonbehalfby, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principal ownerid, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser createdonbehalfby, 
@@ -292159,11 +296743,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser modifiedby)
         {
             mailboxtrackingfolder mailboxtrackingfolder = new mailboxtrackingfolder();
-            if ((regardingobjectid_mbs_pluginprofile == null))
-            {
-                throw new global::System.ArgumentNullException("regardingobjectid_mbs_pluginprofile");
-            }
-            mailboxtrackingfolder.regardingobjectid_mbs_pluginprofile = regardingobjectid_mbs_pluginprofile;
             if ((regardingobjectid_territory == null))
             {
                 throw new global::System.ArgumentNullException("regardingobjectid_territory");
@@ -292754,11 +297333,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 throw new global::System.ArgumentNullException("regardingobjectid_era_householdmember");
             }
             mailboxtrackingfolder.regardingobjectid_era_householdmember = regardingobjectid_era_householdmember;
-            if ((regardingobjectid_new_casresponse == null))
-            {
-                throw new global::System.ArgumentNullException("regardingobjectid_new_casresponse");
-            }
-            mailboxtrackingfolder.regardingobjectid_new_casresponse = regardingobjectid_new_casresponse;
             if ((regardingobjectid_era_essfilenote == null))
             {
                 throw new global::System.ArgumentNullException("regardingobjectid_era_essfilenote");
@@ -292769,6 +297343,16 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 throw new global::System.ArgumentNullException("regardingobjectid_era_animal");
             }
             mailboxtrackingfolder.regardingobjectid_era_animal = regardingobjectid_era_animal;
+            if ((regardingobjectid_era_evacueesupport == null))
+            {
+                throw new global::System.ArgumentNullException("regardingobjectid_era_evacueesupport");
+            }
+            mailboxtrackingfolder.regardingobjectid_era_evacueesupport = regardingobjectid_era_evacueesupport;
+            if ((regardingobjectid_era_esssupportrate == null))
+            {
+                throw new global::System.ArgumentNullException("regardingobjectid_era_esssupportrate");
+            }
+            mailboxtrackingfolder.regardingobjectid_era_esssupportrate = regardingobjectid_era_esssupportrate;
             if ((modifiedonbehalfby == null))
             {
                 throw new global::System.ArgumentNullException("modifiedonbehalfby");
@@ -293209,27 +297793,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Nullable<global::System.Guid> __organizationid_value;
         partial void On_organizationid_valueChanging(global::System.Nullable<global::System.Guid> value);
         partial void On_organizationid_valueChanged();
-        /// <summary>
-        /// There are no comments for Property regardingobjectid_mbs_pluginprofile in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile regardingobjectid_mbs_pluginprofile
-        {
-            get
-            {
-                return this._regardingobjectid_mbs_pluginprofile;
-            }
-            set
-            {
-                this.Onregardingobjectid_mbs_pluginprofileChanging(value);
-                this._regardingobjectid_mbs_pluginprofile = value;
-                this.Onregardingobjectid_mbs_pluginprofileChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile _regardingobjectid_mbs_pluginprofile;
-        partial void Onregardingobjectid_mbs_pluginprofileChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile value);
-        partial void Onregardingobjectid_mbs_pluginprofileChanged();
         /// <summary>
         /// There are no comments for Property regardingobjectid_territory in the schema.
         /// </summary>
@@ -295709,27 +300272,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onregardingobjectid_era_householdmemberChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember value);
         partial void Onregardingobjectid_era_householdmemberChanged();
         /// <summary>
-        /// There are no comments for Property regardingobjectid_new_casresponse in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse regardingobjectid_new_casresponse
-        {
-            get
-            {
-                return this._regardingobjectid_new_casresponse;
-            }
-            set
-            {
-                this.Onregardingobjectid_new_casresponseChanging(value);
-                this._regardingobjectid_new_casresponse = value;
-                this.Onregardingobjectid_new_casresponseChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse _regardingobjectid_new_casresponse;
-        partial void Onregardingobjectid_new_casresponseChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse value);
-        partial void Onregardingobjectid_new_casresponseChanged();
-        /// <summary>
         /// There are no comments for Property regardingobjectid_era_essfilenote in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -295771,6 +300313,48 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal _regardingobjectid_era_animal;
         partial void Onregardingobjectid_era_animalChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal value);
         partial void Onregardingobjectid_era_animalChanged();
+        /// <summary>
+        /// There are no comments for Property regardingobjectid_era_evacueesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport regardingobjectid_era_evacueesupport
+        {
+            get
+            {
+                return this._regardingobjectid_era_evacueesupport;
+            }
+            set
+            {
+                this.Onregardingobjectid_era_evacueesupportChanging(value);
+                this._regardingobjectid_era_evacueesupport = value;
+                this.Onregardingobjectid_era_evacueesupportChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport _regardingobjectid_era_evacueesupport;
+        partial void Onregardingobjectid_era_evacueesupportChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport value);
+        partial void Onregardingobjectid_era_evacueesupportChanged();
+        /// <summary>
+        /// There are no comments for Property regardingobjectid_era_esssupportrate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate regardingobjectid_era_esssupportrate
+        {
+            get
+            {
+                return this._regardingobjectid_era_esssupportrate;
+            }
+            set
+            {
+                this.Onregardingobjectid_era_esssupportrateChanging(value);
+                this._regardingobjectid_era_esssupportrate = value;
+                this.Onregardingobjectid_era_esssupportrateChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate _regardingobjectid_era_esssupportrate;
+        partial void Onregardingobjectid_era_esssupportrateChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate value);
+        partial void Onregardingobjectid_era_esssupportrateChanged();
         /// <summary>
         /// There are no comments for Property modifiedonbehalfby in the schema.
         /// </summary>
@@ -297374,1378 +301958,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser _createdby;
         partial void OncreatedbyChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser value);
         partial void OncreatedbyChanged();
-    }
-        /// <summary>
-        /// There are no comments for mbs_pluginprofileSingle in the schema.
-        /// </summary>
-    public partial class mbs_pluginprofileSingle : global::Microsoft.OData.Client.DataServiceQuerySingle<mbs_pluginprofile>
-    {
-        /// <summary>
-        /// Initialize a new mbs_pluginprofileSingle object.
-        /// </summary>
-        public mbs_pluginprofileSingle(global::Microsoft.OData.Client.DataServiceContext context, string path)
-            : base(context, path) {}
-
-        /// <summary>
-        /// Initialize a new mbs_pluginprofileSingle object.
-        /// </summary>
-        public mbs_pluginprofileSingle(global::Microsoft.OData.Client.DataServiceContext context, string path, bool isComposable)
-            : base(context, path, isComposable) {}
-
-        /// <summary>
-        /// Initialize a new mbs_pluginprofileSingle object.
-        /// </summary>
-        public mbs_pluginprofileSingle(global::Microsoft.OData.Client.DataServiceQuerySingle<mbs_pluginprofile> query)
-            : base(query) {}
-
-        /// <summary>
-        /// There are no comments for createdby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle createdby
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._createdby == null))
-                {
-                    this._createdby = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle(this.Context, GetPath("createdby"));
-                }
-                return this._createdby;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle _createdby;
-        /// <summary>
-        /// There are no comments for createdonbehalfby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle createdonbehalfby
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._createdonbehalfby == null))
-                {
-                    this._createdonbehalfby = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle(this.Context, GetPath("createdonbehalfby"));
-                }
-                return this._createdonbehalfby;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle _createdonbehalfby;
-        /// <summary>
-        /// There are no comments for modifiedby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle modifiedby
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._modifiedby == null))
-                {
-                    this._modifiedby = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle(this.Context, GetPath("modifiedby"));
-                }
-                return this._modifiedby;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle _modifiedby;
-        /// <summary>
-        /// There are no comments for modifiedonbehalfby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle modifiedonbehalfby
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._modifiedonbehalfby == null))
-                {
-                    this._modifiedonbehalfby = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle(this.Context, GetPath("modifiedonbehalfby"));
-                }
-                return this._modifiedonbehalfby;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle _modifiedonbehalfby;
-        /// <summary>
-        /// There are no comments for organizationid in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.organizationSingle organizationid
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._organizationid == null))
-                {
-                    this._organizationid = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.organizationSingle(this.Context, GetPath("organizationid"));
-                }
-                return this._organizationid;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.organizationSingle _organizationid;
-        /// <summary>
-        /// There are no comments for mbs_pluginprofile_SyncErrors in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror> mbs_pluginprofile_SyncErrors
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._mbs_pluginprofile_SyncErrors == null))
-                {
-                    this._mbs_pluginprofile_SyncErrors = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror>(GetPath("mbs_pluginprofile_SyncErrors"));
-                }
-                return this._mbs_pluginprofile_SyncErrors;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror> _mbs_pluginprofile_SyncErrors;
-        /// <summary>
-        /// There are no comments for mbs_pluginprofile_AsyncOperations in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation> mbs_pluginprofile_AsyncOperations
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._mbs_pluginprofile_AsyncOperations == null))
-                {
-                    this._mbs_pluginprofile_AsyncOperations = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation>(GetPath("mbs_pluginprofile_AsyncOperations"));
-                }
-                return this._mbs_pluginprofile_AsyncOperations;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation> _mbs_pluginprofile_AsyncOperations;
-        /// <summary>
-        /// There are no comments for mbs_pluginprofile_MailboxTrackingFolders in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder> mbs_pluginprofile_MailboxTrackingFolders
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._mbs_pluginprofile_MailboxTrackingFolders == null))
-                {
-                    this._mbs_pluginprofile_MailboxTrackingFolders = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder>(GetPath("mbs_pluginprofile_MailboxTrackingFolders"));
-                }
-                return this._mbs_pluginprofile_MailboxTrackingFolders;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder> _mbs_pluginprofile_MailboxTrackingFolders;
-        /// <summary>
-        /// There are no comments for mbs_pluginprofile_ProcessSession in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession> mbs_pluginprofile_ProcessSession
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._mbs_pluginprofile_ProcessSession == null))
-                {
-                    this._mbs_pluginprofile_ProcessSession = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession>(GetPath("mbs_pluginprofile_ProcessSession"));
-                }
-                return this._mbs_pluginprofile_ProcessSession;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession> _mbs_pluginprofile_ProcessSession;
-        /// <summary>
-        /// There are no comments for mbs_pluginprofile_BulkDeleteFailures in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure> mbs_pluginprofile_BulkDeleteFailures
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._mbs_pluginprofile_BulkDeleteFailures == null))
-                {
-                    this._mbs_pluginprofile_BulkDeleteFailures = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure>(GetPath("mbs_pluginprofile_BulkDeleteFailures"));
-                }
-                return this._mbs_pluginprofile_BulkDeleteFailures;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure> _mbs_pluginprofile_BulkDeleteFailures;
-        /// <summary>
-        /// There are no comments for mbs_pluginprofile_PrincipalObjectAttributeAccesses in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess> mbs_pluginprofile_PrincipalObjectAttributeAccesses
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._mbs_pluginprofile_PrincipalObjectAttributeAccesses == null))
-                {
-                    this._mbs_pluginprofile_PrincipalObjectAttributeAccesses = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess>(GetPath("mbs_pluginprofile_PrincipalObjectAttributeAccesses"));
-                }
-                return this._mbs_pluginprofile_PrincipalObjectAttributeAccesses;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess> _mbs_pluginprofile_PrincipalObjectAttributeAccesses;
-        /// <summary>
-        /// There are no comments for mbs_BusinessUnitId in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.businessunitSingle mbs_BusinessUnitId
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._mbs_BusinessUnitId == null))
-                {
-                    this._mbs_BusinessUnitId = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.businessunitSingle(this.Context, GetPath("mbs_BusinessUnitId"));
-                }
-                return this._mbs_BusinessUnitId;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.businessunitSingle _mbs_BusinessUnitId;
-        /// <summary>
-        /// There are no comments for mbs_InitiatingUserId in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle mbs_InitiatingUserId
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._mbs_InitiatingUserId == null))
-                {
-                    this._mbs_InitiatingUserId = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle(this.Context, GetPath("mbs_InitiatingUserId"));
-                }
-                return this._mbs_InitiatingUserId;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle _mbs_InitiatingUserId;
-    }
-        /// <summary>
-        /// There are no comments for mbs_pluginprofile in the schema.
-        /// </summary>
-    /// <KeyProperties>
-    /// mbs_pluginprofileid
-    /// </KeyProperties>
-    [global::Microsoft.OData.Client.Key("mbs_pluginprofileid")]
-    public partial class mbs_pluginprofile : crmbaseentity
-    {
-        /// <summary>
-        /// Create a new mbs_pluginprofile object.
-        /// </summary>
-        /// <param name="createdby">Initial value of createdby.</param>
-        /// <param name="createdonbehalfby">Initial value of createdonbehalfby.</param>
-        /// <param name="modifiedby">Initial value of modifiedby.</param>
-        /// <param name="modifiedonbehalfby">Initial value of modifiedonbehalfby.</param>
-        /// <param name="organizationid">Initial value of organizationid.</param>
-        /// <param name="mbs_BusinessUnitId">Initial value of mbs_BusinessUnitId.</param>
-        /// <param name="mbs_InitiatingUserId">Initial value of mbs_InitiatingUserId.</param>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public static mbs_pluginprofile Creatembs_pluginprofile(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser createdby, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser createdonbehalfby, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser modifiedby, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser modifiedonbehalfby, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.organization organizationid, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.businessunit mbs_BusinessUnitId, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser mbs_InitiatingUserId)
-        {
-            mbs_pluginprofile mbs_pluginprofile = new mbs_pluginprofile();
-            if ((createdby == null))
-            {
-                throw new global::System.ArgumentNullException("createdby");
-            }
-            mbs_pluginprofile.createdby = createdby;
-            if ((createdonbehalfby == null))
-            {
-                throw new global::System.ArgumentNullException("createdonbehalfby");
-            }
-            mbs_pluginprofile.createdonbehalfby = createdonbehalfby;
-            if ((modifiedby == null))
-            {
-                throw new global::System.ArgumentNullException("modifiedby");
-            }
-            mbs_pluginprofile.modifiedby = modifiedby;
-            if ((modifiedonbehalfby == null))
-            {
-                throw new global::System.ArgumentNullException("modifiedonbehalfby");
-            }
-            mbs_pluginprofile.modifiedonbehalfby = modifiedonbehalfby;
-            if ((organizationid == null))
-            {
-                throw new global::System.ArgumentNullException("organizationid");
-            }
-            mbs_pluginprofile.organizationid = organizationid;
-            if ((mbs_BusinessUnitId == null))
-            {
-                throw new global::System.ArgumentNullException("mbs_BusinessUnitId");
-            }
-            mbs_pluginprofile.mbs_BusinessUnitId = mbs_BusinessUnitId;
-            if ((mbs_InitiatingUserId == null))
-            {
-                throw new global::System.ArgumentNullException("mbs_InitiatingUserId");
-            }
-            mbs_pluginprofile.mbs_InitiatingUserId = mbs_InitiatingUserId;
-            return mbs_pluginprofile;
-        }
-        /// <summary>
-        /// There are no comments for Property mbs_label in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string mbs_label
-        {
-            get
-            {
-                return this._mbs_label;
-            }
-            set
-            {
-                this.Onmbs_labelChanging(value);
-                this._mbs_label = value;
-                this.Onmbs_labelChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _mbs_label;
-        partial void Onmbs_labelChanging(string value);
-        partial void Onmbs_labelChanged();
-        /// <summary>
-        /// There are no comments for Property timezoneruleversionnumber in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> timezoneruleversionnumber
-        {
-            get
-            {
-                return this._timezoneruleversionnumber;
-            }
-            set
-            {
-                this.OntimezoneruleversionnumberChanging(value);
-                this._timezoneruleversionnumber = value;
-                this.OntimezoneruleversionnumberChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _timezoneruleversionnumber;
-        partial void OntimezoneruleversionnumberChanging(global::System.Nullable<int> value);
-        partial void OntimezoneruleversionnumberChanged();
-        /// <summary>
-        /// There are no comments for Property utcconversiontimezonecode in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> utcconversiontimezonecode
-        {
-            get
-            {
-                return this._utcconversiontimezonecode;
-            }
-            set
-            {
-                this.OnutcconversiontimezonecodeChanging(value);
-                this._utcconversiontimezonecode = value;
-                this.OnutcconversiontimezonecodeChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _utcconversiontimezonecode;
-        partial void OnutcconversiontimezonecodeChanging(global::System.Nullable<int> value);
-        partial void OnutcconversiontimezonecodeChanged();
-        /// <summary>
-        /// There are no comments for Property _modifiedby_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _modifiedby_value
-        {
-            get
-            {
-                return this.__modifiedby_value;
-            }
-            set
-            {
-                this.On_modifiedby_valueChanging(value);
-                this.__modifiedby_value = value;
-                this.On_modifiedby_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __modifiedby_value;
-        partial void On_modifiedby_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_modifiedby_valueChanged();
-        /// <summary>
-        /// There are no comments for Property createdon in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.DateTimeOffset> createdon
-        {
-            get
-            {
-                return this._createdon;
-            }
-            set
-            {
-                this.OncreatedonChanging(value);
-                this._createdon = value;
-                this.OncreatedonChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.DateTimeOffset> _createdon;
-        partial void OncreatedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
-        partial void OncreatedonChanged();
-        /// <summary>
-        /// There are no comments for Property importsequencenumber in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> importsequencenumber
-        {
-            get
-            {
-                return this._importsequencenumber;
-            }
-            set
-            {
-                this.OnimportsequencenumberChanging(value);
-                this._importsequencenumber = value;
-                this.OnimportsequencenumberChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _importsequencenumber;
-        partial void OnimportsequencenumberChanging(global::System.Nullable<int> value);
-        partial void OnimportsequencenumberChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_secureconfiguration in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string mbs_secureconfiguration
-        {
-            get
-            {
-                return this._mbs_secureconfiguration;
-            }
-            set
-            {
-                this.Onmbs_secureconfigurationChanging(value);
-                this._mbs_secureconfiguration = value;
-                this.Onmbs_secureconfigurationChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _mbs_secureconfiguration;
-        partial void Onmbs_secureconfigurationChanging(string value);
-        partial void Onmbs_secureconfigurationChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_performanceexecutionstarttime in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.DateTimeOffset> mbs_performanceexecutionstarttime
-        {
-            get
-            {
-                return this._mbs_performanceexecutionstarttime;
-            }
-            set
-            {
-                this.Onmbs_performanceexecutionstarttimeChanging(value);
-                this._mbs_performanceexecutionstarttime = value;
-                this.Onmbs_performanceexecutionstarttimeChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.DateTimeOffset> _mbs_performanceexecutionstarttime;
-        partial void Onmbs_performanceexecutionstarttimeChanging(global::System.Nullable<global::System.DateTimeOffset> value);
-        partial void Onmbs_performanceexecutionstarttimeChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_pluginprofileid in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> mbs_pluginprofileid
-        {
-            get
-            {
-                return this._mbs_pluginprofileid;
-            }
-            set
-            {
-                this.Onmbs_pluginprofileidChanging(value);
-                this._mbs_pluginprofileid = value;
-                this.Onmbs_pluginprofileidChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> _mbs_pluginprofileid;
-        partial void Onmbs_pluginprofileidChanging(global::System.Nullable<global::System.Guid> value);
-        partial void Onmbs_pluginprofileidChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_primaryentity in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string mbs_primaryentity
-        {
-            get
-            {
-                return this._mbs_primaryentity;
-            }
-            set
-            {
-                this.Onmbs_primaryentityChanging(value);
-                this._mbs_primaryentity = value;
-                this.Onmbs_primaryentityChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _mbs_primaryentity;
-        partial void Onmbs_primaryentityChanging(string value);
-        partial void Onmbs_primaryentityChanged();
-        /// <summary>
-        /// There are no comments for Property overriddencreatedon in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.DateTimeOffset> overriddencreatedon
-        {
-            get
-            {
-                return this._overriddencreatedon;
-            }
-            set
-            {
-                this.OnoverriddencreatedonChanging(value);
-                this._overriddencreatedon = value;
-                this.OnoverriddencreatedonChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.DateTimeOffset> _overriddencreatedon;
-        partial void OnoverriddencreatedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
-        partial void OnoverriddencreatedonChanged();
-        /// <summary>
-        /// There are no comments for Property statecode in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> statecode
-        {
-            get
-            {
-                return this._statecode;
-            }
-            set
-            {
-                this.OnstatecodeChanging(value);
-                this._statecode = value;
-                this.OnstatecodeChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _statecode;
-        partial void OnstatecodeChanging(global::System.Nullable<int> value);
-        partial void OnstatecodeChanged();
-        /// <summary>
-        /// There are no comments for Property _mbs_initiatinguserid_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _mbs_initiatinguserid_value
-        {
-            get
-            {
-                return this.__mbs_initiatinguserid_value;
-            }
-            set
-            {
-                this.On_mbs_initiatinguserid_valueChanging(value);
-                this.__mbs_initiatinguserid_value = value;
-                this.On_mbs_initiatinguserid_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __mbs_initiatinguserid_value;
-        partial void On_mbs_initiatinguserid_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_mbs_initiatinguserid_valueChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_typename in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string mbs_typename
-        {
-            get
-            {
-                return this._mbs_typename;
-            }
-            set
-            {
-                this.Onmbs_typenameChanging(value);
-                this._mbs_typename = value;
-                this.Onmbs_typenameChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _mbs_typename;
-        partial void Onmbs_typenameChanging(string value);
-        partial void Onmbs_typenameChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_performanceexecutionduration in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> mbs_performanceexecutionduration
-        {
-            get
-            {
-                return this._mbs_performanceexecutionduration;
-            }
-            set
-            {
-                this.Onmbs_performanceexecutiondurationChanging(value);
-                this._mbs_performanceexecutionduration = value;
-                this.Onmbs_performanceexecutiondurationChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _mbs_performanceexecutionduration;
-        partial void Onmbs_performanceexecutiondurationChanging(global::System.Nullable<int> value);
-        partial void Onmbs_performanceexecutiondurationChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_performanceconstructorstarttime in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.DateTimeOffset> mbs_performanceconstructorstarttime
-        {
-            get
-            {
-                return this._mbs_performanceconstructorstarttime;
-            }
-            set
-            {
-                this.Onmbs_performanceconstructorstarttimeChanging(value);
-                this._mbs_performanceconstructorstarttime = value;
-                this.Onmbs_performanceconstructorstarttimeChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.DateTimeOffset> _mbs_performanceconstructorstarttime;
-        partial void Onmbs_performanceconstructorstarttimeChanging(global::System.Nullable<global::System.DateTimeOffset> value);
-        partial void Onmbs_performanceconstructorstarttimeChanged();
-        /// <summary>
-        /// There are no comments for Property versionnumber in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<long> versionnumber
-        {
-            get
-            {
-                return this._versionnumber;
-            }
-            set
-            {
-                this.OnversionnumberChanging(value);
-                this._versionnumber = value;
-                this.OnversionnumberChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<long> _versionnumber;
-        partial void OnversionnumberChanging(global::System.Nullable<long> value);
-        partial void OnversionnumberChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_requestid in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string mbs_requestid
-        {
-            get
-            {
-                return this._mbs_requestid;
-            }
-            set
-            {
-                this.Onmbs_requestidChanging(value);
-                this._mbs_requestid = value;
-                this.Onmbs_requestidChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _mbs_requestid;
-        partial void Onmbs_requestidChanging(string value);
-        partial void Onmbs_requestidChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_workflowstepid in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string mbs_workflowstepid
-        {
-            get
-            {
-                return this._mbs_workflowstepid;
-            }
-            set
-            {
-                this.Onmbs_workflowstepidChanging(value);
-                this._mbs_workflowstepid = value;
-                this.Onmbs_workflowstepidChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _mbs_workflowstepid;
-        partial void Onmbs_workflowstepidChanging(string value);
-        partial void Onmbs_workflowstepidChanged();
-        /// <summary>
-        /// There are no comments for Property statuscode in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> statuscode
-        {
-            get
-            {
-                return this._statuscode;
-            }
-            set
-            {
-                this.OnstatuscodeChanging(value);
-                this._statuscode = value;
-                this.OnstatuscodeChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _statuscode;
-        partial void OnstatuscodeChanging(global::System.Nullable<int> value);
-        partial void OnstatuscodeChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_mode in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> mbs_mode
-        {
-            get
-            {
-                return this._mbs_mode;
-            }
-            set
-            {
-                this.Onmbs_modeChanging(value);
-                this._mbs_mode = value;
-                this.Onmbs_modeChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _mbs_mode;
-        partial void Onmbs_modeChanging(global::System.Nullable<int> value);
-        partial void Onmbs_modeChanged();
-        /// <summary>
-        /// There are no comments for Property _modifiedonbehalfby_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _modifiedonbehalfby_value
-        {
-            get
-            {
-                return this.__modifiedonbehalfby_value;
-            }
-            set
-            {
-                this.On_modifiedonbehalfby_valueChanging(value);
-                this.__modifiedonbehalfby_value = value;
-                this.On_modifiedonbehalfby_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __modifiedonbehalfby_value;
-        partial void On_modifiedonbehalfby_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_modifiedonbehalfby_valueChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_messagename in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string mbs_messagename
-        {
-            get
-            {
-                return this._mbs_messagename;
-            }
-            set
-            {
-                this.Onmbs_messagenameChanging(value);
-                this._mbs_messagename = value;
-                this.Onmbs_messagenameChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _mbs_messagename;
-        partial void Onmbs_messagenameChanging(string value);
-        partial void Onmbs_messagenameChanged();
-        /// <summary>
-        /// There are no comments for Property _organizationid_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _organizationid_value
-        {
-            get
-            {
-                return this.__organizationid_value;
-            }
-            set
-            {
-                this.On_organizationid_valueChanging(value);
-                this.__organizationid_value = value;
-                this.On_organizationid_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __organizationid_value;
-        partial void On_organizationid_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_organizationid_valueChanged();
-        /// <summary>
-        /// There are no comments for Property _createdonbehalfby_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _createdonbehalfby_value
-        {
-            get
-            {
-                return this.__createdonbehalfby_value;
-            }
-            set
-            {
-                this.On_createdonbehalfby_valueChanging(value);
-                this.__createdonbehalfby_value = value;
-                this.On_createdonbehalfby_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __createdonbehalfby_value;
-        partial void On_createdonbehalfby_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_createdonbehalfby_valueChanged();
-        /// <summary>
-        /// There are no comments for Property _mbs_businessunitid_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _mbs_businessunitid_value
-        {
-            get
-            {
-                return this.__mbs_businessunitid_value;
-            }
-            set
-            {
-                this.On_mbs_businessunitid_valueChanging(value);
-                this.__mbs_businessunitid_value = value;
-                this.On_mbs_businessunitid_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __mbs_businessunitid_value;
-        partial void On_mbs_businessunitid_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_mbs_businessunitid_valueChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_operationtype in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> mbs_operationtype
-        {
-            get
-            {
-                return this._mbs_operationtype;
-            }
-            set
-            {
-                this.Onmbs_operationtypeChanging(value);
-                this._mbs_operationtype = value;
-                this.Onmbs_operationtypeChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _mbs_operationtype;
-        partial void Onmbs_operationtypeChanging(global::System.Nullable<int> value);
-        partial void Onmbs_operationtypeChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_depth in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> mbs_depth
-        {
-            get
-            {
-                return this._mbs_depth;
-            }
-            set
-            {
-                this.Onmbs_depthChanging(value);
-                this._mbs_depth = value;
-                this.Onmbs_depthChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _mbs_depth;
-        partial void Onmbs_depthChanging(global::System.Nullable<int> value);
-        partial void Onmbs_depthChanged();
-        /// <summary>
-        /// There are no comments for Property _createdby_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _createdby_value
-        {
-            get
-            {
-                return this.__createdby_value;
-            }
-            set
-            {
-                this.On_createdby_valueChanging(value);
-                this.__createdby_value = value;
-                this.On_createdby_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __createdby_value;
-        partial void On_createdby_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_createdby_valueChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_profile in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string mbs_profile
-        {
-            get
-            {
-                return this._mbs_profile;
-            }
-            set
-            {
-                this.Onmbs_profileChanging(value);
-                this._mbs_profile = value;
-                this.Onmbs_profileChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _mbs_profile;
-        partial void Onmbs_profileChanging(string value);
-        partial void Onmbs_profileChanged();
-        /// <summary>
-        /// There are no comments for Property modifiedon in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.DateTimeOffset> modifiedon
-        {
-            get
-            {
-                return this._modifiedon;
-            }
-            set
-            {
-                this.OnmodifiedonChanging(value);
-                this._modifiedon = value;
-                this.OnmodifiedonChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.DateTimeOffset> _modifiedon;
-        partial void OnmodifiedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
-        partial void OnmodifiedonChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_correlationid in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string mbs_correlationid
-        {
-            get
-            {
-                return this._mbs_correlationid;
-            }
-            set
-            {
-                this.Onmbs_correlationidChanging(value);
-                this._mbs_correlationid = value;
-                this.Onmbs_correlationidChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _mbs_correlationid;
-        partial void Onmbs_correlationidChanging(string value);
-        partial void Onmbs_correlationidChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_configuration in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string mbs_configuration
-        {
-            get
-            {
-                return this._mbs_configuration;
-            }
-            set
-            {
-                this.Onmbs_configurationChanging(value);
-                this._mbs_configuration = value;
-                this.Onmbs_configurationChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _mbs_configuration;
-        partial void Onmbs_configurationChanging(string value);
-        partial void Onmbs_configurationChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_performanceconstructorduration in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> mbs_performanceconstructorduration
-        {
-            get
-            {
-                return this._mbs_performanceconstructorduration;
-            }
-            set
-            {
-                this.Onmbs_performanceconstructordurationChanging(value);
-                this._mbs_performanceconstructorduration = value;
-                this.Onmbs_performanceconstructordurationChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _mbs_performanceconstructorduration;
-        partial void Onmbs_performanceconstructordurationChanging(global::System.Nullable<int> value);
-        partial void Onmbs_performanceconstructordurationChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_persistencekey in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string mbs_persistencekey
-        {
-            get
-            {
-                return this._mbs_persistencekey;
-            }
-            set
-            {
-                this.Onmbs_persistencekeyChanging(value);
-                this._mbs_persistencekey = value;
-                this.Onmbs_persistencekeyChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _mbs_persistencekey;
-        partial void Onmbs_persistencekeyChanging(string value);
-        partial void Onmbs_persistencekeyChanged();
-        /// <summary>
-        /// There are no comments for Property createdby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser createdby
-        {
-            get
-            {
-                return this._createdby;
-            }
-            set
-            {
-                this.OncreatedbyChanging(value);
-                this._createdby = value;
-                this.OncreatedbyChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser _createdby;
-        partial void OncreatedbyChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser value);
-        partial void OncreatedbyChanged();
-        /// <summary>
-        /// There are no comments for Property createdonbehalfby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser createdonbehalfby
-        {
-            get
-            {
-                return this._createdonbehalfby;
-            }
-            set
-            {
-                this.OncreatedonbehalfbyChanging(value);
-                this._createdonbehalfby = value;
-                this.OncreatedonbehalfbyChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser _createdonbehalfby;
-        partial void OncreatedonbehalfbyChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser value);
-        partial void OncreatedonbehalfbyChanged();
-        /// <summary>
-        /// There are no comments for Property modifiedby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser modifiedby
-        {
-            get
-            {
-                return this._modifiedby;
-            }
-            set
-            {
-                this.OnmodifiedbyChanging(value);
-                this._modifiedby = value;
-                this.OnmodifiedbyChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser _modifiedby;
-        partial void OnmodifiedbyChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser value);
-        partial void OnmodifiedbyChanged();
-        /// <summary>
-        /// There are no comments for Property modifiedonbehalfby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser modifiedonbehalfby
-        {
-            get
-            {
-                return this._modifiedonbehalfby;
-            }
-            set
-            {
-                this.OnmodifiedonbehalfbyChanging(value);
-                this._modifiedonbehalfby = value;
-                this.OnmodifiedonbehalfbyChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser _modifiedonbehalfby;
-        partial void OnmodifiedonbehalfbyChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser value);
-        partial void OnmodifiedonbehalfbyChanged();
-        /// <summary>
-        /// There are no comments for Property organizationid in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.organization organizationid
-        {
-            get
-            {
-                return this._organizationid;
-            }
-            set
-            {
-                this.OnorganizationidChanging(value);
-                this._organizationid = value;
-                this.OnorganizationidChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.organization _organizationid;
-        partial void OnorganizationidChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.organization value);
-        partial void OnorganizationidChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_pluginprofile_SyncErrors in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror> mbs_pluginprofile_SyncErrors
-        {
-            get
-            {
-                return this._mbs_pluginprofile_SyncErrors;
-            }
-            set
-            {
-                this.Onmbs_pluginprofile_SyncErrorsChanging(value);
-                this._mbs_pluginprofile_SyncErrors = value;
-                this.Onmbs_pluginprofile_SyncErrorsChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror> _mbs_pluginprofile_SyncErrors = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror>();
-        partial void Onmbs_pluginprofile_SyncErrorsChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror> value);
-        partial void Onmbs_pluginprofile_SyncErrorsChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_pluginprofile_AsyncOperations in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation> mbs_pluginprofile_AsyncOperations
-        {
-            get
-            {
-                return this._mbs_pluginprofile_AsyncOperations;
-            }
-            set
-            {
-                this.Onmbs_pluginprofile_AsyncOperationsChanging(value);
-                this._mbs_pluginprofile_AsyncOperations = value;
-                this.Onmbs_pluginprofile_AsyncOperationsChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation> _mbs_pluginprofile_AsyncOperations = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation>();
-        partial void Onmbs_pluginprofile_AsyncOperationsChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation> value);
-        partial void Onmbs_pluginprofile_AsyncOperationsChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_pluginprofile_MailboxTrackingFolders in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder> mbs_pluginprofile_MailboxTrackingFolders
-        {
-            get
-            {
-                return this._mbs_pluginprofile_MailboxTrackingFolders;
-            }
-            set
-            {
-                this.Onmbs_pluginprofile_MailboxTrackingFoldersChanging(value);
-                this._mbs_pluginprofile_MailboxTrackingFolders = value;
-                this.Onmbs_pluginprofile_MailboxTrackingFoldersChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder> _mbs_pluginprofile_MailboxTrackingFolders = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder>();
-        partial void Onmbs_pluginprofile_MailboxTrackingFoldersChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder> value);
-        partial void Onmbs_pluginprofile_MailboxTrackingFoldersChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_pluginprofile_ProcessSession in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession> mbs_pluginprofile_ProcessSession
-        {
-            get
-            {
-                return this._mbs_pluginprofile_ProcessSession;
-            }
-            set
-            {
-                this.Onmbs_pluginprofile_ProcessSessionChanging(value);
-                this._mbs_pluginprofile_ProcessSession = value;
-                this.Onmbs_pluginprofile_ProcessSessionChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession> _mbs_pluginprofile_ProcessSession = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession>();
-        partial void Onmbs_pluginprofile_ProcessSessionChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession> value);
-        partial void Onmbs_pluginprofile_ProcessSessionChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_pluginprofile_BulkDeleteFailures in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure> mbs_pluginprofile_BulkDeleteFailures
-        {
-            get
-            {
-                return this._mbs_pluginprofile_BulkDeleteFailures;
-            }
-            set
-            {
-                this.Onmbs_pluginprofile_BulkDeleteFailuresChanging(value);
-                this._mbs_pluginprofile_BulkDeleteFailures = value;
-                this.Onmbs_pluginprofile_BulkDeleteFailuresChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure> _mbs_pluginprofile_BulkDeleteFailures = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure>();
-        partial void Onmbs_pluginprofile_BulkDeleteFailuresChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure> value);
-        partial void Onmbs_pluginprofile_BulkDeleteFailuresChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_pluginprofile_PrincipalObjectAttributeAccesses in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess> mbs_pluginprofile_PrincipalObjectAttributeAccesses
-        {
-            get
-            {
-                return this._mbs_pluginprofile_PrincipalObjectAttributeAccesses;
-            }
-            set
-            {
-                this.Onmbs_pluginprofile_PrincipalObjectAttributeAccessesChanging(value);
-                this._mbs_pluginprofile_PrincipalObjectAttributeAccesses = value;
-                this.Onmbs_pluginprofile_PrincipalObjectAttributeAccessesChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess> _mbs_pluginprofile_PrincipalObjectAttributeAccesses = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess>();
-        partial void Onmbs_pluginprofile_PrincipalObjectAttributeAccessesChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess> value);
-        partial void Onmbs_pluginprofile_PrincipalObjectAttributeAccessesChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_BusinessUnitId in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.businessunit mbs_BusinessUnitId
-        {
-            get
-            {
-                return this._mbs_BusinessUnitId;
-            }
-            set
-            {
-                this.Onmbs_BusinessUnitIdChanging(value);
-                this._mbs_BusinessUnitId = value;
-                this.Onmbs_BusinessUnitIdChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.businessunit _mbs_BusinessUnitId;
-        partial void Onmbs_BusinessUnitIdChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.businessunit value);
-        partial void Onmbs_BusinessUnitIdChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_InitiatingUserId in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser mbs_InitiatingUserId
-        {
-            get
-            {
-                return this._mbs_InitiatingUserId;
-            }
-            set
-            {
-                this.Onmbs_InitiatingUserIdChanging(value);
-                this._mbs_InitiatingUserId = value;
-                this.Onmbs_InitiatingUserIdChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser _mbs_InitiatingUserId;
-        partial void Onmbs_InitiatingUserIdChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser value);
-        partial void Onmbs_InitiatingUserIdChanged();
     }
         /// <summary>
         /// There are no comments for metricSingle in the schema.
@@ -316568,1371 +319780,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess> _adminsettingsentity_PrincipalObjectAttributeAccesses = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess>();
         partial void Onadminsettingsentity_PrincipalObjectAttributeAccessesChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess> value);
         partial void Onadminsettingsentity_PrincipalObjectAttributeAccessesChanged();
-    }
-        /// <summary>
-        /// There are no comments for new_casresponseSingle in the schema.
-        /// </summary>
-    public partial class new_casresponseSingle : global::Microsoft.OData.Client.DataServiceQuerySingle<new_casresponse>
-    {
-        /// <summary>
-        /// Initialize a new new_casresponseSingle object.
-        /// </summary>
-        public new_casresponseSingle(global::Microsoft.OData.Client.DataServiceContext context, string path)
-            : base(context, path) {}
-
-        /// <summary>
-        /// Initialize a new new_casresponseSingle object.
-        /// </summary>
-        public new_casresponseSingle(global::Microsoft.OData.Client.DataServiceContext context, string path, bool isComposable)
-            : base(context, path, isComposable) {}
-
-        /// <summary>
-        /// Initialize a new new_casresponseSingle object.
-        /// </summary>
-        public new_casresponseSingle(global::Microsoft.OData.Client.DataServiceQuerySingle<new_casresponse> query)
-            : base(query) {}
-
-        /// <summary>
-        /// There are no comments for createdby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle createdby
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._createdby == null))
-                {
-                    this._createdby = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle(this.Context, GetPath("createdby"));
-                }
-                return this._createdby;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle _createdby;
-        /// <summary>
-        /// There are no comments for createdonbehalfby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle createdonbehalfby
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._createdonbehalfby == null))
-                {
-                    this._createdonbehalfby = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle(this.Context, GetPath("createdonbehalfby"));
-                }
-                return this._createdonbehalfby;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle _createdonbehalfby;
-        /// <summary>
-        /// There are no comments for modifiedby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle modifiedby
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._modifiedby == null))
-                {
-                    this._modifiedby = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle(this.Context, GetPath("modifiedby"));
-                }
-                return this._modifiedby;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle _modifiedby;
-        /// <summary>
-        /// There are no comments for modifiedonbehalfby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle modifiedonbehalfby
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._modifiedonbehalfby == null))
-                {
-                    this._modifiedonbehalfby = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle(this.Context, GetPath("modifiedonbehalfby"));
-                }
-                return this._modifiedonbehalfby;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle _modifiedonbehalfby;
-        /// <summary>
-        /// There are no comments for owninguser in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle owninguser
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._owninguser == null))
-                {
-                    this._owninguser = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle(this.Context, GetPath("owninguser"));
-                }
-                return this._owninguser;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle _owninguser;
-        /// <summary>
-        /// There are no comments for owningteam in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.teamSingle owningteam
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._owningteam == null))
-                {
-                    this._owningteam = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.teamSingle(this.Context, GetPath("owningteam"));
-                }
-                return this._owningteam;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.teamSingle _owningteam;
-        /// <summary>
-        /// There are no comments for ownerid in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalSingle ownerid
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._ownerid == null))
-                {
-                    this._ownerid = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalSingle(this.Context, GetPath("ownerid"));
-                }
-                return this._ownerid;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalSingle _ownerid;
-        /// <summary>
-        /// There are no comments for owningbusinessunit in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.businessunitSingle owningbusinessunit
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._owningbusinessunit == null))
-                {
-                    this._owningbusinessunit = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.businessunitSingle(this.Context, GetPath("owningbusinessunit"));
-                }
-                return this._owningbusinessunit;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.businessunitSingle _owningbusinessunit;
-        /// <summary>
-        /// There are no comments for new_casresponse_SyncErrors in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror> new_casresponse_SyncErrors
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._new_casresponse_SyncErrors == null))
-                {
-                    this._new_casresponse_SyncErrors = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror>(GetPath("new_casresponse_SyncErrors"));
-                }
-                return this._new_casresponse_SyncErrors;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror> _new_casresponse_SyncErrors;
-        /// <summary>
-        /// There are no comments for new_casresponse_DuplicateMatchingRecord in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> new_casresponse_DuplicateMatchingRecord
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._new_casresponse_DuplicateMatchingRecord == null))
-                {
-                    this._new_casresponse_DuplicateMatchingRecord = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord>(GetPath("new_casresponse_DuplicateMatchingRecord"));
-                }
-                return this._new_casresponse_DuplicateMatchingRecord;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> _new_casresponse_DuplicateMatchingRecord;
-        /// <summary>
-        /// There are no comments for new_casresponse_DuplicateBaseRecord in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> new_casresponse_DuplicateBaseRecord
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._new_casresponse_DuplicateBaseRecord == null))
-                {
-                    this._new_casresponse_DuplicateBaseRecord = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord>(GetPath("new_casresponse_DuplicateBaseRecord"));
-                }
-                return this._new_casresponse_DuplicateBaseRecord;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> _new_casresponse_DuplicateBaseRecord;
-        /// <summary>
-        /// There are no comments for new_casresponse_AsyncOperations in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation> new_casresponse_AsyncOperations
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._new_casresponse_AsyncOperations == null))
-                {
-                    this._new_casresponse_AsyncOperations = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation>(GetPath("new_casresponse_AsyncOperations"));
-                }
-                return this._new_casresponse_AsyncOperations;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation> _new_casresponse_AsyncOperations;
-        /// <summary>
-        /// There are no comments for new_casresponse_MailboxTrackingFolders in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder> new_casresponse_MailboxTrackingFolders
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._new_casresponse_MailboxTrackingFolders == null))
-                {
-                    this._new_casresponse_MailboxTrackingFolders = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder>(GetPath("new_casresponse_MailboxTrackingFolders"));
-                }
-                return this._new_casresponse_MailboxTrackingFolders;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder> _new_casresponse_MailboxTrackingFolders;
-        /// <summary>
-        /// There are no comments for new_casresponse_ProcessSession in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession> new_casresponse_ProcessSession
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._new_casresponse_ProcessSession == null))
-                {
-                    this._new_casresponse_ProcessSession = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession>(GetPath("new_casresponse_ProcessSession"));
-                }
-                return this._new_casresponse_ProcessSession;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession> _new_casresponse_ProcessSession;
-        /// <summary>
-        /// There are no comments for new_casresponse_BulkDeleteFailures in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure> new_casresponse_BulkDeleteFailures
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._new_casresponse_BulkDeleteFailures == null))
-                {
-                    this._new_casresponse_BulkDeleteFailures = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure>(GetPath("new_casresponse_BulkDeleteFailures"));
-                }
-                return this._new_casresponse_BulkDeleteFailures;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure> _new_casresponse_BulkDeleteFailures;
-        /// <summary>
-        /// There are no comments for new_casresponse_PrincipalObjectAttributeAccesses in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess> new_casresponse_PrincipalObjectAttributeAccesses
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._new_casresponse_PrincipalObjectAttributeAccesses == null))
-                {
-                    this._new_casresponse_PrincipalObjectAttributeAccesses = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess>(GetPath("new_casresponse_PrincipalObjectAttributeAccesses"));
-                }
-                return this._new_casresponse_PrincipalObjectAttributeAccesses;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess> _new_casresponse_PrincipalObjectAttributeAccesses;
-        /// <summary>
-        /// There are no comments for new_SupplierPayment in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpaymentsSingle new_SupplierPayment
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._new_SupplierPayment == null))
-                {
-                    this._new_SupplierPayment = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpaymentsSingle(this.Context, GetPath("new_SupplierPayment"));
-                }
-                return this._new_SupplierPayment;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpaymentsSingle _new_SupplierPayment;
-        /// <summary>
-        /// There are no comments for new_new_casresponse_era_supplierpayments_CASResponse in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments> new_new_casresponse_era_supplierpayments_CASResponse
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._new_new_casresponse_era_supplierpayments_CASResponse == null))
-                {
-                    this._new_new_casresponse_era_supplierpayments_CASResponse = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments>(GetPath("new_new_casresponse_era_supplierpayments_CASResponse"));
-                }
-                return this._new_new_casresponse_era_supplierpayments_CASResponse;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments> _new_new_casresponse_era_supplierpayments_CASResponse;
-    }
-        /// <summary>
-        /// There are no comments for new_casresponse in the schema.
-        /// </summary>
-    /// <KeyProperties>
-    /// new_casresponseid
-    /// </KeyProperties>
-    [global::Microsoft.OData.Client.Key("new_casresponseid")]
-    public partial class new_casresponse : crmbaseentity
-    {
-        /// <summary>
-        /// Create a new new_casresponse object.
-        /// </summary>
-        /// <param name="createdby">Initial value of createdby.</param>
-        /// <param name="createdonbehalfby">Initial value of createdonbehalfby.</param>
-        /// <param name="modifiedby">Initial value of modifiedby.</param>
-        /// <param name="modifiedonbehalfby">Initial value of modifiedonbehalfby.</param>
-        /// <param name="owninguser">Initial value of owninguser.</param>
-        /// <param name="owningteam">Initial value of owningteam.</param>
-        /// <param name="ownerid">Initial value of ownerid.</param>
-        /// <param name="owningbusinessunit">Initial value of owningbusinessunit.</param>
-        /// <param name="new_SupplierPayment">Initial value of new_SupplierPayment.</param>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public static new_casresponse Createnew_casresponse(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser createdby, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser createdonbehalfby, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser modifiedby, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser modifiedonbehalfby, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser owninguser, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.team owningteam, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principal ownerid, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.businessunit owningbusinessunit, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments new_SupplierPayment)
-        {
-            new_casresponse new_casresponse = new new_casresponse();
-            if ((createdby == null))
-            {
-                throw new global::System.ArgumentNullException("createdby");
-            }
-            new_casresponse.createdby = createdby;
-            if ((createdonbehalfby == null))
-            {
-                throw new global::System.ArgumentNullException("createdonbehalfby");
-            }
-            new_casresponse.createdonbehalfby = createdonbehalfby;
-            if ((modifiedby == null))
-            {
-                throw new global::System.ArgumentNullException("modifiedby");
-            }
-            new_casresponse.modifiedby = modifiedby;
-            if ((modifiedonbehalfby == null))
-            {
-                throw new global::System.ArgumentNullException("modifiedonbehalfby");
-            }
-            new_casresponse.modifiedonbehalfby = modifiedonbehalfby;
-            if ((owninguser == null))
-            {
-                throw new global::System.ArgumentNullException("owninguser");
-            }
-            new_casresponse.owninguser = owninguser;
-            if ((owningteam == null))
-            {
-                throw new global::System.ArgumentNullException("owningteam");
-            }
-            new_casresponse.owningteam = owningteam;
-            if ((ownerid == null))
-            {
-                throw new global::System.ArgumentNullException("ownerid");
-            }
-            new_casresponse.ownerid = ownerid;
-            if ((owningbusinessunit == null))
-            {
-                throw new global::System.ArgumentNullException("owningbusinessunit");
-            }
-            new_casresponse.owningbusinessunit = owningbusinessunit;
-            if ((new_SupplierPayment == null))
-            {
-                throw new global::System.ArgumentNullException("new_SupplierPayment");
-            }
-            new_casresponse.new_SupplierPayment = new_SupplierPayment;
-            return new_casresponse;
-        }
-        /// <summary>
-        /// There are no comments for Property versionnumber in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<long> versionnumber
-        {
-            get
-            {
-                return this._versionnumber;
-            }
-            set
-            {
-                this.OnversionnumberChanging(value);
-                this._versionnumber = value;
-                this.OnversionnumberChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<long> _versionnumber;
-        partial void OnversionnumberChanging(global::System.Nullable<long> value);
-        partial void OnversionnumberChanged();
-        /// <summary>
-        /// There are no comments for Property _modifiedonbehalfby_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _modifiedonbehalfby_value
-        {
-            get
-            {
-                return this.__modifiedonbehalfby_value;
-            }
-            set
-            {
-                this.On_modifiedonbehalfby_valueChanging(value);
-                this.__modifiedonbehalfby_value = value;
-                this.On_modifiedonbehalfby_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __modifiedonbehalfby_value;
-        partial void On_modifiedonbehalfby_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_modifiedonbehalfby_valueChanged();
-        /// <summary>
-        /// There are no comments for Property modifiedon in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.DateTimeOffset> modifiedon
-        {
-            get
-            {
-                return this._modifiedon;
-            }
-            set
-            {
-                this.OnmodifiedonChanging(value);
-                this._modifiedon = value;
-                this.OnmodifiedonChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.DateTimeOffset> _modifiedon;
-        partial void OnmodifiedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
-        partial void OnmodifiedonChanged();
-        /// <summary>
-        /// There are no comments for Property _owninguser_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _owninguser_value
-        {
-            get
-            {
-                return this.__owninguser_value;
-            }
-            set
-            {
-                this.On_owninguser_valueChanging(value);
-                this.__owninguser_value = value;
-                this.On_owninguser_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __owninguser_value;
-        partial void On_owninguser_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_owninguser_valueChanged();
-        /// <summary>
-        /// There are no comments for Property _owningbusinessunit_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _owningbusinessunit_value
-        {
-            get
-            {
-                return this.__owningbusinessunit_value;
-            }
-            set
-            {
-                this.On_owningbusinessunit_valueChanging(value);
-                this.__owningbusinessunit_value = value;
-                this.On_owningbusinessunit_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __owningbusinessunit_value;
-        partial void On_owningbusinessunit_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_owningbusinessunit_valueChanged();
-        /// <summary>
-        /// There are no comments for Property statecode in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> statecode
-        {
-            get
-            {
-                return this._statecode;
-            }
-            set
-            {
-                this.OnstatecodeChanging(value);
-                this._statecode = value;
-                this.OnstatecodeChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _statecode;
-        partial void OnstatecodeChanging(global::System.Nullable<int> value);
-        partial void OnstatecodeChanged();
-        /// <summary>
-        /// There are no comments for Property new_caspaymentstatus in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> new_caspaymentstatus
-        {
-            get
-            {
-                return this._new_caspaymentstatus;
-            }
-            set
-            {
-                this.Onnew_caspaymentstatusChanging(value);
-                this._new_caspaymentstatus = value;
-                this.Onnew_caspaymentstatusChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _new_caspaymentstatus;
-        partial void Onnew_caspaymentstatusChanging(global::System.Nullable<int> value);
-        partial void Onnew_caspaymentstatusChanged();
-        /// <summary>
-        /// There are no comments for Property new_errorcode in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> new_errorcode
-        {
-            get
-            {
-                return this._new_errorcode;
-            }
-            set
-            {
-                this.Onnew_errorcodeChanging(value);
-                this._new_errorcode = value;
-                this.Onnew_errorcodeChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _new_errorcode;
-        partial void Onnew_errorcodeChanging(global::System.Nullable<int> value);
-        partial void Onnew_errorcodeChanged();
-        /// <summary>
-        /// There are no comments for Property statuscode in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> statuscode
-        {
-            get
-            {
-                return this._statuscode;
-            }
-            set
-            {
-                this.OnstatuscodeChanging(value);
-                this._statuscode = value;
-                this.OnstatuscodeChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _statuscode;
-        partial void OnstatuscodeChanging(global::System.Nullable<int> value);
-        partial void OnstatuscodeChanged();
-        /// <summary>
-        /// There are no comments for Property _createdonbehalfby_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _createdonbehalfby_value
-        {
-            get
-            {
-                return this.__createdonbehalfby_value;
-            }
-            set
-            {
-                this.On_createdonbehalfby_valueChanging(value);
-                this.__createdonbehalfby_value = value;
-                this.On_createdonbehalfby_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __createdonbehalfby_value;
-        partial void On_createdonbehalfby_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_createdonbehalfby_valueChanged();
-        /// <summary>
-        /// There are no comments for Property importsequencenumber in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> importsequencenumber
-        {
-            get
-            {
-                return this._importsequencenumber;
-            }
-            set
-            {
-                this.OnimportsequencenumberChanging(value);
-                this._importsequencenumber = value;
-                this.OnimportsequencenumberChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _importsequencenumber;
-        partial void OnimportsequencenumberChanging(global::System.Nullable<int> value);
-        partial void OnimportsequencenumberChanged();
-        /// <summary>
-        /// There are no comments for Property _owningteam_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _owningteam_value
-        {
-            get
-            {
-                return this.__owningteam_value;
-            }
-            set
-            {
-                this.On_owningteam_valueChanging(value);
-                this.__owningteam_value = value;
-                this.On_owningteam_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __owningteam_value;
-        partial void On_owningteam_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_owningteam_valueChanged();
-        /// <summary>
-        /// There are no comments for Property overriddencreatedon in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.DateTimeOffset> overriddencreatedon
-        {
-            get
-            {
-                return this._overriddencreatedon;
-            }
-            set
-            {
-                this.OnoverriddencreatedonChanging(value);
-                this._overriddencreatedon = value;
-                this.OnoverriddencreatedonChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.DateTimeOffset> _overriddencreatedon;
-        partial void OnoverriddencreatedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
-        partial void OnoverriddencreatedonChanged();
-        /// <summary>
-        /// There are no comments for Property createdon in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.DateTimeOffset> createdon
-        {
-            get
-            {
-                return this._createdon;
-            }
-            set
-            {
-                this.OncreatedonChanging(value);
-                this._createdon = value;
-                this.OncreatedonChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.DateTimeOffset> _createdon;
-        partial void OncreatedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
-        partial void OncreatedonChanged();
-        /// <summary>
-        /// There are no comments for Property _createdby_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _createdby_value
-        {
-            get
-            {
-                return this.__createdby_value;
-            }
-            set
-            {
-                this.On_createdby_valueChanging(value);
-                this.__createdby_value = value;
-                this.On_createdby_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __createdby_value;
-        partial void On_createdby_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_createdby_valueChanged();
-        /// <summary>
-        /// There are no comments for Property timezoneruleversionnumber in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> timezoneruleversionnumber
-        {
-            get
-            {
-                return this._timezoneruleversionnumber;
-            }
-            set
-            {
-                this.OntimezoneruleversionnumberChanging(value);
-                this._timezoneruleversionnumber = value;
-                this.OntimezoneruleversionnumberChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _timezoneruleversionnumber;
-        partial void OntimezoneruleversionnumberChanging(global::System.Nullable<int> value);
-        partial void OntimezoneruleversionnumberChanged();
-        /// <summary>
-        /// There are no comments for Property utcconversiontimezonecode in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> utcconversiontimezonecode
-        {
-            get
-            {
-                return this._utcconversiontimezonecode;
-            }
-            set
-            {
-                this.OnutcconversiontimezonecodeChanging(value);
-                this._utcconversiontimezonecode = value;
-                this.OnutcconversiontimezonecodeChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _utcconversiontimezonecode;
-        partial void OnutcconversiontimezonecodeChanging(global::System.Nullable<int> value);
-        partial void OnutcconversiontimezonecodeChanged();
-        /// <summary>
-        /// There are no comments for Property new_casresponseid in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> new_casresponseid
-        {
-            get
-            {
-                return this._new_casresponseid;
-            }
-            set
-            {
-                this.Onnew_casresponseidChanging(value);
-                this._new_casresponseid = value;
-                this.Onnew_casresponseidChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> _new_casresponseid;
-        partial void Onnew_casresponseidChanging(global::System.Nullable<global::System.Guid> value);
-        partial void Onnew_casresponseidChanged();
-        /// <summary>
-        /// There are no comments for Property new_description in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string new_description
-        {
-            get
-            {
-                return this._new_description;
-            }
-            set
-            {
-                this.Onnew_descriptionChanging(value);
-                this._new_description = value;
-                this.Onnew_descriptionChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _new_description;
-        partial void Onnew_descriptionChanging(string value);
-        partial void Onnew_descriptionChanged();
-        /// <summary>
-        /// There are no comments for Property _new_supplierpayment_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _new_supplierpayment_value
-        {
-            get
-            {
-                return this.__new_supplierpayment_value;
-            }
-            set
-            {
-                this.On_new_supplierpayment_valueChanging(value);
-                this.__new_supplierpayment_value = value;
-                this.On_new_supplierpayment_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __new_supplierpayment_value;
-        partial void On_new_supplierpayment_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_new_supplierpayment_valueChanged();
-        /// <summary>
-        /// There are no comments for Property new_name in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string new_name
-        {
-            get
-            {
-                return this._new_name;
-            }
-            set
-            {
-                this.Onnew_nameChanging(value);
-                this._new_name = value;
-                this.Onnew_nameChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _new_name;
-        partial void Onnew_nameChanging(string value);
-        partial void Onnew_nameChanged();
-        /// <summary>
-        /// There are no comments for Property _modifiedby_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _modifiedby_value
-        {
-            get
-            {
-                return this.__modifiedby_value;
-            }
-            set
-            {
-                this.On_modifiedby_valueChanging(value);
-                this.__modifiedby_value = value;
-                this.On_modifiedby_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __modifiedby_value;
-        partial void On_modifiedby_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_modifiedby_valueChanged();
-        /// <summary>
-        /// There are no comments for Property _ownerid_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _ownerid_value
-        {
-            get
-            {
-                return this.__ownerid_value;
-            }
-            set
-            {
-                this.On_ownerid_valueChanging(value);
-                this.__ownerid_value = value;
-                this.On_ownerid_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __ownerid_value;
-        partial void On_ownerid_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_ownerid_valueChanged();
-        /// <summary>
-        /// There are no comments for Property new_errordetails in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string new_errordetails
-        {
-            get
-            {
-                return this._new_errordetails;
-            }
-            set
-            {
-                this.Onnew_errordetailsChanging(value);
-                this._new_errordetails = value;
-                this.Onnew_errordetailsChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _new_errordetails;
-        partial void Onnew_errordetailsChanging(string value);
-        partial void Onnew_errordetailsChanged();
-        /// <summary>
-        /// There are no comments for Property createdby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser createdby
-        {
-            get
-            {
-                return this._createdby;
-            }
-            set
-            {
-                this.OncreatedbyChanging(value);
-                this._createdby = value;
-                this.OncreatedbyChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser _createdby;
-        partial void OncreatedbyChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser value);
-        partial void OncreatedbyChanged();
-        /// <summary>
-        /// There are no comments for Property createdonbehalfby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser createdonbehalfby
-        {
-            get
-            {
-                return this._createdonbehalfby;
-            }
-            set
-            {
-                this.OncreatedonbehalfbyChanging(value);
-                this._createdonbehalfby = value;
-                this.OncreatedonbehalfbyChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser _createdonbehalfby;
-        partial void OncreatedonbehalfbyChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser value);
-        partial void OncreatedonbehalfbyChanged();
-        /// <summary>
-        /// There are no comments for Property modifiedby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser modifiedby
-        {
-            get
-            {
-                return this._modifiedby;
-            }
-            set
-            {
-                this.OnmodifiedbyChanging(value);
-                this._modifiedby = value;
-                this.OnmodifiedbyChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser _modifiedby;
-        partial void OnmodifiedbyChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser value);
-        partial void OnmodifiedbyChanged();
-        /// <summary>
-        /// There are no comments for Property modifiedonbehalfby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser modifiedonbehalfby
-        {
-            get
-            {
-                return this._modifiedonbehalfby;
-            }
-            set
-            {
-                this.OnmodifiedonbehalfbyChanging(value);
-                this._modifiedonbehalfby = value;
-                this.OnmodifiedonbehalfbyChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser _modifiedonbehalfby;
-        partial void OnmodifiedonbehalfbyChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser value);
-        partial void OnmodifiedonbehalfbyChanged();
-        /// <summary>
-        /// There are no comments for Property owninguser in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser owninguser
-        {
-            get
-            {
-                return this._owninguser;
-            }
-            set
-            {
-                this.OnowninguserChanging(value);
-                this._owninguser = value;
-                this.OnowninguserChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser _owninguser;
-        partial void OnowninguserChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser value);
-        partial void OnowninguserChanged();
-        /// <summary>
-        /// There are no comments for Property owningteam in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.team owningteam
-        {
-            get
-            {
-                return this._owningteam;
-            }
-            set
-            {
-                this.OnowningteamChanging(value);
-                this._owningteam = value;
-                this.OnowningteamChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.team _owningteam;
-        partial void OnowningteamChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.team value);
-        partial void OnowningteamChanged();
-        /// <summary>
-        /// There are no comments for Property ownerid in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principal ownerid
-        {
-            get
-            {
-                return this._ownerid;
-            }
-            set
-            {
-                this.OnowneridChanging(value);
-                this._ownerid = value;
-                this.OnowneridChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principal _ownerid;
-        partial void OnowneridChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principal value);
-        partial void OnowneridChanged();
-        /// <summary>
-        /// There are no comments for Property owningbusinessunit in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.businessunit owningbusinessunit
-        {
-            get
-            {
-                return this._owningbusinessunit;
-            }
-            set
-            {
-                this.OnowningbusinessunitChanging(value);
-                this._owningbusinessunit = value;
-                this.OnowningbusinessunitChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.businessunit _owningbusinessunit;
-        partial void OnowningbusinessunitChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.businessunit value);
-        partial void OnowningbusinessunitChanged();
-        /// <summary>
-        /// There are no comments for Property new_casresponse_SyncErrors in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror> new_casresponse_SyncErrors
-        {
-            get
-            {
-                return this._new_casresponse_SyncErrors;
-            }
-            set
-            {
-                this.Onnew_casresponse_SyncErrorsChanging(value);
-                this._new_casresponse_SyncErrors = value;
-                this.Onnew_casresponse_SyncErrorsChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror> _new_casresponse_SyncErrors = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror>();
-        partial void Onnew_casresponse_SyncErrorsChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.syncerror> value);
-        partial void Onnew_casresponse_SyncErrorsChanged();
-        /// <summary>
-        /// There are no comments for Property new_casresponse_DuplicateMatchingRecord in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> new_casresponse_DuplicateMatchingRecord
-        {
-            get
-            {
-                return this._new_casresponse_DuplicateMatchingRecord;
-            }
-            set
-            {
-                this.Onnew_casresponse_DuplicateMatchingRecordChanging(value);
-                this._new_casresponse_DuplicateMatchingRecord = value;
-                this.Onnew_casresponse_DuplicateMatchingRecordChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> _new_casresponse_DuplicateMatchingRecord = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord>();
-        partial void Onnew_casresponse_DuplicateMatchingRecordChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> value);
-        partial void Onnew_casresponse_DuplicateMatchingRecordChanged();
-        /// <summary>
-        /// There are no comments for Property new_casresponse_DuplicateBaseRecord in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> new_casresponse_DuplicateBaseRecord
-        {
-            get
-            {
-                return this._new_casresponse_DuplicateBaseRecord;
-            }
-            set
-            {
-                this.Onnew_casresponse_DuplicateBaseRecordChanging(value);
-                this._new_casresponse_DuplicateBaseRecord = value;
-                this.Onnew_casresponse_DuplicateBaseRecordChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> _new_casresponse_DuplicateBaseRecord = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord>();
-        partial void Onnew_casresponse_DuplicateBaseRecordChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.duplicaterecord> value);
-        partial void Onnew_casresponse_DuplicateBaseRecordChanged();
-        /// <summary>
-        /// There are no comments for Property new_casresponse_AsyncOperations in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation> new_casresponse_AsyncOperations
-        {
-            get
-            {
-                return this._new_casresponse_AsyncOperations;
-            }
-            set
-            {
-                this.Onnew_casresponse_AsyncOperationsChanging(value);
-                this._new_casresponse_AsyncOperations = value;
-                this.Onnew_casresponse_AsyncOperationsChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation> _new_casresponse_AsyncOperations = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation>();
-        partial void Onnew_casresponse_AsyncOperationsChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.asyncoperation> value);
-        partial void Onnew_casresponse_AsyncOperationsChanged();
-        /// <summary>
-        /// There are no comments for Property new_casresponse_MailboxTrackingFolders in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder> new_casresponse_MailboxTrackingFolders
-        {
-            get
-            {
-                return this._new_casresponse_MailboxTrackingFolders;
-            }
-            set
-            {
-                this.Onnew_casresponse_MailboxTrackingFoldersChanging(value);
-                this._new_casresponse_MailboxTrackingFolders = value;
-                this.Onnew_casresponse_MailboxTrackingFoldersChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder> _new_casresponse_MailboxTrackingFolders = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder>();
-        partial void Onnew_casresponse_MailboxTrackingFoldersChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailboxtrackingfolder> value);
-        partial void Onnew_casresponse_MailboxTrackingFoldersChanged();
-        /// <summary>
-        /// There are no comments for Property new_casresponse_ProcessSession in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession> new_casresponse_ProcessSession
-        {
-            get
-            {
-                return this._new_casresponse_ProcessSession;
-            }
-            set
-            {
-                this.Onnew_casresponse_ProcessSessionChanging(value);
-                this._new_casresponse_ProcessSession = value;
-                this.Onnew_casresponse_ProcessSessionChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession> _new_casresponse_ProcessSession = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession>();
-        partial void Onnew_casresponse_ProcessSessionChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.processsession> value);
-        partial void Onnew_casresponse_ProcessSessionChanged();
-        /// <summary>
-        /// There are no comments for Property new_casresponse_BulkDeleteFailures in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure> new_casresponse_BulkDeleteFailures
-        {
-            get
-            {
-                return this._new_casresponse_BulkDeleteFailures;
-            }
-            set
-            {
-                this.Onnew_casresponse_BulkDeleteFailuresChanging(value);
-                this._new_casresponse_BulkDeleteFailures = value;
-                this.Onnew_casresponse_BulkDeleteFailuresChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure> _new_casresponse_BulkDeleteFailures = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure>();
-        partial void Onnew_casresponse_BulkDeleteFailuresChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.bulkdeletefailure> value);
-        partial void Onnew_casresponse_BulkDeleteFailuresChanged();
-        /// <summary>
-        /// There are no comments for Property new_casresponse_PrincipalObjectAttributeAccesses in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess> new_casresponse_PrincipalObjectAttributeAccesses
-        {
-            get
-            {
-                return this._new_casresponse_PrincipalObjectAttributeAccesses;
-            }
-            set
-            {
-                this.Onnew_casresponse_PrincipalObjectAttributeAccessesChanging(value);
-                this._new_casresponse_PrincipalObjectAttributeAccesses = value;
-                this.Onnew_casresponse_PrincipalObjectAttributeAccessesChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess> _new_casresponse_PrincipalObjectAttributeAccesses = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess>();
-        partial void Onnew_casresponse_PrincipalObjectAttributeAccessesChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principalobjectattributeaccess> value);
-        partial void Onnew_casresponse_PrincipalObjectAttributeAccessesChanged();
-        /// <summary>
-        /// There are no comments for Property new_SupplierPayment in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments new_SupplierPayment
-        {
-            get
-            {
-                return this._new_SupplierPayment;
-            }
-            set
-            {
-                this.Onnew_SupplierPaymentChanging(value);
-                this._new_SupplierPayment = value;
-                this.Onnew_SupplierPaymentChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments _new_SupplierPayment;
-        partial void Onnew_SupplierPaymentChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments value);
-        partial void Onnew_SupplierPaymentChanged();
-        /// <summary>
-        /// There are no comments for Property new_new_casresponse_era_supplierpayments_CASResponse in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments> new_new_casresponse_era_supplierpayments_CASResponse
-        {
-            get
-            {
-                return this._new_new_casresponse_era_supplierpayments_CASResponse;
-            }
-            set
-            {
-                this.Onnew_new_casresponse_era_supplierpayments_CASResponseChanging(value);
-                this._new_new_casresponse_era_supplierpayments_CASResponse = value;
-                this.Onnew_new_casresponse_era_supplierpayments_CASResponseChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments> _new_new_casresponse_era_supplierpayments_CASResponse = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments>();
-        partial void Onnew_new_casresponse_era_supplierpayments_CASResponseChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments> value);
-        partial void Onnew_new_casresponse_era_supplierpayments_CASResponseChanged();
     }
         /// <summary>
         /// There are no comments for newprocessSingle in the schema.
@@ -336432,27 +338279,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.knowledgebaserecord> _organization_KnowledgeBaseRecord;
         /// <summary>
-        /// There are no comments for organization_mbs_pluginprofile in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> organization_mbs_pluginprofile
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._organization_mbs_pluginprofile == null))
-                {
-                    this._organization_mbs_pluginprofile = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile>(GetPath("organization_mbs_pluginprofile"));
-                }
-                return this._organization_mbs_pluginprofile;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> _organization_mbs_pluginprofile;
-        /// <summary>
         /// There are no comments for organization_territories in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -337145,6 +338971,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_suppliercontact> _organization_era_suppliercontact;
+        /// <summary>
+        /// There are no comments for organization_era_esssupportrate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> organization_era_esssupportrate
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._organization_era_esssupportrate == null))
+                {
+                    this._organization_era_esssupportrate = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate>(GetPath("organization_era_esssupportrate"));
+                }
+                return this._organization_era_esssupportrate;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> _organization_era_esssupportrate;
         /// <summary>
         /// There are no comments for modifiedonbehalfby in the schema.
         /// </summary>
@@ -345354,27 +347201,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onorganization_KnowledgeBaseRecordChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.knowledgebaserecord> value);
         partial void Onorganization_KnowledgeBaseRecordChanged();
         /// <summary>
-        /// There are no comments for Property organization_mbs_pluginprofile in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> organization_mbs_pluginprofile
-        {
-            get
-            {
-                return this._organization_mbs_pluginprofile;
-            }
-            set
-            {
-                this.Onorganization_mbs_pluginprofileChanging(value);
-                this._organization_mbs_pluginprofile = value;
-                this.Onorganization_mbs_pluginprofileChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> _organization_mbs_pluginprofile = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile>();
-        partial void Onorganization_mbs_pluginprofileChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> value);
-        partial void Onorganization_mbs_pluginprofileChanged();
-        /// <summary>
         /// There are no comments for Property organization_territories in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -346067,6 +347893,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_suppliercontact> _organization_era_suppliercontact = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_suppliercontact>();
         partial void Onorganization_era_suppliercontactChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_suppliercontact> value);
         partial void Onorganization_era_suppliercontactChanged();
+        /// <summary>
+        /// There are no comments for Property organization_era_esssupportrate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> organization_era_esssupportrate
+        {
+            get
+            {
+                return this._organization_era_esssupportrate;
+            }
+            set
+            {
+                this.Onorganization_era_esssupportrateChanging(value);
+                this._organization_era_esssupportrate = value;
+                this.Onorganization_era_esssupportrateChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> _organization_era_esssupportrate = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate>();
+        partial void Onorganization_era_esssupportrateChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> value);
+        partial void Onorganization_era_esssupportrateChanged();
         /// <summary>
         /// There are no comments for Property modifiedonbehalfby in the schema.
         /// </summary>
@@ -349662,27 +351509,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember> _owner_era_householdmember;
         /// <summary>
-        /// There are no comments for owner_new_casresponse in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> owner_new_casresponse
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._owner_new_casresponse == null))
-                {
-                    this._owner_new_casresponse = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse>(GetPath("owner_new_casresponse"));
-                }
-                return this._owner_new_casresponse;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> _owner_new_casresponse;
-        /// <summary>
         /// There are no comments for owner_era_essfilenote in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -349724,6 +351550,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal> _owner_era_animal;
+        /// <summary>
+        /// There are no comments for owner_era_evacueesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> owner_era_evacueesupport
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._owner_era_evacueesupport == null))
+                {
+                    this._owner_era_evacueesupport = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>(GetPath("owner_era_evacueesupport"));
+                }
+                return this._owner_era_evacueesupport;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _owner_era_evacueesupport;
         /// <summary>
         /// There are no comments for owner_personaldocumenttemplates in the schema.
         /// </summary>
@@ -351772,27 +353619,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onowner_era_householdmemberChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember> value);
         partial void Onowner_era_householdmemberChanged();
         /// <summary>
-        /// There are no comments for Property owner_new_casresponse in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> owner_new_casresponse
-        {
-            get
-            {
-                return this._owner_new_casresponse;
-            }
-            set
-            {
-                this.Onowner_new_casresponseChanging(value);
-                this._owner_new_casresponse = value;
-                this.Onowner_new_casresponseChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> _owner_new_casresponse = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse>();
-        partial void Onowner_new_casresponseChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> value);
-        partial void Onowner_new_casresponseChanged();
-        /// <summary>
         /// There are no comments for Property owner_era_essfilenote in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -351834,6 +353660,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal> _owner_era_animal = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal>();
         partial void Onowner_era_animalChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal> value);
         partial void Onowner_era_animalChanged();
+        /// <summary>
+        /// There are no comments for Property owner_era_evacueesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> owner_era_evacueesupport
+        {
+            get
+            {
+                return this._owner_era_evacueesupport;
+            }
+            set
+            {
+                this.Onowner_era_evacueesupportChanging(value);
+                this._owner_era_evacueesupport = value;
+                this.Onowner_era_evacueesupportChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _owner_era_evacueesupport = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>();
+        partial void Onowner_era_evacueesupportChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> value);
+        partial void Onowner_era_evacueesupportChanged();
         /// <summary>
         /// There are no comments for Property owner_personaldocumenttemplates in the schema.
         /// </summary>
@@ -370624,27 +372471,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.knowledgebaserecordSingle _objectid_knowledgebaserecord;
         /// <summary>
-        /// There are no comments for objectid_mbs_pluginprofile in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofileSingle objectid_mbs_pluginprofile
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._objectid_mbs_pluginprofile == null))
-                {
-                    this._objectid_mbs_pluginprofile = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofileSingle(this.Context, GetPath("objectid_mbs_pluginprofile"));
-                }
-                return this._objectid_mbs_pluginprofile;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofileSingle _objectid_mbs_pluginprofile;
-        /// <summary>
         /// There are no comments for objectid_territory in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -373123,27 +374949,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmemberSingle _objectid_era_householdmember;
         /// <summary>
-        /// There are no comments for objectid_new_casresponse in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle objectid_new_casresponse
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._objectid_new_casresponse == null))
-                {
-                    this._objectid_new_casresponse = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle(this.Context, GetPath("objectid_new_casresponse"));
-                }
-                return this._objectid_new_casresponse;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle _objectid_new_casresponse;
-        /// <summary>
         /// There are no comments for objectid_era_essfilenote in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -373185,6 +374990,48 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animalSingle _objectid_era_animal;
+        /// <summary>
+        /// There are no comments for objectid_era_evacueesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle objectid_era_evacueesupport
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._objectid_era_evacueesupport == null))
+                {
+                    this._objectid_era_evacueesupport = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle(this.Context, GetPath("objectid_era_evacueesupport"));
+                }
+                return this._objectid_era_evacueesupport;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle _objectid_era_evacueesupport;
+        /// <summary>
+        /// There are no comments for objectid_era_esssupportrate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle objectid_era_esssupportrate
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._objectid_era_esssupportrate == null))
+                {
+                    this._objectid_era_esssupportrate = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle(this.Context, GetPath("objectid_era_esssupportrate"));
+                }
+                return this._objectid_era_esssupportrate;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle _objectid_era_esssupportrate;
         /// <summary>
         /// There are no comments for objectid_letter in the schema.
         /// </summary>
@@ -373730,7 +375577,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <param name="principalid_team">Initial value of principalid_team.</param>
         /// <param name="objectid_knowledgearticle">Initial value of objectid_knowledgearticle.</param>
         /// <param name="objectid_knowledgebaserecord">Initial value of objectid_knowledgebaserecord.</param>
-        /// <param name="objectid_mbs_pluginprofile">Initial value of objectid_mbs_pluginprofile.</param>
         /// <param name="objectid_territory">Initial value of objectid_territory.</param>
         /// <param name="objectid_accountleads">Initial value of objectid_accountleads.</param>
         /// <param name="objectid_contactleads">Initial value of objectid_contactleads.</param>
@@ -373849,9 +375695,10 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <param name="objectid_era_essteamsupplier">Initial value of objectid_era_essteamsupplier.</param>
         /// <param name="objectid_era_needsassessmentanimal">Initial value of objectid_era_needsassessmentanimal.</param>
         /// <param name="objectid_era_householdmember">Initial value of objectid_era_householdmember.</param>
-        /// <param name="objectid_new_casresponse">Initial value of objectid_new_casresponse.</param>
         /// <param name="objectid_era_essfilenote">Initial value of objectid_era_essfilenote.</param>
         /// <param name="objectid_era_animal">Initial value of objectid_era_animal.</param>
+        /// <param name="objectid_era_evacueesupport">Initial value of objectid_era_evacueesupport.</param>
+        /// <param name="objectid_era_esssupportrate">Initial value of objectid_era_esssupportrate.</param>
         /// <param name="objectid_letter">Initial value of objectid_letter.</param>
         /// <param name="objectid_reportcategory">Initial value of objectid_reportcategory.</param>
         /// <param name="objectid_sharepointdocumentlocation">Initial value of objectid_sharepointdocumentlocation.</param>
@@ -373885,7 +375732,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.team principalid_team, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.knowledgearticle objectid_knowledgearticle, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.knowledgebaserecord objectid_knowledgebaserecord, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile objectid_mbs_pluginprofile, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.territory objectid_territory, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.accountleads objectid_accountleads, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.contactleads objectid_contactleads, 
@@ -374004,9 +375850,10 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamsupplier objectid_era_essteamsupplier, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_needsassessmentanimal objectid_era_needsassessmentanimal, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember objectid_era_householdmember, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse objectid_new_casresponse, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essfilenote objectid_era_essfilenote, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal objectid_era_animal, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport objectid_era_evacueesupport, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate objectid_era_esssupportrate, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.letter objectid_letter, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.reportcategory objectid_reportcategory, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.sharepointdocumentlocation objectid_sharepointdocumentlocation, 
@@ -374069,11 +375916,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 throw new global::System.ArgumentNullException("objectid_knowledgebaserecord");
             }
             principalobjectattributeaccess.objectid_knowledgebaserecord = objectid_knowledgebaserecord;
-            if ((objectid_mbs_pluginprofile == null))
-            {
-                throw new global::System.ArgumentNullException("objectid_mbs_pluginprofile");
-            }
-            principalobjectattributeaccess.objectid_mbs_pluginprofile = objectid_mbs_pluginprofile;
             if ((objectid_territory == null))
             {
                 throw new global::System.ArgumentNullException("objectid_territory");
@@ -374664,11 +376506,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 throw new global::System.ArgumentNullException("objectid_era_householdmember");
             }
             principalobjectattributeaccess.objectid_era_householdmember = objectid_era_householdmember;
-            if ((objectid_new_casresponse == null))
-            {
-                throw new global::System.ArgumentNullException("objectid_new_casresponse");
-            }
-            principalobjectattributeaccess.objectid_new_casresponse = objectid_new_casresponse;
             if ((objectid_era_essfilenote == null))
             {
                 throw new global::System.ArgumentNullException("objectid_era_essfilenote");
@@ -374679,6 +376516,16 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 throw new global::System.ArgumentNullException("objectid_era_animal");
             }
             principalobjectattributeaccess.objectid_era_animal = objectid_era_animal;
+            if ((objectid_era_evacueesupport == null))
+            {
+                throw new global::System.ArgumentNullException("objectid_era_evacueesupport");
+            }
+            principalobjectattributeaccess.objectid_era_evacueesupport = objectid_era_evacueesupport;
+            if ((objectid_era_esssupportrate == null))
+            {
+                throw new global::System.ArgumentNullException("objectid_era_esssupportrate");
+            }
+            principalobjectattributeaccess.objectid_era_esssupportrate = objectid_era_esssupportrate;
             if ((objectid_letter == null))
             {
                 throw new global::System.ArgumentNullException("objectid_letter");
@@ -375121,27 +376968,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.knowledgebaserecord _objectid_knowledgebaserecord;
         partial void Onobjectid_knowledgebaserecordChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.knowledgebaserecord value);
         partial void Onobjectid_knowledgebaserecordChanged();
-        /// <summary>
-        /// There are no comments for Property objectid_mbs_pluginprofile in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile objectid_mbs_pluginprofile
-        {
-            get
-            {
-                return this._objectid_mbs_pluginprofile;
-            }
-            set
-            {
-                this.Onobjectid_mbs_pluginprofileChanging(value);
-                this._objectid_mbs_pluginprofile = value;
-                this.Onobjectid_mbs_pluginprofileChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile _objectid_mbs_pluginprofile;
-        partial void Onobjectid_mbs_pluginprofileChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile value);
-        partial void Onobjectid_mbs_pluginprofileChanged();
         /// <summary>
         /// There are no comments for Property objectid_territory in the schema.
         /// </summary>
@@ -377621,27 +379447,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onobjectid_era_householdmemberChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember value);
         partial void Onobjectid_era_householdmemberChanged();
         /// <summary>
-        /// There are no comments for Property objectid_new_casresponse in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse objectid_new_casresponse
-        {
-            get
-            {
-                return this._objectid_new_casresponse;
-            }
-            set
-            {
-                this.Onobjectid_new_casresponseChanging(value);
-                this._objectid_new_casresponse = value;
-                this.Onobjectid_new_casresponseChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse _objectid_new_casresponse;
-        partial void Onobjectid_new_casresponseChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse value);
-        partial void Onobjectid_new_casresponseChanged();
-        /// <summary>
         /// There are no comments for Property objectid_era_essfilenote in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -377683,6 +379488,48 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal _objectid_era_animal;
         partial void Onobjectid_era_animalChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal value);
         partial void Onobjectid_era_animalChanged();
+        /// <summary>
+        /// There are no comments for Property objectid_era_evacueesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport objectid_era_evacueesupport
+        {
+            get
+            {
+                return this._objectid_era_evacueesupport;
+            }
+            set
+            {
+                this.Onobjectid_era_evacueesupportChanging(value);
+                this._objectid_era_evacueesupport = value;
+                this.Onobjectid_era_evacueesupportChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport _objectid_era_evacueesupport;
+        partial void Onobjectid_era_evacueesupportChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport value);
+        partial void Onobjectid_era_evacueesupportChanged();
+        /// <summary>
+        /// There are no comments for Property objectid_era_esssupportrate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate objectid_era_esssupportrate
+        {
+            get
+            {
+                return this._objectid_era_esssupportrate;
+            }
+            set
+            {
+                this.Onobjectid_era_esssupportrateChanging(value);
+                this._objectid_era_esssupportrate = value;
+                this.Onobjectid_era_esssupportrateChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate _objectid_era_esssupportrate;
+        partial void Onobjectid_era_esssupportrateChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate value);
+        partial void Onobjectid_era_esssupportrateChanged();
         /// <summary>
         /// There are no comments for Property objectid_letter in the schema.
         /// </summary>
@@ -378875,27 +380722,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.knowledgebaserecordSingle _regardingobjectid_knowledgebaserecord;
-        /// <summary>
-        /// There are no comments for regardingobjectid_mbs_pluginprofile in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofileSingle regardingobjectid_mbs_pluginprofile
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._regardingobjectid_mbs_pluginprofile == null))
-                {
-                    this._regardingobjectid_mbs_pluginprofile = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofileSingle(this.Context, GetPath("regardingobjectid_mbs_pluginprofile"));
-                }
-                return this._regardingobjectid_mbs_pluginprofile;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofileSingle _regardingobjectid_mbs_pluginprofile;
         /// <summary>
         /// There are no comments for regardingobjectid_territory in the schema.
         /// </summary>
@@ -380598,27 +382424,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmemberSingle _regardingobjectid_era_householdmember;
         /// <summary>
-        /// There are no comments for regardingobjectid_new_casresponse in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle regardingobjectid_new_casresponse
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._regardingobjectid_new_casresponse == null))
-                {
-                    this._regardingobjectid_new_casresponse = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle(this.Context, GetPath("regardingobjectid_new_casresponse"));
-                }
-                return this._regardingobjectid_new_casresponse;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle _regardingobjectid_new_casresponse;
-        /// <summary>
         /// There are no comments for regardingobjectid_era_essfilenote in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -380660,6 +382465,48 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animalSingle _regardingobjectid_era_animal;
+        /// <summary>
+        /// There are no comments for regardingobjectid_era_evacueesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle regardingobjectid_era_evacueesupport
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._regardingobjectid_era_evacueesupport == null))
+                {
+                    this._regardingobjectid_era_evacueesupport = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle(this.Context, GetPath("regardingobjectid_era_evacueesupport"));
+                }
+                return this._regardingobjectid_era_evacueesupport;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle _regardingobjectid_era_evacueesupport;
+        /// <summary>
+        /// There are no comments for regardingobjectid_era_esssupportrate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle regardingobjectid_era_esssupportrate
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._regardingobjectid_era_esssupportrate == null))
+                {
+                    this._regardingobjectid_era_esssupportrate = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle(this.Context, GetPath("regardingobjectid_era_esssupportrate"));
+                }
+                return this._regardingobjectid_era_esssupportrate;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle _regardingobjectid_era_esssupportrate;
         /// <summary>
         /// There are no comments for regardingobjectid_queue in the schema.
         /// </summary>
@@ -382043,7 +383890,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <param name="regardingobjectid_knowledgearticle">Initial value of regardingobjectid_knowledgearticle.</param>
         /// <param name="regardingobjectid_position">Initial value of regardingobjectid_position.</param>
         /// <param name="regardingobjectid_knowledgebaserecord">Initial value of regardingobjectid_knowledgebaserecord.</param>
-        /// <param name="regardingobjectid_mbs_pluginprofile">Initial value of regardingobjectid_mbs_pluginprofile.</param>
         /// <param name="regardingobjectid_territory">Initial value of regardingobjectid_territory.</param>
         /// <param name="regardingobjectid_lead">Initial value of regardingobjectid_lead.</param>
         /// <param name="regardingobjectid_pricelevel">Initial value of regardingobjectid_pricelevel.</param>
@@ -382125,9 +383971,10 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <param name="regardingobjectid_era_essteamsupplier">Initial value of regardingobjectid_era_essteamsupplier.</param>
         /// <param name="regardingobjectid_era_needsassessmentanimal">Initial value of regardingobjectid_era_needsassessmentanimal.</param>
         /// <param name="regardingobjectid_era_householdmember">Initial value of regardingobjectid_era_householdmember.</param>
-        /// <param name="regardingobjectid_new_casresponse">Initial value of regardingobjectid_new_casresponse.</param>
         /// <param name="regardingobjectid_era_essfilenote">Initial value of regardingobjectid_era_essfilenote.</param>
         /// <param name="regardingobjectid_era_animal">Initial value of regardingobjectid_era_animal.</param>
+        /// <param name="regardingobjectid_era_evacueesupport">Initial value of regardingobjectid_era_evacueesupport.</param>
+        /// <param name="regardingobjectid_era_esssupportrate">Initial value of regardingobjectid_era_esssupportrate.</param>
         /// <param name="regardingobjectid_queue">Initial value of regardingobjectid_queue.</param>
         /// <param name="canceledby">Initial value of canceledby.</param>
         /// <param name="regardingobjectid_contact">Initial value of regardingobjectid_contact.</param>
@@ -382189,7 +384036,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.knowledgearticle regardingobjectid_knowledgearticle, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.position regardingobjectid_position, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.knowledgebaserecord regardingobjectid_knowledgebaserecord, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile regardingobjectid_mbs_pluginprofile, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.territory regardingobjectid_territory, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.lead regardingobjectid_lead, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.pricelevel regardingobjectid_pricelevel, 
@@ -382271,9 +384117,10 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamsupplier regardingobjectid_era_essteamsupplier, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_needsassessmentanimal regardingobjectid_era_needsassessmentanimal, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember regardingobjectid_era_householdmember, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse regardingobjectid_new_casresponse, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essfilenote regardingobjectid_era_essfilenote, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal regardingobjectid_era_animal, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport regardingobjectid_era_evacueesupport, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate regardingobjectid_era_esssupportrate, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.queue regardingobjectid_queue, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser canceledby, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.contact regardingobjectid_contact, 
@@ -382356,11 +384203,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 throw new global::System.ArgumentNullException("regardingobjectid_knowledgebaserecord");
             }
             processsession.regardingobjectid_knowledgebaserecord = regardingobjectid_knowledgebaserecord;
-            if ((regardingobjectid_mbs_pluginprofile == null))
-            {
-                throw new global::System.ArgumentNullException("regardingobjectid_mbs_pluginprofile");
-            }
-            processsession.regardingobjectid_mbs_pluginprofile = regardingobjectid_mbs_pluginprofile;
             if ((regardingobjectid_territory == null))
             {
                 throw new global::System.ArgumentNullException("regardingobjectid_territory");
@@ -382766,11 +384608,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 throw new global::System.ArgumentNullException("regardingobjectid_era_householdmember");
             }
             processsession.regardingobjectid_era_householdmember = regardingobjectid_era_householdmember;
-            if ((regardingobjectid_new_casresponse == null))
-            {
-                throw new global::System.ArgumentNullException("regardingobjectid_new_casresponse");
-            }
-            processsession.regardingobjectid_new_casresponse = regardingobjectid_new_casresponse;
             if ((regardingobjectid_era_essfilenote == null))
             {
                 throw new global::System.ArgumentNullException("regardingobjectid_era_essfilenote");
@@ -382781,6 +384618,16 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 throw new global::System.ArgumentNullException("regardingobjectid_era_animal");
             }
             processsession.regardingobjectid_era_animal = regardingobjectid_era_animal;
+            if ((regardingobjectid_era_evacueesupport == null))
+            {
+                throw new global::System.ArgumentNullException("regardingobjectid_era_evacueesupport");
+            }
+            processsession.regardingobjectid_era_evacueesupport = regardingobjectid_era_evacueesupport;
+            if ((regardingobjectid_era_esssupportrate == null))
+            {
+                throw new global::System.ArgumentNullException("regardingobjectid_era_esssupportrate");
+            }
+            processsession.regardingobjectid_era_esssupportrate = regardingobjectid_era_esssupportrate;
             if ((regardingobjectid_queue == null))
             {
                 throw new global::System.ArgumentNullException("regardingobjectid_queue");
@@ -383898,27 +385745,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.knowledgebaserecord _regardingobjectid_knowledgebaserecord;
         partial void Onregardingobjectid_knowledgebaserecordChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.knowledgebaserecord value);
         partial void Onregardingobjectid_knowledgebaserecordChanged();
-        /// <summary>
-        /// There are no comments for Property regardingobjectid_mbs_pluginprofile in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile regardingobjectid_mbs_pluginprofile
-        {
-            get
-            {
-                return this._regardingobjectid_mbs_pluginprofile;
-            }
-            set
-            {
-                this.Onregardingobjectid_mbs_pluginprofileChanging(value);
-                this._regardingobjectid_mbs_pluginprofile = value;
-                this.Onregardingobjectid_mbs_pluginprofileChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile _regardingobjectid_mbs_pluginprofile;
-        partial void Onregardingobjectid_mbs_pluginprofileChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile value);
-        partial void Onregardingobjectid_mbs_pluginprofileChanged();
         /// <summary>
         /// There are no comments for Property regardingobjectid_territory in the schema.
         /// </summary>
@@ -385621,27 +387447,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onregardingobjectid_era_householdmemberChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember value);
         partial void Onregardingobjectid_era_householdmemberChanged();
         /// <summary>
-        /// There are no comments for Property regardingobjectid_new_casresponse in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse regardingobjectid_new_casresponse
-        {
-            get
-            {
-                return this._regardingobjectid_new_casresponse;
-            }
-            set
-            {
-                this.Onregardingobjectid_new_casresponseChanging(value);
-                this._regardingobjectid_new_casresponse = value;
-                this.Onregardingobjectid_new_casresponseChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse _regardingobjectid_new_casresponse;
-        partial void Onregardingobjectid_new_casresponseChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse value);
-        partial void Onregardingobjectid_new_casresponseChanged();
-        /// <summary>
         /// There are no comments for Property regardingobjectid_era_essfilenote in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -385683,6 +387488,48 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal _regardingobjectid_era_animal;
         partial void Onregardingobjectid_era_animalChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal value);
         partial void Onregardingobjectid_era_animalChanged();
+        /// <summary>
+        /// There are no comments for Property regardingobjectid_era_evacueesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport regardingobjectid_era_evacueesupport
+        {
+            get
+            {
+                return this._regardingobjectid_era_evacueesupport;
+            }
+            set
+            {
+                this.Onregardingobjectid_era_evacueesupportChanging(value);
+                this._regardingobjectid_era_evacueesupport = value;
+                this.Onregardingobjectid_era_evacueesupportChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport _regardingobjectid_era_evacueesupport;
+        partial void Onregardingobjectid_era_evacueesupportChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport value);
+        partial void Onregardingobjectid_era_evacueesupportChanged();
+        /// <summary>
+        /// There are no comments for Property regardingobjectid_era_esssupportrate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate regardingobjectid_era_esssupportrate
+        {
+            get
+            {
+                return this._regardingobjectid_era_esssupportrate;
+            }
+            set
+            {
+                this.Onregardingobjectid_era_esssupportrateChanging(value);
+                this._regardingobjectid_era_esssupportrate = value;
+                this.Onregardingobjectid_era_esssupportrateChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate _regardingobjectid_era_esssupportrate;
+        partial void Onregardingobjectid_era_esssupportrateChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate value);
+        partial void Onregardingobjectid_era_esssupportrateChanged();
         /// <summary>
         /// There are no comments for Property regardingobjectid_queue in the schema.
         /// </summary>
@@ -483127,27 +484974,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
             : base(query) {}
 
         /// <summary>
-        /// There are no comments for regardingobjectid_mbs_pluginprofile in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofileSingle regardingobjectid_mbs_pluginprofile
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._regardingobjectid_mbs_pluginprofile == null))
-                {
-                    this._regardingobjectid_mbs_pluginprofile = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofileSingle(this.Context, GetPath("regardingobjectid_mbs_pluginprofile"));
-                }
-                return this._regardingobjectid_mbs_pluginprofile;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofileSingle _regardingobjectid_mbs_pluginprofile;
-        /// <summary>
         /// There are no comments for regardingobjectid_territory_syncerror in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -485227,27 +487053,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmemberSingle _regardingobjectid_era_householdmember;
         /// <summary>
-        /// There are no comments for regardingobjectid_new_casresponse in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle regardingobjectid_new_casresponse
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._regardingobjectid_new_casresponse == null))
-                {
-                    this._regardingobjectid_new_casresponse = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle(this.Context, GetPath("regardingobjectid_new_casresponse"));
-                }
-                return this._regardingobjectid_new_casresponse;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle _regardingobjectid_new_casresponse;
-        /// <summary>
         /// There are no comments for regardingobjectid_era_essfilenote in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -485289,6 +487094,48 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animalSingle _regardingobjectid_era_animal;
+        /// <summary>
+        /// There are no comments for regardingobjectid_era_evacueesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle regardingobjectid_era_evacueesupport
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._regardingobjectid_era_evacueesupport == null))
+                {
+                    this._regardingobjectid_era_evacueesupport = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle(this.Context, GetPath("regardingobjectid_era_evacueesupport"));
+                }
+                return this._regardingobjectid_era_evacueesupport;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle _regardingobjectid_era_evacueesupport;
+        /// <summary>
+        /// There are no comments for regardingobjectid_era_esssupportrate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle regardingobjectid_era_esssupportrate
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._regardingobjectid_era_esssupportrate == null))
+                {
+                    this._regardingobjectid_era_esssupportrate = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle(this.Context, GetPath("regardingobjectid_era_esssupportrate"));
+                }
+                return this._regardingobjectid_era_esssupportrate;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle _regardingobjectid_era_esssupportrate;
         /// <summary>
         /// There are no comments for regardingobjectid_ExpiredProcess_syncerror in the schema.
         /// </summary>
@@ -486982,7 +488829,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <summary>
         /// Create a new syncerror object.
         /// </summary>
-        /// <param name="regardingobjectid_mbs_pluginprofile">Initial value of regardingobjectid_mbs_pluginprofile.</param>
         /// <param name="regardingobjectid_territory_syncerror">Initial value of regardingobjectid_territory_syncerror.</param>
         /// <param name="regardingobjectid_leadaddress_syncerror">Initial value of regardingobjectid_leadaddress_syncerror.</param>
         /// <param name="regardingobjectid_lead_syncerror">Initial value of regardingobjectid_lead_syncerror.</param>
@@ -487082,9 +488928,10 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <param name="regardingobjectid_era_essteamsupplier">Initial value of regardingobjectid_era_essteamsupplier.</param>
         /// <param name="regardingobjectid_era_needsassessmentanimal">Initial value of regardingobjectid_era_needsassessmentanimal.</param>
         /// <param name="regardingobjectid_era_householdmember">Initial value of regardingobjectid_era_householdmember.</param>
-        /// <param name="regardingobjectid_new_casresponse">Initial value of regardingobjectid_new_casresponse.</param>
         /// <param name="regardingobjectid_era_essfilenote">Initial value of regardingobjectid_era_essfilenote.</param>
         /// <param name="regardingobjectid_era_animal">Initial value of regardingobjectid_era_animal.</param>
+        /// <param name="regardingobjectid_era_evacueesupport">Initial value of regardingobjectid_era_evacueesupport.</param>
+        /// <param name="regardingobjectid_era_esssupportrate">Initial value of regardingobjectid_era_esssupportrate.</param>
         /// <param name="regardingobjectid_ExpiredProcess_syncerror">Initial value of regardingobjectid_ExpiredProcess_syncerror.</param>
         /// <param name="regardingobjectid_email_syncerror">Initial value of regardingobjectid_email_syncerror.</param>
         /// <param name="regardingobjectid_systemuser">Initial value of regardingobjectid_systemuser.</param>
@@ -487165,8 +489012,7 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <param name="regardingobjectid_goalrollupquery_syncerror">Initial value of regardingobjectid_goalrollupquery_syncerror.</param>
         /// <param name="regardingobjectid_transactioncurrency_syncerror">Initial value of regardingobjectid_transactioncurrency_syncerror.</param>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public static syncerror Createsyncerror(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile regardingobjectid_mbs_pluginprofile, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.territory regardingobjectid_territory_syncerror, 
+        public static syncerror Createsyncerror(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.territory regardingobjectid_territory_syncerror, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.leadaddress regardingobjectid_leadaddress_syncerror, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.lead regardingobjectid_lead_syncerror, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.dynamicproperty regardingobjectid_dynamicproperty, 
@@ -487265,9 +489111,10 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamsupplier regardingobjectid_era_essteamsupplier, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_needsassessmentanimal regardingobjectid_era_needsassessmentanimal, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember regardingobjectid_era_householdmember, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse regardingobjectid_new_casresponse, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essfilenote regardingobjectid_era_essfilenote, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal regardingobjectid_era_animal, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport regardingobjectid_era_evacueesupport, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate regardingobjectid_era_esssupportrate, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.expiredprocess regardingobjectid_ExpiredProcess_syncerror, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.email regardingobjectid_email_syncerror, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser regardingobjectid_systemuser, 
@@ -487349,11 +489196,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.transactioncurrency regardingobjectid_transactioncurrency_syncerror)
         {
             syncerror syncerror = new syncerror();
-            if ((regardingobjectid_mbs_pluginprofile == null))
-            {
-                throw new global::System.ArgumentNullException("regardingobjectid_mbs_pluginprofile");
-            }
-            syncerror.regardingobjectid_mbs_pluginprofile = regardingobjectid_mbs_pluginprofile;
             if ((regardingobjectid_territory_syncerror == null))
             {
                 throw new global::System.ArgumentNullException("regardingobjectid_territory_syncerror");
@@ -487849,11 +489691,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 throw new global::System.ArgumentNullException("regardingobjectid_era_householdmember");
             }
             syncerror.regardingobjectid_era_householdmember = regardingobjectid_era_householdmember;
-            if ((regardingobjectid_new_casresponse == null))
-            {
-                throw new global::System.ArgumentNullException("regardingobjectid_new_casresponse");
-            }
-            syncerror.regardingobjectid_new_casresponse = regardingobjectid_new_casresponse;
             if ((regardingobjectid_era_essfilenote == null))
             {
                 throw new global::System.ArgumentNullException("regardingobjectid_era_essfilenote");
@@ -487864,6 +489701,16 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 throw new global::System.ArgumentNullException("regardingobjectid_era_animal");
             }
             syncerror.regardingobjectid_era_animal = regardingobjectid_era_animal;
+            if ((regardingobjectid_era_evacueesupport == null))
+            {
+                throw new global::System.ArgumentNullException("regardingobjectid_era_evacueesupport");
+            }
+            syncerror.regardingobjectid_era_evacueesupport = regardingobjectid_era_evacueesupport;
+            if ((regardingobjectid_era_esssupportrate == null))
+            {
+                throw new global::System.ArgumentNullException("regardingobjectid_era_esssupportrate");
+            }
+            syncerror.regardingobjectid_era_esssupportrate = regardingobjectid_era_esssupportrate;
             if ((regardingobjectid_ExpiredProcess_syncerror == null))
             {
                 throw new global::System.ArgumentNullException("regardingobjectid_ExpiredProcess_syncerror");
@@ -488786,27 +490633,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Nullable<global::System.Guid> __modifiedonbehalfby_value;
         partial void On_modifiedonbehalfby_valueChanging(global::System.Nullable<global::System.Guid> value);
         partial void On_modifiedonbehalfby_valueChanged();
-        /// <summary>
-        /// There are no comments for Property regardingobjectid_mbs_pluginprofile in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile regardingobjectid_mbs_pluginprofile
-        {
-            get
-            {
-                return this._regardingobjectid_mbs_pluginprofile;
-            }
-            set
-            {
-                this.Onregardingobjectid_mbs_pluginprofileChanging(value);
-                this._regardingobjectid_mbs_pluginprofile = value;
-                this.Onregardingobjectid_mbs_pluginprofileChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile _regardingobjectid_mbs_pluginprofile;
-        partial void Onregardingobjectid_mbs_pluginprofileChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile value);
-        partial void Onregardingobjectid_mbs_pluginprofileChanged();
         /// <summary>
         /// There are no comments for Property regardingobjectid_territory_syncerror in the schema.
         /// </summary>
@@ -490887,27 +492713,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onregardingobjectid_era_householdmemberChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember value);
         partial void Onregardingobjectid_era_householdmemberChanged();
         /// <summary>
-        /// There are no comments for Property regardingobjectid_new_casresponse in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse regardingobjectid_new_casresponse
-        {
-            get
-            {
-                return this._regardingobjectid_new_casresponse;
-            }
-            set
-            {
-                this.Onregardingobjectid_new_casresponseChanging(value);
-                this._regardingobjectid_new_casresponse = value;
-                this.Onregardingobjectid_new_casresponseChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse _regardingobjectid_new_casresponse;
-        partial void Onregardingobjectid_new_casresponseChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse value);
-        partial void Onregardingobjectid_new_casresponseChanged();
-        /// <summary>
         /// There are no comments for Property regardingobjectid_era_essfilenote in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -490949,6 +492754,48 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal _regardingobjectid_era_animal;
         partial void Onregardingobjectid_era_animalChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal value);
         partial void Onregardingobjectid_era_animalChanged();
+        /// <summary>
+        /// There are no comments for Property regardingobjectid_era_evacueesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport regardingobjectid_era_evacueesupport
+        {
+            get
+            {
+                return this._regardingobjectid_era_evacueesupport;
+            }
+            set
+            {
+                this.Onregardingobjectid_era_evacueesupportChanging(value);
+                this._regardingobjectid_era_evacueesupport = value;
+                this.Onregardingobjectid_era_evacueesupportChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport _regardingobjectid_era_evacueesupport;
+        partial void Onregardingobjectid_era_evacueesupportChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport value);
+        partial void Onregardingobjectid_era_evacueesupportChanged();
+        /// <summary>
+        /// There are no comments for Property regardingobjectid_era_esssupportrate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate regardingobjectid_era_esssupportrate
+        {
+            get
+            {
+                return this._regardingobjectid_era_esssupportrate;
+            }
+            set
+            {
+                this.Onregardingobjectid_era_esssupportrateChanging(value);
+                this._regardingobjectid_era_esssupportrate = value;
+                this.Onregardingobjectid_era_esssupportrateChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate _regardingobjectid_era_esssupportrate;
+        partial void Onregardingobjectid_era_esssupportrateChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate value);
+        partial void Onregardingobjectid_era_esssupportrateChanged();
         /// <summary>
         /// There are no comments for Property regardingobjectid_ExpiredProcess_syncerror in the schema.
         /// </summary>
@@ -495500,111 +497347,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.monthlyfiscalcalendar> _lk_monthlyfiscalcalendar_modifiedby;
-        /// <summary>
-        /// There are no comments for lk_mbs_pluginprofile_createdby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> lk_mbs_pluginprofile_createdby
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._lk_mbs_pluginprofile_createdby == null))
-                {
-                    this._lk_mbs_pluginprofile_createdby = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile>(GetPath("lk_mbs_pluginprofile_createdby"));
-                }
-                return this._lk_mbs_pluginprofile_createdby;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> _lk_mbs_pluginprofile_createdby;
-        /// <summary>
-        /// There are no comments for lk_mbs_pluginprofile_createdonbehalfby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> lk_mbs_pluginprofile_createdonbehalfby
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._lk_mbs_pluginprofile_createdonbehalfby == null))
-                {
-                    this._lk_mbs_pluginprofile_createdonbehalfby = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile>(GetPath("lk_mbs_pluginprofile_createdonbehalfby"));
-                }
-                return this._lk_mbs_pluginprofile_createdonbehalfby;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> _lk_mbs_pluginprofile_createdonbehalfby;
-        /// <summary>
-        /// There are no comments for lk_mbs_pluginprofile_modifiedby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> lk_mbs_pluginprofile_modifiedby
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._lk_mbs_pluginprofile_modifiedby == null))
-                {
-                    this._lk_mbs_pluginprofile_modifiedby = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile>(GetPath("lk_mbs_pluginprofile_modifiedby"));
-                }
-                return this._lk_mbs_pluginprofile_modifiedby;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> _lk_mbs_pluginprofile_modifiedby;
-        /// <summary>
-        /// There are no comments for lk_mbs_pluginprofile_modifiedonbehalfby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> lk_mbs_pluginprofile_modifiedonbehalfby
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._lk_mbs_pluginprofile_modifiedonbehalfby == null))
-                {
-                    this._lk_mbs_pluginprofile_modifiedonbehalfby = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile>(GetPath("lk_mbs_pluginprofile_modifiedonbehalfby"));
-                }
-                return this._lk_mbs_pluginprofile_modifiedonbehalfby;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> _lk_mbs_pluginprofile_modifiedonbehalfby;
-        /// <summary>
-        /// There are no comments for mbs_systemuser_mbs_pluginprofile in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> mbs_systemuser_mbs_pluginprofile
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._mbs_systemuser_mbs_pluginprofile == null))
-                {
-                    this._mbs_systemuser_mbs_pluginprofile = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile>(GetPath("mbs_systemuser_mbs_pluginprofile"));
-                }
-                return this._mbs_systemuser_mbs_pluginprofile;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> _mbs_systemuser_mbs_pluginprofile;
         /// <summary>
         /// There are no comments for lk_territorybase_createdby in the schema.
         /// </summary>
@@ -505287,153 +507029,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember> _user_era_householdmember;
         /// <summary>
-        /// There are no comments for era_systemuser_era_supplierinvoice_QualifiedReceiver in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice> era_systemuser_era_supplierinvoice_QualifiedReceiver
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._era_systemuser_era_supplierinvoice_QualifiedReceiver == null))
-                {
-                    this._era_systemuser_era_supplierinvoice_QualifiedReceiver = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice>(GetPath("era_systemuser_era_supplierinvoice_QualifiedReceiver"));
-                }
-                return this._era_systemuser_era_supplierinvoice_QualifiedReceiver;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice> _era_systemuser_era_supplierinvoice_QualifiedReceiver;
-        /// <summary>
-        /// There are no comments for era_systemuser_era_supplierinvoice_ExpenseAuditor in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice> era_systemuser_era_supplierinvoice_ExpenseAuditor
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._era_systemuser_era_supplierinvoice_ExpenseAuditor == null))
-                {
-                    this._era_systemuser_era_supplierinvoice_ExpenseAuditor = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice>(GetPath("era_systemuser_era_supplierinvoice_ExpenseAuditor"));
-                }
-                return this._era_systemuser_era_supplierinvoice_ExpenseAuditor;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice> _era_systemuser_era_supplierinvoice_ExpenseAuditor;
-        /// <summary>
-        /// There are no comments for lk_new_casresponse_createdby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> lk_new_casresponse_createdby
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._lk_new_casresponse_createdby == null))
-                {
-                    this._lk_new_casresponse_createdby = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse>(GetPath("lk_new_casresponse_createdby"));
-                }
-                return this._lk_new_casresponse_createdby;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> _lk_new_casresponse_createdby;
-        /// <summary>
-        /// There are no comments for lk_new_casresponse_createdonbehalfby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> lk_new_casresponse_createdonbehalfby
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._lk_new_casresponse_createdonbehalfby == null))
-                {
-                    this._lk_new_casresponse_createdonbehalfby = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse>(GetPath("lk_new_casresponse_createdonbehalfby"));
-                }
-                return this._lk_new_casresponse_createdonbehalfby;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> _lk_new_casresponse_createdonbehalfby;
-        /// <summary>
-        /// There are no comments for lk_new_casresponse_modifiedby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> lk_new_casresponse_modifiedby
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._lk_new_casresponse_modifiedby == null))
-                {
-                    this._lk_new_casresponse_modifiedby = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse>(GetPath("lk_new_casresponse_modifiedby"));
-                }
-                return this._lk_new_casresponse_modifiedby;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> _lk_new_casresponse_modifiedby;
-        /// <summary>
-        /// There are no comments for lk_new_casresponse_modifiedonbehalfby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> lk_new_casresponse_modifiedonbehalfby
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._lk_new_casresponse_modifiedonbehalfby == null))
-                {
-                    this._lk_new_casresponse_modifiedonbehalfby = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse>(GetPath("lk_new_casresponse_modifiedonbehalfby"));
-                }
-                return this._lk_new_casresponse_modifiedonbehalfby;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> _lk_new_casresponse_modifiedonbehalfby;
-        /// <summary>
-        /// There are no comments for user_new_casresponse in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> user_new_casresponse
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._user_new_casresponse == null))
-                {
-                    this._user_new_casresponse = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse>(GetPath("user_new_casresponse"));
-                }
-                return this._user_new_casresponse;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> _user_new_casresponse;
-        /// <summary>
         /// There are no comments for lk_era_essfilenote_createdby in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -505643,6 +507238,195 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal> _user_era_animal;
+        /// <summary>
+        /// There are no comments for lk_era_evacueesupport_createdby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> lk_era_evacueesupport_createdby
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._lk_era_evacueesupport_createdby == null))
+                {
+                    this._lk_era_evacueesupport_createdby = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>(GetPath("lk_era_evacueesupport_createdby"));
+                }
+                return this._lk_era_evacueesupport_createdby;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _lk_era_evacueesupport_createdby;
+        /// <summary>
+        /// There are no comments for lk_era_evacueesupport_createdonbehalfby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> lk_era_evacueesupport_createdonbehalfby
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._lk_era_evacueesupport_createdonbehalfby == null))
+                {
+                    this._lk_era_evacueesupport_createdonbehalfby = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>(GetPath("lk_era_evacueesupport_createdonbehalfby"));
+                }
+                return this._lk_era_evacueesupport_createdonbehalfby;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _lk_era_evacueesupport_createdonbehalfby;
+        /// <summary>
+        /// There are no comments for lk_era_evacueesupport_modifiedby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> lk_era_evacueesupport_modifiedby
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._lk_era_evacueesupport_modifiedby == null))
+                {
+                    this._lk_era_evacueesupport_modifiedby = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>(GetPath("lk_era_evacueesupport_modifiedby"));
+                }
+                return this._lk_era_evacueesupport_modifiedby;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _lk_era_evacueesupport_modifiedby;
+        /// <summary>
+        /// There are no comments for lk_era_evacueesupport_modifiedonbehalfby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> lk_era_evacueesupport_modifiedonbehalfby
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._lk_era_evacueesupport_modifiedonbehalfby == null))
+                {
+                    this._lk_era_evacueesupport_modifiedonbehalfby = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>(GetPath("lk_era_evacueesupport_modifiedonbehalfby"));
+                }
+                return this._lk_era_evacueesupport_modifiedonbehalfby;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _lk_era_evacueesupport_modifiedonbehalfby;
+        /// <summary>
+        /// There are no comments for user_era_evacueesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> user_era_evacueesupport
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._user_era_evacueesupport == null))
+                {
+                    this._user_era_evacueesupport = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>(GetPath("user_era_evacueesupport"));
+                }
+                return this._user_era_evacueesupport;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _user_era_evacueesupport;
+        /// <summary>
+        /// There are no comments for lk_era_esssupportrate_createdby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> lk_era_esssupportrate_createdby
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._lk_era_esssupportrate_createdby == null))
+                {
+                    this._lk_era_esssupportrate_createdby = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate>(GetPath("lk_era_esssupportrate_createdby"));
+                }
+                return this._lk_era_esssupportrate_createdby;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> _lk_era_esssupportrate_createdby;
+        /// <summary>
+        /// There are no comments for lk_era_esssupportrate_createdonbehalfby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> lk_era_esssupportrate_createdonbehalfby
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._lk_era_esssupportrate_createdonbehalfby == null))
+                {
+                    this._lk_era_esssupportrate_createdonbehalfby = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate>(GetPath("lk_era_esssupportrate_createdonbehalfby"));
+                }
+                return this._lk_era_esssupportrate_createdonbehalfby;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> _lk_era_esssupportrate_createdonbehalfby;
+        /// <summary>
+        /// There are no comments for lk_era_esssupportrate_modifiedby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> lk_era_esssupportrate_modifiedby
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._lk_era_esssupportrate_modifiedby == null))
+                {
+                    this._lk_era_esssupportrate_modifiedby = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate>(GetPath("lk_era_esssupportrate_modifiedby"));
+                }
+                return this._lk_era_esssupportrate_modifiedby;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> _lk_era_esssupportrate_modifiedby;
+        /// <summary>
+        /// There are no comments for lk_era_esssupportrate_modifiedonbehalfby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> lk_era_esssupportrate_modifiedonbehalfby
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._lk_era_esssupportrate_modifiedonbehalfby == null))
+                {
+                    this._lk_era_esssupportrate_modifiedonbehalfby = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate>(GetPath("lk_era_esssupportrate_modifiedonbehalfby"));
+                }
+                return this._lk_era_esssupportrate_modifiedonbehalfby;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> _lk_era_esssupportrate_modifiedonbehalfby;
         /// <summary>
         /// There are no comments for lk_slakpiinstancebase_createdonbehalfby in the schema.
         /// </summary>
@@ -518643,27 +520427,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember> _owner_era_householdmember;
         /// <summary>
-        /// There are no comments for owner_new_casresponse in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> owner_new_casresponse
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._owner_new_casresponse == null))
-                {
-                    this._owner_new_casresponse = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse>(GetPath("owner_new_casresponse"));
-                }
-                return this._owner_new_casresponse;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> _owner_new_casresponse;
-        /// <summary>
         /// There are no comments for owner_era_essfilenote in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -518705,6 +520468,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal> _owner_era_animal;
+        /// <summary>
+        /// There are no comments for owner_era_evacueesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> owner_era_evacueesupport
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._owner_era_evacueesupport == null))
+                {
+                    this._owner_era_evacueesupport = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>(GetPath("owner_era_evacueesupport"));
+                }
+                return this._owner_era_evacueesupport;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _owner_era_evacueesupport;
         /// <summary>
         /// There are no comments for owner_personaldocumenttemplates in the schema.
         /// </summary>
@@ -523896,111 +525680,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.monthlyfiscalcalendar> _lk_monthlyfiscalcalendar_modifiedby = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.monthlyfiscalcalendar>();
         partial void Onlk_monthlyfiscalcalendar_modifiedbyChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.monthlyfiscalcalendar> value);
         partial void Onlk_monthlyfiscalcalendar_modifiedbyChanged();
-        /// <summary>
-        /// There are no comments for Property lk_mbs_pluginprofile_createdby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> lk_mbs_pluginprofile_createdby
-        {
-            get
-            {
-                return this._lk_mbs_pluginprofile_createdby;
-            }
-            set
-            {
-                this.Onlk_mbs_pluginprofile_createdbyChanging(value);
-                this._lk_mbs_pluginprofile_createdby = value;
-                this.Onlk_mbs_pluginprofile_createdbyChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> _lk_mbs_pluginprofile_createdby = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile>();
-        partial void Onlk_mbs_pluginprofile_createdbyChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> value);
-        partial void Onlk_mbs_pluginprofile_createdbyChanged();
-        /// <summary>
-        /// There are no comments for Property lk_mbs_pluginprofile_createdonbehalfby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> lk_mbs_pluginprofile_createdonbehalfby
-        {
-            get
-            {
-                return this._lk_mbs_pluginprofile_createdonbehalfby;
-            }
-            set
-            {
-                this.Onlk_mbs_pluginprofile_createdonbehalfbyChanging(value);
-                this._lk_mbs_pluginprofile_createdonbehalfby = value;
-                this.Onlk_mbs_pluginprofile_createdonbehalfbyChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> _lk_mbs_pluginprofile_createdonbehalfby = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile>();
-        partial void Onlk_mbs_pluginprofile_createdonbehalfbyChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> value);
-        partial void Onlk_mbs_pluginprofile_createdonbehalfbyChanged();
-        /// <summary>
-        /// There are no comments for Property lk_mbs_pluginprofile_modifiedby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> lk_mbs_pluginprofile_modifiedby
-        {
-            get
-            {
-                return this._lk_mbs_pluginprofile_modifiedby;
-            }
-            set
-            {
-                this.Onlk_mbs_pluginprofile_modifiedbyChanging(value);
-                this._lk_mbs_pluginprofile_modifiedby = value;
-                this.Onlk_mbs_pluginprofile_modifiedbyChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> _lk_mbs_pluginprofile_modifiedby = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile>();
-        partial void Onlk_mbs_pluginprofile_modifiedbyChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> value);
-        partial void Onlk_mbs_pluginprofile_modifiedbyChanged();
-        /// <summary>
-        /// There are no comments for Property lk_mbs_pluginprofile_modifiedonbehalfby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> lk_mbs_pluginprofile_modifiedonbehalfby
-        {
-            get
-            {
-                return this._lk_mbs_pluginprofile_modifiedonbehalfby;
-            }
-            set
-            {
-                this.Onlk_mbs_pluginprofile_modifiedonbehalfbyChanging(value);
-                this._lk_mbs_pluginprofile_modifiedonbehalfby = value;
-                this.Onlk_mbs_pluginprofile_modifiedonbehalfbyChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> _lk_mbs_pluginprofile_modifiedonbehalfby = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile>();
-        partial void Onlk_mbs_pluginprofile_modifiedonbehalfbyChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> value);
-        partial void Onlk_mbs_pluginprofile_modifiedonbehalfbyChanged();
-        /// <summary>
-        /// There are no comments for Property mbs_systemuser_mbs_pluginprofile in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> mbs_systemuser_mbs_pluginprofile
-        {
-            get
-            {
-                return this._mbs_systemuser_mbs_pluginprofile;
-            }
-            set
-            {
-                this.Onmbs_systemuser_mbs_pluginprofileChanging(value);
-                this._mbs_systemuser_mbs_pluginprofile = value;
-                this.Onmbs_systemuser_mbs_pluginprofileChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> _mbs_systemuser_mbs_pluginprofile = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile>();
-        partial void Onmbs_systemuser_mbs_pluginprofileChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> value);
-        partial void Onmbs_systemuser_mbs_pluginprofileChanged();
         /// <summary>
         /// There are no comments for Property lk_territorybase_createdby in the schema.
         /// </summary>
@@ -533683,153 +535362,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onuser_era_householdmemberChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember> value);
         partial void Onuser_era_householdmemberChanged();
         /// <summary>
-        /// There are no comments for Property era_systemuser_era_supplierinvoice_QualifiedReceiver in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice> era_systemuser_era_supplierinvoice_QualifiedReceiver
-        {
-            get
-            {
-                return this._era_systemuser_era_supplierinvoice_QualifiedReceiver;
-            }
-            set
-            {
-                this.Onera_systemuser_era_supplierinvoice_QualifiedReceiverChanging(value);
-                this._era_systemuser_era_supplierinvoice_QualifiedReceiver = value;
-                this.Onera_systemuser_era_supplierinvoice_QualifiedReceiverChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice> _era_systemuser_era_supplierinvoice_QualifiedReceiver = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice>();
-        partial void Onera_systemuser_era_supplierinvoice_QualifiedReceiverChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice> value);
-        partial void Onera_systemuser_era_supplierinvoice_QualifiedReceiverChanged();
-        /// <summary>
-        /// There are no comments for Property era_systemuser_era_supplierinvoice_ExpenseAuditor in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice> era_systemuser_era_supplierinvoice_ExpenseAuditor
-        {
-            get
-            {
-                return this._era_systemuser_era_supplierinvoice_ExpenseAuditor;
-            }
-            set
-            {
-                this.Onera_systemuser_era_supplierinvoice_ExpenseAuditorChanging(value);
-                this._era_systemuser_era_supplierinvoice_ExpenseAuditor = value;
-                this.Onera_systemuser_era_supplierinvoice_ExpenseAuditorChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice> _era_systemuser_era_supplierinvoice_ExpenseAuditor = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice>();
-        partial void Onera_systemuser_era_supplierinvoice_ExpenseAuditorChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierinvoice> value);
-        partial void Onera_systemuser_era_supplierinvoice_ExpenseAuditorChanged();
-        /// <summary>
-        /// There are no comments for Property lk_new_casresponse_createdby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> lk_new_casresponse_createdby
-        {
-            get
-            {
-                return this._lk_new_casresponse_createdby;
-            }
-            set
-            {
-                this.Onlk_new_casresponse_createdbyChanging(value);
-                this._lk_new_casresponse_createdby = value;
-                this.Onlk_new_casresponse_createdbyChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> _lk_new_casresponse_createdby = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse>();
-        partial void Onlk_new_casresponse_createdbyChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> value);
-        partial void Onlk_new_casresponse_createdbyChanged();
-        /// <summary>
-        /// There are no comments for Property lk_new_casresponse_createdonbehalfby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> lk_new_casresponse_createdonbehalfby
-        {
-            get
-            {
-                return this._lk_new_casresponse_createdonbehalfby;
-            }
-            set
-            {
-                this.Onlk_new_casresponse_createdonbehalfbyChanging(value);
-                this._lk_new_casresponse_createdonbehalfby = value;
-                this.Onlk_new_casresponse_createdonbehalfbyChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> _lk_new_casresponse_createdonbehalfby = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse>();
-        partial void Onlk_new_casresponse_createdonbehalfbyChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> value);
-        partial void Onlk_new_casresponse_createdonbehalfbyChanged();
-        /// <summary>
-        /// There are no comments for Property lk_new_casresponse_modifiedby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> lk_new_casresponse_modifiedby
-        {
-            get
-            {
-                return this._lk_new_casresponse_modifiedby;
-            }
-            set
-            {
-                this.Onlk_new_casresponse_modifiedbyChanging(value);
-                this._lk_new_casresponse_modifiedby = value;
-                this.Onlk_new_casresponse_modifiedbyChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> _lk_new_casresponse_modifiedby = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse>();
-        partial void Onlk_new_casresponse_modifiedbyChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> value);
-        partial void Onlk_new_casresponse_modifiedbyChanged();
-        /// <summary>
-        /// There are no comments for Property lk_new_casresponse_modifiedonbehalfby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> lk_new_casresponse_modifiedonbehalfby
-        {
-            get
-            {
-                return this._lk_new_casresponse_modifiedonbehalfby;
-            }
-            set
-            {
-                this.Onlk_new_casresponse_modifiedonbehalfbyChanging(value);
-                this._lk_new_casresponse_modifiedonbehalfby = value;
-                this.Onlk_new_casresponse_modifiedonbehalfbyChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> _lk_new_casresponse_modifiedonbehalfby = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse>();
-        partial void Onlk_new_casresponse_modifiedonbehalfbyChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> value);
-        partial void Onlk_new_casresponse_modifiedonbehalfbyChanged();
-        /// <summary>
-        /// There are no comments for Property user_new_casresponse in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> user_new_casresponse
-        {
-            get
-            {
-                return this._user_new_casresponse;
-            }
-            set
-            {
-                this.Onuser_new_casresponseChanging(value);
-                this._user_new_casresponse = value;
-                this.Onuser_new_casresponseChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> _user_new_casresponse = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse>();
-        partial void Onuser_new_casresponseChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> value);
-        partial void Onuser_new_casresponseChanged();
-        /// <summary>
         /// There are no comments for Property lk_era_essfilenote_createdby in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -534039,6 +535571,195 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal> _user_era_animal = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal>();
         partial void Onuser_era_animalChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal> value);
         partial void Onuser_era_animalChanged();
+        /// <summary>
+        /// There are no comments for Property lk_era_evacueesupport_createdby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> lk_era_evacueesupport_createdby
+        {
+            get
+            {
+                return this._lk_era_evacueesupport_createdby;
+            }
+            set
+            {
+                this.Onlk_era_evacueesupport_createdbyChanging(value);
+                this._lk_era_evacueesupport_createdby = value;
+                this.Onlk_era_evacueesupport_createdbyChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _lk_era_evacueesupport_createdby = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>();
+        partial void Onlk_era_evacueesupport_createdbyChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> value);
+        partial void Onlk_era_evacueesupport_createdbyChanged();
+        /// <summary>
+        /// There are no comments for Property lk_era_evacueesupport_createdonbehalfby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> lk_era_evacueesupport_createdonbehalfby
+        {
+            get
+            {
+                return this._lk_era_evacueesupport_createdonbehalfby;
+            }
+            set
+            {
+                this.Onlk_era_evacueesupport_createdonbehalfbyChanging(value);
+                this._lk_era_evacueesupport_createdonbehalfby = value;
+                this.Onlk_era_evacueesupport_createdonbehalfbyChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _lk_era_evacueesupport_createdonbehalfby = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>();
+        partial void Onlk_era_evacueesupport_createdonbehalfbyChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> value);
+        partial void Onlk_era_evacueesupport_createdonbehalfbyChanged();
+        /// <summary>
+        /// There are no comments for Property lk_era_evacueesupport_modifiedby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> lk_era_evacueesupport_modifiedby
+        {
+            get
+            {
+                return this._lk_era_evacueesupport_modifiedby;
+            }
+            set
+            {
+                this.Onlk_era_evacueesupport_modifiedbyChanging(value);
+                this._lk_era_evacueesupport_modifiedby = value;
+                this.Onlk_era_evacueesupport_modifiedbyChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _lk_era_evacueesupport_modifiedby = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>();
+        partial void Onlk_era_evacueesupport_modifiedbyChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> value);
+        partial void Onlk_era_evacueesupport_modifiedbyChanged();
+        /// <summary>
+        /// There are no comments for Property lk_era_evacueesupport_modifiedonbehalfby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> lk_era_evacueesupport_modifiedonbehalfby
+        {
+            get
+            {
+                return this._lk_era_evacueesupport_modifiedonbehalfby;
+            }
+            set
+            {
+                this.Onlk_era_evacueesupport_modifiedonbehalfbyChanging(value);
+                this._lk_era_evacueesupport_modifiedonbehalfby = value;
+                this.Onlk_era_evacueesupport_modifiedonbehalfbyChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _lk_era_evacueesupport_modifiedonbehalfby = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>();
+        partial void Onlk_era_evacueesupport_modifiedonbehalfbyChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> value);
+        partial void Onlk_era_evacueesupport_modifiedonbehalfbyChanged();
+        /// <summary>
+        /// There are no comments for Property user_era_evacueesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> user_era_evacueesupport
+        {
+            get
+            {
+                return this._user_era_evacueesupport;
+            }
+            set
+            {
+                this.Onuser_era_evacueesupportChanging(value);
+                this._user_era_evacueesupport = value;
+                this.Onuser_era_evacueesupportChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _user_era_evacueesupport = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>();
+        partial void Onuser_era_evacueesupportChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> value);
+        partial void Onuser_era_evacueesupportChanged();
+        /// <summary>
+        /// There are no comments for Property lk_era_esssupportrate_createdby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> lk_era_esssupportrate_createdby
+        {
+            get
+            {
+                return this._lk_era_esssupportrate_createdby;
+            }
+            set
+            {
+                this.Onlk_era_esssupportrate_createdbyChanging(value);
+                this._lk_era_esssupportrate_createdby = value;
+                this.Onlk_era_esssupportrate_createdbyChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> _lk_era_esssupportrate_createdby = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate>();
+        partial void Onlk_era_esssupportrate_createdbyChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> value);
+        partial void Onlk_era_esssupportrate_createdbyChanged();
+        /// <summary>
+        /// There are no comments for Property lk_era_esssupportrate_createdonbehalfby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> lk_era_esssupportrate_createdonbehalfby
+        {
+            get
+            {
+                return this._lk_era_esssupportrate_createdonbehalfby;
+            }
+            set
+            {
+                this.Onlk_era_esssupportrate_createdonbehalfbyChanging(value);
+                this._lk_era_esssupportrate_createdonbehalfby = value;
+                this.Onlk_era_esssupportrate_createdonbehalfbyChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> _lk_era_esssupportrate_createdonbehalfby = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate>();
+        partial void Onlk_era_esssupportrate_createdonbehalfbyChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> value);
+        partial void Onlk_era_esssupportrate_createdonbehalfbyChanged();
+        /// <summary>
+        /// There are no comments for Property lk_era_esssupportrate_modifiedby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> lk_era_esssupportrate_modifiedby
+        {
+            get
+            {
+                return this._lk_era_esssupportrate_modifiedby;
+            }
+            set
+            {
+                this.Onlk_era_esssupportrate_modifiedbyChanging(value);
+                this._lk_era_esssupportrate_modifiedby = value;
+                this.Onlk_era_esssupportrate_modifiedbyChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> _lk_era_esssupportrate_modifiedby = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate>();
+        partial void Onlk_era_esssupportrate_modifiedbyChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> value);
+        partial void Onlk_era_esssupportrate_modifiedbyChanged();
+        /// <summary>
+        /// There are no comments for Property lk_era_esssupportrate_modifiedonbehalfby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> lk_era_esssupportrate_modifiedonbehalfby
+        {
+            get
+            {
+                return this._lk_era_esssupportrate_modifiedonbehalfby;
+            }
+            set
+            {
+                this.Onlk_era_esssupportrate_modifiedonbehalfbyChanging(value);
+                this._lk_era_esssupportrate_modifiedonbehalfby = value;
+                this.Onlk_era_esssupportrate_modifiedonbehalfbyChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> _lk_era_esssupportrate_modifiedonbehalfby = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate>();
+        partial void Onlk_era_esssupportrate_modifiedonbehalfbyChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> value);
+        partial void Onlk_era_esssupportrate_modifiedonbehalfbyChanged();
         /// <summary>
         /// There are no comments for Property lk_slakpiinstancebase_createdonbehalfby in the schema.
         /// </summary>
@@ -552324,27 +554045,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember> _team_era_householdmember;
         /// <summary>
-        /// There are no comments for team_new_casresponse in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> team_new_casresponse
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._team_new_casresponse == null))
-                {
-                    this._team_new_casresponse = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse>(GetPath("team_new_casresponse"));
-                }
-                return this._team_new_casresponse;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> _team_new_casresponse;
-        /// <summary>
         /// There are no comments for team_era_essfilenote in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -552386,6 +554086,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal> _team_era_animal;
+        /// <summary>
+        /// There are no comments for team_era_evacueesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> team_era_evacueesupport
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._team_era_evacueesupport == null))
+                {
+                    this._team_era_evacueesupport = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>(GetPath("team_era_evacueesupport"));
+                }
+                return this._team_era_evacueesupport;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _team_era_evacueesupport;
         /// <summary>
         /// There are no comments for team_DuplicateRules in the schema.
         /// </summary>
@@ -554823,27 +556544,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember> _owner_era_householdmember;
         /// <summary>
-        /// There are no comments for owner_new_casresponse in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> owner_new_casresponse
-        {
-            get
-            {
-                if (!this.IsComposable)
-                {
-                    throw new global::System.NotSupportedException("The previous function is not composable.");
-                }
-                if ((this._owner_new_casresponse == null))
-                {
-                    this._owner_new_casresponse = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse>(GetPath("owner_new_casresponse"));
-                }
-                return this._owner_new_casresponse;
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> _owner_new_casresponse;
-        /// <summary>
         /// There are no comments for owner_era_essfilenote in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -554885,6 +556585,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal> _owner_era_animal;
+        /// <summary>
+        /// There are no comments for owner_era_evacueesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> owner_era_evacueesupport
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._owner_era_evacueesupport == null))
+                {
+                    this._owner_era_evacueesupport = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>(GetPath("owner_era_evacueesupport"));
+                }
+                return this._owner_era_evacueesupport;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _owner_era_evacueesupport;
         /// <summary>
         /// There are no comments for owner_personaldocumenttemplates in the schema.
         /// </summary>
@@ -557935,27 +559656,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onteam_era_householdmemberChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember> value);
         partial void Onteam_era_householdmemberChanged();
         /// <summary>
-        /// There are no comments for Property team_new_casresponse in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> team_new_casresponse
-        {
-            get
-            {
-                return this._team_new_casresponse;
-            }
-            set
-            {
-                this.Onteam_new_casresponseChanging(value);
-                this._team_new_casresponse = value;
-                this.Onteam_new_casresponseChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> _team_new_casresponse = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse>();
-        partial void Onteam_new_casresponseChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> value);
-        partial void Onteam_new_casresponseChanged();
-        /// <summary>
         /// There are no comments for Property team_era_essfilenote in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -557997,6 +559697,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal> _team_era_animal = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal>();
         partial void Onteam_era_animalChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_animal> value);
         partial void Onteam_era_animalChanged();
+        /// <summary>
+        /// There are no comments for Property team_era_evacueesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> team_era_evacueesupport
+        {
+            get
+            {
+                return this._team_era_evacueesupport;
+            }
+            set
+            {
+                this.Onteam_era_evacueesupportChanging(value);
+                this._team_era_evacueesupport = value;
+                this.Onteam_era_evacueesupportChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _team_era_evacueesupport = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>();
+        partial void Onteam_era_evacueesupportChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> value);
+        partial void Onteam_era_evacueesupportChanged();
         /// <summary>
         /// There are no comments for Property team_DuplicateRules in the schema.
         /// </summary>
@@ -568689,6 +570410,48 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments> _TransactionCurrency_era_supplierpayments;
         /// <summary>
+        /// There are no comments for TransactionCurrency_era_evacueesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> TransactionCurrency_era_evacueesupport
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._TransactionCurrency_era_evacueesupport == null))
+                {
+                    this._TransactionCurrency_era_evacueesupport = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>(GetPath("TransactionCurrency_era_evacueesupport"));
+                }
+                return this._TransactionCurrency_era_evacueesupport;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _TransactionCurrency_era_evacueesupport;
+        /// <summary>
+        /// There are no comments for TransactionCurrency_era_esssupportrate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> TransactionCurrency_era_esssupportrate
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._TransactionCurrency_era_esssupportrate == null))
+                {
+                    this._TransactionCurrency_era_esssupportrate = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate>(GetPath("TransactionCurrency_era_esssupportrate"));
+                }
+                return this._TransactionCurrency_era_esssupportrate;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> _TransactionCurrency_era_esssupportrate;
+        /// <summary>
         /// There are no comments for TransactionCurrency_Email in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -571761,6 +573524,48 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments> _TransactionCurrency_era_supplierpayments = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments>();
         partial void OnTransactionCurrency_era_supplierpaymentsChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supplierpayments> value);
         partial void OnTransactionCurrency_era_supplierpaymentsChanged();
+        /// <summary>
+        /// There are no comments for Property TransactionCurrency_era_evacueesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> TransactionCurrency_era_evacueesupport
+        {
+            get
+            {
+                return this._TransactionCurrency_era_evacueesupport;
+            }
+            set
+            {
+                this.OnTransactionCurrency_era_evacueesupportChanging(value);
+                this._TransactionCurrency_era_evacueesupport = value;
+                this.OnTransactionCurrency_era_evacueesupportChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _TransactionCurrency_era_evacueesupport = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>();
+        partial void OnTransactionCurrency_era_evacueesupportChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> value);
+        partial void OnTransactionCurrency_era_evacueesupportChanged();
+        /// <summary>
+        /// There are no comments for Property TransactionCurrency_era_esssupportrate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> TransactionCurrency_era_esssupportrate
+        {
+            get
+            {
+                return this._TransactionCurrency_era_esssupportrate;
+            }
+            set
+            {
+                this.OnTransactionCurrency_era_esssupportrateChanging(value);
+                this._TransactionCurrency_era_esssupportrate = value;
+                this.OnTransactionCurrency_era_esssupportrateChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> _TransactionCurrency_era_esssupportrate = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate>();
+        partial void OnTransactionCurrency_era_esssupportrateChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> value);
+        partial void OnTransactionCurrency_era_esssupportrateChanged();
         /// <summary>
         /// There are no comments for Property TransactionCurrency_Email in the schema.
         /// </summary>
@@ -592675,6 +594480,33 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Nullable<global::System.Guid> _BulkOperationId;
         partial void OnBulkOperationIdChanging(global::System.Nullable<global::System.Guid> value);
         partial void OnBulkOperationIdChanged();
+    }
+        /// <summary>
+        /// There are no comments for era_EvacueeSearchResponse in the schema.
+        /// </summary>
+    public partial class era_EvacueeSearchResponse
+    {
+        /// <summary>
+        /// There are no comments for Property JSONResults in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string JSONResults
+        {
+            get
+            {
+                return this._JSONResults;
+            }
+            set
+            {
+                this.OnJSONResultsChanging(value);
+                this._JSONResults = value;
+                this.OnJSONResultsChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _JSONResults;
+        partial void OnJSONResultsChanging(string value);
+        partial void OnJSONResultsChanged();
     }
         /// <summary>
         /// There are no comments for era_SubmitUnauthInvoicesResponse in the schema.
@@ -621615,6 +623447,38 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
             return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_embcregionSingle(_source.Context, query.GetPath(null));
         }
         /// <summary>
+        /// Get an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_householdmember as global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_householdmemberSingle specified by key from an entity set
+        /// </summary>
+        /// <param name="_source">source entity set</param>
+        /// <param name="_keys">dictionary with the names and values of keys</param>
+        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_householdmemberSingle ByKey(this global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_householdmember> _source, global::System.Collections.Generic.IDictionary<string, object> _keys)
+        {
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_householdmemberSingle(_source.Context, _source.GetKeyPath(global::Microsoft.OData.Client.Serializer.GetKeyString(_source.Context, _keys)));
+        }
+        /// <summary>
+        /// Get an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_householdmember as global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_householdmemberSingle specified by key from an entity set
+        /// </summary>
+        /// <param name="_source">source entity set</param>
+        /// <param name="era_era_evacueesupport_era_householdmemberid">The value of era_era_evacueesupport_era_householdmemberid</param>
+        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_householdmemberSingle ByKey(this global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_householdmember> _source,
+            global::System.Nullable<global::System.Guid> era_era_evacueesupport_era_householdmemberid)
+        {
+            global::System.Collections.Generic.IDictionary<string, object> _keys = new global::System.Collections.Generic.Dictionary<string, object>
+            {
+                { "era_era_evacueesupport_era_householdmemberid", era_era_evacueesupport_era_householdmemberid }
+            };
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_householdmemberSingle(_source.Context, _source.GetKeyPath(global::Microsoft.OData.Client.Serializer.GetKeyString(_source.Context, _keys)));
+        }
+        /// <summary>
+        /// Cast an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.crmbaseentity to its derived type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_householdmember
+        /// </summary>
+        /// <param name="_source">source entity</param>
+        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_householdmemberSingle CastToera_era_evacueesupport_era_householdmember(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.crmbaseentity> _source)
+        {
+            global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_householdmember> query = _source.CastTo<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_householdmember>();
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_householdmemberSingle(_source.Context, query.GetPath(null));
+        }
+        /// <summary>
         /// Get an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_householdmember_era_needassessment as global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_householdmember_era_needassessmentSingle specified by key from an entity set
         /// </summary>
         /// <param name="_source">source entity set</param>
@@ -621677,6 +623541,38 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         {
             global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essfilenote> query = _source.CastTo<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essfilenote>();
             return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essfilenoteSingle(_source.Context, query.GetPath(null));
+        }
+        /// <summary>
+        /// Get an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate as global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle specified by key from an entity set
+        /// </summary>
+        /// <param name="_source">source entity set</param>
+        /// <param name="_keys">dictionary with the names and values of keys</param>
+        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle ByKey(this global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> _source, global::System.Collections.Generic.IDictionary<string, object> _keys)
+        {
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle(_source.Context, _source.GetKeyPath(global::Microsoft.OData.Client.Serializer.GetKeyString(_source.Context, _keys)));
+        }
+        /// <summary>
+        /// Get an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate as global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle specified by key from an entity set
+        /// </summary>
+        /// <param name="_source">source entity set</param>
+        /// <param name="era_esssupportrateid">The value of era_esssupportrateid</param>
+        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle ByKey(this global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> _source,
+            global::System.Nullable<global::System.Guid> era_esssupportrateid)
+        {
+            global::System.Collections.Generic.IDictionary<string, object> _keys = new global::System.Collections.Generic.Dictionary<string, object>
+            {
+                { "era_esssupportrateid", era_esssupportrateid }
+            };
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle(_source.Context, _source.GetKeyPath(global::Microsoft.OData.Client.Serializer.GetKeyString(_source.Context, _keys)));
+        }
+        /// <summary>
+        /// Cast an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.crmbaseentity to its derived type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate
+        /// </summary>
+        /// <param name="_source">source entity</param>
+        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle CastToera_esssupportrate(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.crmbaseentity> _source)
+        {
+            global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate> query = _source.CastTo<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrate>();
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_esssupportrateSingle(_source.Context, query.GetPath(null));
         }
         /// <summary>
         /// Get an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamarea as global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamareaSingle specified by key from an entity set
@@ -621837,6 +623733,38 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         {
             global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacuationfile> query = _source.CastTo<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacuationfile>();
             return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacuationfileSingle(_source.Context, query.GetPath(null));
+        }
+        /// <summary>
+        /// Get an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport as global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle specified by key from an entity set
+        /// </summary>
+        /// <param name="_source">source entity set</param>
+        /// <param name="_keys">dictionary with the names and values of keys</param>
+        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle ByKey(this global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _source, global::System.Collections.Generic.IDictionary<string, object> _keys)
+        {
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle(_source.Context, _source.GetKeyPath(global::Microsoft.OData.Client.Serializer.GetKeyString(_source.Context, _keys)));
+        }
+        /// <summary>
+        /// Get an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport as global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle specified by key from an entity set
+        /// </summary>
+        /// <param name="_source">source entity set</param>
+        /// <param name="era_evacueesupportid">The value of era_evacueesupportid</param>
+        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle ByKey(this global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _source,
+            global::System.Nullable<global::System.Guid> era_evacueesupportid)
+        {
+            global::System.Collections.Generic.IDictionary<string, object> _keys = new global::System.Collections.Generic.Dictionary<string, object>
+            {
+                { "era_evacueesupportid", era_evacueesupportid }
+            };
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle(_source.Context, _source.GetKeyPath(global::Microsoft.OData.Client.Serializer.GetKeyString(_source.Context, _keys)));
+        }
+        /// <summary>
+        /// Cast an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.crmbaseentity to its derived type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport
+        /// </summary>
+        /// <param name="_source">source entity</param>
+        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle CastToera_evacueesupport(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.crmbaseentity> _source)
+        {
+            global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> query = _source.CastTo<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>();
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle(_source.Context, query.GetPath(null));
         }
         /// <summary>
         /// Get an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmember as global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_householdmemberSingle specified by key from an entity set
@@ -623754,38 +625682,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
             return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mailmergetemplateSingle(_source.Context, query.GetPath(null));
         }
         /// <summary>
-        /// Get an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile as global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofileSingle specified by key from an entity set
-        /// </summary>
-        /// <param name="_source">source entity set</param>
-        /// <param name="_keys">dictionary with the names and values of keys</param>
-        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofileSingle ByKey(this global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> _source, global::System.Collections.Generic.IDictionary<string, object> _keys)
-        {
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofileSingle(_source.Context, _source.GetKeyPath(global::Microsoft.OData.Client.Serializer.GetKeyString(_source.Context, _keys)));
-        }
-        /// <summary>
-        /// Get an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile as global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofileSingle specified by key from an entity set
-        /// </summary>
-        /// <param name="_source">source entity set</param>
-        /// <param name="mbs_pluginprofileid">The value of mbs_pluginprofileid</param>
-        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofileSingle ByKey(this global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> _source,
-            global::System.Nullable<global::System.Guid> mbs_pluginprofileid)
-        {
-            global::System.Collections.Generic.IDictionary<string, object> _keys = new global::System.Collections.Generic.Dictionary<string, object>
-            {
-                { "mbs_pluginprofileid", mbs_pluginprofileid }
-            };
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofileSingle(_source.Context, _source.GetKeyPath(global::Microsoft.OData.Client.Serializer.GetKeyString(_source.Context, _keys)));
-        }
-        /// <summary>
-        /// Cast an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.crmbaseentity to its derived type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile
-        /// </summary>
-        /// <param name="_source">source entity</param>
-        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofileSingle CastTombs_pluginprofile(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.crmbaseentity> _source)
-        {
-            global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile> query = _source.CastTo<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofile>();
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mbs_pluginprofileSingle(_source.Context, query.GetPath(null));
-        }
-        /// <summary>
         /// Get an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.metric as global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.metricSingle specified by key from an entity set
         /// </summary>
         /// <param name="_source">source entity set</param>
@@ -624328,38 +626224,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         {
             global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.adminsettingsentity> query = _source.CastTo<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.adminsettingsentity>();
             return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.adminsettingsentitySingle(_source.Context, query.GetPath(null));
-        }
-        /// <summary>
-        /// Get an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse as global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle specified by key from an entity set
-        /// </summary>
-        /// <param name="_source">source entity set</param>
-        /// <param name="_keys">dictionary with the names and values of keys</param>
-        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle ByKey(this global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> _source, global::System.Collections.Generic.IDictionary<string, object> _keys)
-        {
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle(_source.Context, _source.GetKeyPath(global::Microsoft.OData.Client.Serializer.GetKeyString(_source.Context, _keys)));
-        }
-        /// <summary>
-        /// Get an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse as global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle specified by key from an entity set
-        /// </summary>
-        /// <param name="_source">source entity set</param>
-        /// <param name="new_casresponseid">The value of new_casresponseid</param>
-        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle ByKey(this global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> _source,
-            global::System.Nullable<global::System.Guid> new_casresponseid)
-        {
-            global::System.Collections.Generic.IDictionary<string, object> _keys = new global::System.Collections.Generic.Dictionary<string, object>
-            {
-                { "new_casresponseid", new_casresponseid }
-            };
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle(_source.Context, _source.GetKeyPath(global::Microsoft.OData.Client.Serializer.GetKeyString(_source.Context, _keys)));
-        }
-        /// <summary>
-        /// Cast an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.crmbaseentity to its derived type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse
-        /// </summary>
-        /// <param name="_source">source entity</param>
-        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle CastTonew_casresponse(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.crmbaseentity> _source)
-        {
-            global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse> query = _source.CastTo<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponse>();
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.new_casresponseSingle(_source.Context, query.GetPath(null));
         }
         /// <summary>
         /// Get an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.newprocess as global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.newprocessSingle specified by key from an entity set
