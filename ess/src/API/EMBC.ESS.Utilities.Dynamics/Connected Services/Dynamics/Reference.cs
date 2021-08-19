@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-// Generation date: 2021-08-19 7:42:22 AM
+// Generation date: 2021-08-19 11:02:12 AM
 namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
 {
         /// <summary>
@@ -190233,6 +190233,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.contact> _era_era_essteamuser_contact_ReviewedBy;
+        /// <summary>
+        /// There are no comments for era_era_essteamuser_era_evacueesupport_IssuedBy in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> era_era_essteamuser_era_evacueesupport_IssuedBy
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_era_essteamuser_era_evacueesupport_IssuedBy == null))
+                {
+                    this._era_era_essteamuser_era_evacueesupport_IssuedBy = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>(GetPath("era_era_essteamuser_era_evacueesupport_IssuedBy"));
+                }
+                return this._era_era_essteamuser_era_evacueesupport_IssuedBy;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _era_era_essteamuser_era_evacueesupport_IssuedBy;
     }
         /// <summary>
         /// There are no comments for era_essteamuser in the schema.
@@ -191385,6 +191406,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.contact> _era_era_essteamuser_contact_ReviewedBy = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.contact>();
         partial void Onera_era_essteamuser_contact_ReviewedByChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.contact> value);
         partial void Onera_era_essteamuser_contact_ReviewedByChanged();
+        /// <summary>
+        /// There are no comments for Property era_era_essteamuser_era_evacueesupport_IssuedBy in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> era_era_essteamuser_era_evacueesupport_IssuedBy
+        {
+            get
+            {
+                return this._era_era_essteamuser_era_evacueesupport_IssuedBy;
+            }
+            set
+            {
+                this.Onera_era_essteamuser_era_evacueesupport_IssuedByChanging(value);
+                this._era_era_essteamuser_era_evacueesupport_IssuedBy = value;
+                this.Onera_era_essteamuser_era_evacueesupport_IssuedByChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _era_era_essteamuser_era_evacueesupport_IssuedBy = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>();
+        partial void Onera_era_essteamuser_era_evacueesupport_IssuedByChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> value);
+        partial void Onera_era_essteamuser_era_evacueesupport_IssuedByChanged();
     }
         /// <summary>
         /// There are no comments for era_evacuationfileSingle in the schema.
@@ -193796,6 +193838,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_jurisdictionSingle _era_GroupLodgingCityID;
+        /// <summary>
+        /// There are no comments for era_IssuedById in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamuserSingle era_IssuedById
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_IssuedById == null))
+                {
+                    this._era_IssuedById = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamuserSingle(this.Context, GetPath("era_IssuedById"));
+                }
+                return this._era_IssuedById;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamuserSingle _era_IssuedById;
     }
         /// <summary>
         /// There are no comments for era_evacueesupport in the schema.
@@ -193823,6 +193886,7 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <param name="era_NeedsAssessmentID">Initial value of era_NeedsAssessmentID.</param>
         /// <param name="era_EvacuationFileId">Initial value of era_EvacuationFileId.</param>
         /// <param name="era_GroupLodgingCityID">Initial value of era_GroupLodgingCityID.</param>
+        /// <param name="era_IssuedById">Initial value of era_IssuedById.</param>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         public static era_evacueesupport Createera_evacueesupport(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser createdby, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser createdonbehalfby, 
@@ -193837,7 +193901,8 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_support era_SupportTypeId, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_needassessment era_NeedsAssessmentID, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacuationfile era_EvacuationFileId, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_jurisdiction era_GroupLodgingCityID)
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_jurisdiction era_GroupLodgingCityID, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamuser era_IssuedById)
         {
             era_evacueesupport era_evacueesupport = new era_evacueesupport();
             if ((createdby == null))
@@ -193910,386 +193975,13 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 throw new global::System.ArgumentNullException("era_GroupLodgingCityID");
             }
             era_evacueesupport.era_GroupLodgingCityID = era_GroupLodgingCityID;
+            if ((era_IssuedById == null))
+            {
+                throw new global::System.ArgumentNullException("era_IssuedById");
+            }
+            era_evacueesupport.era_IssuedById = era_IssuedById;
             return era_evacueesupport;
         }
-        /// <summary>
-        /// There are no comments for Property era_voidreason in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> era_voidreason
-        {
-            get
-            {
-                return this._era_voidreason;
-            }
-            set
-            {
-                this.Onera_voidreasonChanging(value);
-                this._era_voidreason = value;
-                this.Onera_voidreasonChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _era_voidreason;
-        partial void Onera_voidreasonChanging(global::System.Nullable<int> value);
-        partial void Onera_voidreasonChanged();
-        /// <summary>
-        /// There are no comments for Property era_numberofnights in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> era_numberofnights
-        {
-            get
-            {
-                return this._era_numberofnights;
-            }
-            set
-            {
-                this.Onera_numberofnightsChanging(value);
-                this._era_numberofnights = value;
-                this.Onera_numberofnightsChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _era_numberofnights;
-        partial void Onera_numberofnightsChanging(global::System.Nullable<int> value);
-        partial void Onera_numberofnightsChanged();
-        /// <summary>
-        /// There are no comments for Property _era_grouplodgingcityid_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _era_grouplodgingcityid_value
-        {
-            get
-            {
-                return this.__era_grouplodgingcityid_value;
-            }
-            set
-            {
-                this.On_era_grouplodgingcityid_valueChanging(value);
-                this.__era_grouplodgingcityid_value = value;
-                this.On_era_grouplodgingcityid_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __era_grouplodgingcityid_value;
-        partial void On_era_grouplodgingcityid_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_era_grouplodgingcityid_valueChanged();
-        /// <summary>
-        /// There are no comments for Property _ownerid_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _ownerid_value
-        {
-            get
-            {
-                return this.__ownerid_value;
-            }
-            set
-            {
-                this.On_ownerid_valueChanging(value);
-                this.__ownerid_value = value;
-                this.On_ownerid_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __ownerid_value;
-        partial void On_ownerid_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_ownerid_valueChanged();
-        /// <summary>
-        /// There are no comments for Property era_lodgingaddress in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string era_lodgingaddress
-        {
-            get
-            {
-                return this._era_lodgingaddress;
-            }
-            set
-            {
-                this.Onera_lodgingaddressChanging(value);
-                this._era_lodgingaddress = value;
-                this.Onera_lodgingaddressChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _era_lodgingaddress;
-        partial void Onera_lodgingaddressChanging(string value);
-        partial void Onera_lodgingaddressChanged();
-        /// <summary>
-        /// There are no comments for Property era_purchaserofgoods in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string era_purchaserofgoods
-        {
-            get
-            {
-                return this._era_purchaserofgoods;
-            }
-            set
-            {
-                this.Onera_purchaserofgoodsChanging(value);
-                this._era_purchaserofgoods = value;
-                this.Onera_purchaserofgoodsChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _era_purchaserofgoods;
-        partial void Onera_purchaserofgoodsChanging(string value);
-        partial void Onera_purchaserofgoodsChanged();
-        /// <summary>
-        /// There are no comments for Property era_numberofbreakfasts in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> era_numberofbreakfasts
-        {
-            get
-            {
-                return this._era_numberofbreakfasts;
-            }
-            set
-            {
-                this.Onera_numberofbreakfastsChanging(value);
-                this._era_numberofbreakfasts = value;
-                this.Onera_numberofbreakfastsChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _era_numberofbreakfasts;
-        partial void Onera_numberofbreakfastsChanging(global::System.Nullable<int> value);
-        partial void Onera_numberofbreakfastsChanged();
-        /// <summary>
-        /// There are no comments for Property era_evacueesupportid in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> era_evacueesupportid
-        {
-            get
-            {
-                return this._era_evacueesupportid;
-            }
-            set
-            {
-                this.Onera_evacueesupportidChanging(value);
-                this._era_evacueesupportid = value;
-                this.Onera_evacueesupportidChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> _era_evacueesupportid;
-        partial void Onera_evacueesupportidChanging(global::System.Nullable<global::System.Guid> value);
-        partial void Onera_evacueesupportidChanged();
-        /// <summary>
-        /// There are no comments for Property era_numberofdinners in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> era_numberofdinners
-        {
-            get
-            {
-                return this._era_numberofdinners;
-            }
-            set
-            {
-                this.Onera_numberofdinnersChanging(value);
-                this._era_numberofdinners = value;
-                this.Onera_numberofdinnersChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _era_numberofdinners;
-        partial void Onera_numberofdinnersChanging(global::System.Nullable<int> value);
-        partial void Onera_numberofdinnersChanged();
-        /// <summary>
-        /// There are no comments for Property era_numberofmeals in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> era_numberofmeals
-        {
-            get
-            {
-                return this._era_numberofmeals;
-            }
-            set
-            {
-                this.Onera_numberofmealsChanging(value);
-                this._era_numberofmeals = value;
-                this.Onera_numberofmealsChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _era_numberofmeals;
-        partial void Onera_numberofmealsChanging(global::System.Nullable<int> value);
-        partial void Onera_numberofmealsChanged();
-        /// <summary>
-        /// There are no comments for Property _createdonbehalfby_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _createdonbehalfby_value
-        {
-            get
-            {
-                return this.__createdonbehalfby_value;
-            }
-            set
-            {
-                this.On_createdonbehalfby_valueChanging(value);
-                this.__createdonbehalfby_value = value;
-                this.On_createdonbehalfby_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __createdonbehalfby_value;
-        partial void On_createdonbehalfby_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_createdonbehalfby_valueChanged();
-        /// <summary>
-        /// There are no comments for Property _owninguser_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _owninguser_value
-        {
-            get
-            {
-                return this.__owninguser_value;
-            }
-            set
-            {
-                this.On_owninguser_valueChanging(value);
-                this.__owninguser_value = value;
-                this.On_owninguser_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __owninguser_value;
-        partial void On_owninguser_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_owninguser_valueChanged();
-        /// <summary>
-        /// There are no comments for Property modifiedon in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.DateTimeOffset> modifiedon
-        {
-            get
-            {
-                return this._modifiedon;
-            }
-            set
-            {
-                this.OnmodifiedonChanging(value);
-                this._modifiedon = value;
-                this.OnmodifiedonChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.DateTimeOffset> _modifiedon;
-        partial void OnmodifiedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
-        partial void OnmodifiedonChanged();
-        /// <summary>
-        /// There are no comments for Property era_name in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string era_name
-        {
-            get
-            {
-                return this._era_name;
-            }
-            set
-            {
-                this.Onera_nameChanging(value);
-                this._era_name = value;
-                this.Onera_nameChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _era_name;
-        partial void Onera_nameChanging(string value);
-        partial void Onera_nameChanged();
-        /// <summary>
-        /// There are no comments for Property _era_evacuationfileid_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _era_evacuationfileid_value
-        {
-            get
-            {
-                return this.__era_evacuationfileid_value;
-            }
-            set
-            {
-                this.On_era_evacuationfileid_valueChanging(value);
-                this.__era_evacuationfileid_value = value;
-                this.On_era_evacuationfileid_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __era_evacuationfileid_value;
-        partial void On_era_evacuationfileid_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_era_evacuationfileid_valueChanged();
-        /// <summary>
-        /// There are no comments for Property era_lodgingemailaddress in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string era_lodgingemailaddress
-        {
-            get
-            {
-                return this._era_lodgingemailaddress;
-            }
-            set
-            {
-                this.Onera_lodgingemailaddressChanging(value);
-                this._era_lodgingemailaddress = value;
-                this.Onera_lodgingemailaddressChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _era_lodgingemailaddress;
-        partial void Onera_lodgingemailaddressChanging(string value);
-        partial void Onera_lodgingemailaddressChanged();
-        /// <summary>
-        /// There are no comments for Property era_totalamount in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<decimal> era_totalamount
-        {
-            get
-            {
-                return this._era_totalamount;
-            }
-            set
-            {
-                this.Onera_totalamountChanging(value);
-                this._era_totalamount = value;
-                this.Onera_totalamountChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<decimal> _era_totalamount;
-        partial void Onera_totalamountChanging(global::System.Nullable<decimal> value);
-        partial void Onera_totalamountChanged();
-        /// <summary>
-        /// There are no comments for Property era_approveditems in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string era_approveditems
-        {
-            get
-            {
-                return this._era_approveditems;
-            }
-            set
-            {
-                this.Onera_approveditemsChanging(value);
-                this._era_approveditems = value;
-                this.Onera_approveditemsChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _era_approveditems;
-        partial void Onera_approveditemsChanging(string value);
-        partial void Onera_approveditemsChanged();
         /// <summary>
         /// There are no comments for Property timezoneruleversionnumber in the schema.
         /// </summary>
@@ -194312,153 +194004,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void OntimezoneruleversionnumberChanging(global::System.Nullable<int> value);
         partial void OntimezoneruleversionnumberChanged();
         /// <summary>
-        /// There are no comments for Property era_validto in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.DateTimeOffset> era_validto
-        {
-            get
-            {
-                return this._era_validto;
-            }
-            set
-            {
-                this.Onera_validtoChanging(value);
-                this._era_validto = value;
-                this.Onera_validtoChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.DateTimeOffset> _era_validto;
-        partial void Onera_validtoChanging(global::System.Nullable<global::System.DateTimeOffset> value);
-        partial void Onera_validtoChanged();
-        /// <summary>
-        /// There are no comments for Property _era_needsassessmentid_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _era_needsassessmentid_value
-        {
-            get
-            {
-                return this.__era_needsassessmentid_value;
-            }
-            set
-            {
-                this.On_era_needsassessmentid_valueChanging(value);
-                this.__era_needsassessmentid_value = value;
-                this.On_era_needsassessmentid_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __era_needsassessmentid_value;
-        partial void On_era_needsassessmentid_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_era_needsassessmentid_valueChanged();
-        /// <summary>
-        /// There are no comments for Property utcconversiontimezonecode in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> utcconversiontimezonecode
-        {
-            get
-            {
-                return this._utcconversiontimezonecode;
-            }
-            set
-            {
-                this.OnutcconversiontimezonecodeChanging(value);
-                this._utcconversiontimezonecode = value;
-                this.OnutcconversiontimezonecodeChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _utcconversiontimezonecode;
-        partial void OnutcconversiontimezonecodeChanging(global::System.Nullable<int> value);
-        partial void OnutcconversiontimezonecodeChanged();
-        /// <summary>
-        /// There are no comments for Property importsequencenumber in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> importsequencenumber
-        {
-            get
-            {
-                return this._importsequencenumber;
-            }
-            set
-            {
-                this.OnimportsequencenumberChanging(value);
-                this._importsequencenumber = value;
-                this.OnimportsequencenumberChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _importsequencenumber;
-        partial void OnimportsequencenumberChanging(global::System.Nullable<int> value);
-        partial void OnimportsequencenumberChanged();
-        /// <summary>
-        /// There are no comments for Property _era_supplierid_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _era_supplierid_value
-        {
-            get
-            {
-                return this.__era_supplierid_value;
-            }
-            set
-            {
-                this.On_era_supplierid_valueChanging(value);
-                this.__era_supplierid_value = value;
-                this.On_era_supplierid_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __era_supplierid_value;
-        partial void On_era_supplierid_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_era_supplierid_valueChanged();
-        /// <summary>
-        /// There are no comments for Property era_supportdeliverytype in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> era_supportdeliverytype
-        {
-            get
-            {
-                return this._era_supportdeliverytype;
-            }
-            set
-            {
-                this.Onera_supportdeliverytypeChanging(value);
-                this._era_supportdeliverytype = value;
-                this.Onera_supportdeliverytypeChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _era_supportdeliverytype;
-        partial void Onera_supportdeliverytypeChanging(global::System.Nullable<int> value);
-        partial void Onera_supportdeliverytypeChanged();
-        /// <summary>
-        /// There are no comments for Property overriddencreatedon in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.DateTimeOffset> overriddencreatedon
-        {
-            get
-            {
-                return this._overriddencreatedon;
-            }
-            set
-            {
-                this.OnoverriddencreatedonChanging(value);
-                this._overriddencreatedon = value;
-                this.OnoverriddencreatedonChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.DateTimeOffset> _overriddencreatedon;
-        partial void OnoverriddencreatedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
-        partial void OnoverriddencreatedonChanged();
-        /// <summary>
         /// There are no comments for Property _transactioncurrencyid_value in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -194479,300 +194024,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Nullable<global::System.Guid> __transactioncurrencyid_value;
         partial void On_transactioncurrencyid_valueChanging(global::System.Nullable<global::System.Guid> value);
         partial void On_transactioncurrencyid_valueChanged();
-        /// <summary>
-        /// There are no comments for Property statuscode in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> statuscode
-        {
-            get
-            {
-                return this._statuscode;
-            }
-            set
-            {
-                this.OnstatuscodeChanging(value);
-                this._statuscode = value;
-                this.OnstatuscodeChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _statuscode;
-        partial void OnstatuscodeChanging(global::System.Nullable<int> value);
-        partial void OnstatuscodeChanged();
-        /// <summary>
-        /// There are no comments for Property _owningbusinessunit_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _owningbusinessunit_value
-        {
-            get
-            {
-                return this.__owningbusinessunit_value;
-            }
-            set
-            {
-                this.On_owningbusinessunit_valueChanging(value);
-                this.__owningbusinessunit_value = value;
-                this.On_owningbusinessunit_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __owningbusinessunit_value;
-        partial void On_owningbusinessunit_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_owningbusinessunit_valueChanged();
-        /// <summary>
-        /// There are no comments for Property era_lodgingcontactnumber in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string era_lodgingcontactnumber
-        {
-            get
-            {
-                return this._era_lodgingcontactnumber;
-            }
-            set
-            {
-                this.Onera_lodgingcontactnumberChanging(value);
-                this._era_lodgingcontactnumber = value;
-                this.Onera_lodgingcontactnumberChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _era_lodgingcontactnumber;
-        partial void Onera_lodgingcontactnumberChanging(string value);
-        partial void Onera_lodgingcontactnumberChanged();
-        /// <summary>
-        /// There are no comments for Property era_numberoflunches in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> era_numberoflunches
-        {
-            get
-            {
-                return this._era_numberoflunches;
-            }
-            set
-            {
-                this.Onera_numberoflunchesChanging(value);
-                this._era_numberoflunches = value;
-                this.Onera_numberoflunchesChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _era_numberoflunches;
-        partial void Onera_numberoflunchesChanging(global::System.Nullable<int> value);
-        partial void Onera_numberoflunchesChanged();
-        /// <summary>
-        /// There are no comments for Property createdon in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.DateTimeOffset> createdon
-        {
-            get
-            {
-                return this._createdon;
-            }
-            set
-            {
-                this.OncreatedonChanging(value);
-                this._createdon = value;
-                this.OncreatedonChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.DateTimeOffset> _createdon;
-        partial void OncreatedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
-        partial void OncreatedonChanged();
-        /// <summary>
-        /// There are no comments for Property statecode in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> statecode
-        {
-            get
-            {
-                return this._statecode;
-            }
-            set
-            {
-                this.OnstatecodeChanging(value);
-                this._statecode = value;
-                this.OnstatecodeChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _statecode;
-        partial void OnstatecodeChanging(global::System.Nullable<int> value);
-        partial void OnstatecodeChanged();
-        /// <summary>
-        /// There are no comments for Property _modifiedonbehalfby_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _modifiedonbehalfby_value
-        {
-            get
-            {
-                return this.__modifiedonbehalfby_value;
-            }
-            set
-            {
-                this.On_modifiedonbehalfby_valueChanging(value);
-                this.__modifiedonbehalfby_value = value;
-                this.On_modifiedonbehalfby_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __modifiedonbehalfby_value;
-        partial void On_modifiedonbehalfby_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_modifiedonbehalfby_valueChanged();
-        /// <summary>
-        /// There are no comments for Property era_lodgingname in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string era_lodgingname
-        {
-            get
-            {
-                return this._era_lodgingname;
-            }
-            set
-            {
-                this.Onera_lodgingnameChanging(value);
-                this._era_lodgingname = value;
-                this.Onera_lodgingnameChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _era_lodgingname;
-        partial void Onera_lodgingnameChanging(string value);
-        partial void Onera_lodgingnameChanged();
-        /// <summary>
-        /// There are no comments for Property era_supporttype in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> era_supporttype
-        {
-            get
-            {
-                return this._era_supporttype;
-            }
-            set
-            {
-                this.Onera_supporttypeChanging(value);
-                this._era_supporttype = value;
-                this.Onera_supporttypeChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _era_supporttype;
-        partial void Onera_supporttypeChanging(global::System.Nullable<int> value);
-        partial void Onera_supporttypeChanged();
-        /// <summary>
-        /// There are no comments for Property _createdby_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _createdby_value
-        {
-            get
-            {
-                return this.__createdby_value;
-            }
-            set
-            {
-                this.On_createdby_valueChanging(value);
-                this.__createdby_value = value;
-                this.On_createdby_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __createdby_value;
-        partial void On_createdby_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_createdby_valueChanged();
-        /// <summary>
-        /// There are no comments for Property _owningteam_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _owningteam_value
-        {
-            get
-            {
-                return this.__owningteam_value;
-            }
-            set
-            {
-                this.On_owningteam_valueChanging(value);
-                this.__owningteam_value = value;
-                this.On_owningteam_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __owningteam_value;
-        partial void On_owningteam_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_owningteam_valueChanged();
-        /// <summary>
-        /// There are no comments for Property _modifiedby_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _modifiedby_value
-        {
-            get
-            {
-                return this.__modifiedby_value;
-            }
-            set
-            {
-                this.On_modifiedby_valueChanging(value);
-                this.__modifiedby_value = value;
-                this.On_modifiedby_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __modifiedby_value;
-        partial void On_modifiedby_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_modifiedby_valueChanged();
-        /// <summary>
-        /// There are no comments for Property era_numberofrooms in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> era_numberofrooms
-        {
-            get
-            {
-                return this._era_numberofrooms;
-            }
-            set
-            {
-                this.Onera_numberofroomsChanging(value);
-                this._era_numberofrooms = value;
-                this.Onera_numberofroomsChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _era_numberofrooms;
-        partial void Onera_numberofroomsChanging(global::System.Nullable<int> value);
-        partial void Onera_numberofroomsChanged();
-        /// <summary>
-        /// There are no comments for Property _era_supporttypeid_value in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.Guid> _era_supporttypeid_value
-        {
-            get
-            {
-                return this.__era_supporttypeid_value;
-            }
-            set
-            {
-                this.On_era_supporttypeid_valueChanging(value);
-                this.__era_supporttypeid_value = value;
-                this.On_era_supporttypeid_valueChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.Guid> __era_supporttypeid_value;
-        partial void On_era_supporttypeid_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_era_supporttypeid_valueChanged();
         /// <summary>
         /// There are no comments for Property era_fromaddress in the schema.
         /// </summary>
@@ -194795,47 +194046,383 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_fromaddressChanging(string value);
         partial void Onera_fromaddressChanged();
         /// <summary>
-        /// There are no comments for Property era_validfrom in the schema.
+        /// There are no comments for Property _owningbusinessunit_value in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<global::System.DateTimeOffset> era_validfrom
+        public virtual global::System.Nullable<global::System.Guid> _owningbusinessunit_value
         {
             get
             {
-                return this._era_validfrom;
+                return this.__owningbusinessunit_value;
             }
             set
             {
-                this.Onera_validfromChanging(value);
-                this._era_validfrom = value;
-                this.Onera_validfromChanged();
+                this.On_owningbusinessunit_valueChanging(value);
+                this.__owningbusinessunit_value = value;
+                this.On_owningbusinessunit_valueChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<global::System.DateTimeOffset> _era_validfrom;
-        partial void Onera_validfromChanging(global::System.Nullable<global::System.DateTimeOffset> value);
-        partial void Onera_validfromChanged();
+        private global::System.Nullable<global::System.Guid> __owningbusinessunit_value;
+        partial void On_owningbusinessunit_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_owningbusinessunit_valueChanged();
         /// <summary>
-        /// There are no comments for Property exchangerate in the schema.
+        /// There are no comments for Property _era_issuedbyid_value in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<decimal> exchangerate
+        public virtual global::System.Nullable<global::System.Guid> _era_issuedbyid_value
         {
             get
             {
-                return this._exchangerate;
+                return this.__era_issuedbyid_value;
             }
             set
             {
-                this.OnexchangerateChanging(value);
-                this._exchangerate = value;
-                this.OnexchangerateChanged();
+                this.On_era_issuedbyid_valueChanging(value);
+                this.__era_issuedbyid_value = value;
+                this.On_era_issuedbyid_valueChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<decimal> _exchangerate;
-        partial void OnexchangerateChanging(global::System.Nullable<decimal> value);
-        partial void OnexchangerateChanged();
+        private global::System.Nullable<global::System.Guid> __era_issuedbyid_value;
+        partial void On_era_issuedbyid_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_era_issuedbyid_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_lodgingcity in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_lodgingcity
+        {
+            get
+            {
+                return this._era_lodgingcity;
+            }
+            set
+            {
+                this.Onera_lodgingcityChanging(value);
+                this._era_lodgingcity = value;
+                this.Onera_lodgingcityChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_lodgingcity;
+        partial void Onera_lodgingcityChanging(string value);
+        partial void Onera_lodgingcityChanged();
+        /// <summary>
+        /// There are no comments for Property era_name in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_name
+        {
+            get
+            {
+                return this._era_name;
+            }
+            set
+            {
+                this.Onera_nameChanging(value);
+                this._era_name = value;
+                this.Onera_nameChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_name;
+        partial void Onera_nameChanging(string value);
+        partial void Onera_nameChanged();
+        /// <summary>
+        /// There are no comments for Property era_validto in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.DateTimeOffset> era_validto
+        {
+            get
+            {
+                return this._era_validto;
+            }
+            set
+            {
+                this.Onera_validtoChanging(value);
+                this._era_validto = value;
+                this.Onera_validtoChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.DateTimeOffset> _era_validto;
+        partial void Onera_validtoChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void Onera_validtoChanged();
+        /// <summary>
+        /// There are no comments for Property modifiedon in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.DateTimeOffset> modifiedon
+        {
+            get
+            {
+                return this._modifiedon;
+            }
+            set
+            {
+                this.OnmodifiedonChanging(value);
+                this._modifiedon = value;
+                this.OnmodifiedonChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.DateTimeOffset> _modifiedon;
+        partial void OnmodifiedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void OnmodifiedonChanged();
+        /// <summary>
+        /// There are no comments for Property era_numberofdinners in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_numberofdinners
+        {
+            get
+            {
+                return this._era_numberofdinners;
+            }
+            set
+            {
+                this.Onera_numberofdinnersChanging(value);
+                this._era_numberofdinners = value;
+                this.Onera_numberofdinnersChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_numberofdinners;
+        partial void Onera_numberofdinnersChanging(global::System.Nullable<int> value);
+        partial void Onera_numberofdinnersChanged();
+        /// <summary>
+        /// There are no comments for Property era_supporttype in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_supporttype
+        {
+            get
+            {
+                return this._era_supporttype;
+            }
+            set
+            {
+                this.Onera_supporttypeChanging(value);
+                this._era_supporttype = value;
+                this.Onera_supporttypeChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_supporttype;
+        partial void Onera_supporttypeChanging(global::System.Nullable<int> value);
+        partial void Onera_supporttypeChanged();
+        /// <summary>
+        /// There are no comments for Property _ownerid_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _ownerid_value
+        {
+            get
+            {
+                return this.__ownerid_value;
+            }
+            set
+            {
+                this.On_ownerid_valueChanging(value);
+                this.__ownerid_value = value;
+                this.On_ownerid_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __ownerid_value;
+        partial void On_ownerid_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_ownerid_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_totalamount_base in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<decimal> era_totalamount_base
+        {
+            get
+            {
+                return this._era_totalamount_base;
+            }
+            set
+            {
+                this.Onera_totalamount_baseChanging(value);
+                this._era_totalamount_base = value;
+                this.Onera_totalamount_baseChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<decimal> _era_totalamount_base;
+        partial void Onera_totalamount_baseChanging(global::System.Nullable<decimal> value);
+        partial void Onera_totalamount_baseChanged();
+        /// <summary>
+        /// There are no comments for Property _era_needsassessmentid_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _era_needsassessmentid_value
+        {
+            get
+            {
+                return this.__era_needsassessmentid_value;
+            }
+            set
+            {
+                this.On_era_needsassessmentid_valueChanging(value);
+                this.__era_needsassessmentid_value = value;
+                this.On_era_needsassessmentid_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __era_needsassessmentid_value;
+        partial void On_era_needsassessmentid_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_era_needsassessmentid_valueChanged();
+        /// <summary>
+        /// There are no comments for Property _owninguser_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _owninguser_value
+        {
+            get
+            {
+                return this.__owninguser_value;
+            }
+            set
+            {
+                this.On_owninguser_valueChanging(value);
+                this.__owninguser_value = value;
+                this.On_owninguser_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __owninguser_value;
+        partial void On_owninguser_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_owninguser_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_extremewinterconditions in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_extremewinterconditions
+        {
+            get
+            {
+                return this._era_extremewinterconditions;
+            }
+            set
+            {
+                this.Onera_extremewinterconditionsChanging(value);
+                this._era_extremewinterconditions = value;
+                this.Onera_extremewinterconditionsChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_extremewinterconditions;
+        partial void Onera_extremewinterconditionsChanging(global::System.Nullable<int> value);
+        partial void Onera_extremewinterconditionsChanged();
+        /// <summary>
+        /// There are no comments for Property importsequencenumber in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> importsequencenumber
+        {
+            get
+            {
+                return this._importsequencenumber;
+            }
+            set
+            {
+                this.OnimportsequencenumberChanging(value);
+                this._importsequencenumber = value;
+                this.OnimportsequencenumberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _importsequencenumber;
+        partial void OnimportsequencenumberChanging(global::System.Nullable<int> value);
+        partial void OnimportsequencenumberChanged();
+        /// <summary>
+        /// There are no comments for Property era_suppliernote in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_suppliernote
+        {
+            get
+            {
+                return this._era_suppliernote;
+            }
+            set
+            {
+                this.Onera_suppliernoteChanging(value);
+                this._era_suppliernote = value;
+                this.Onera_suppliernoteChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_suppliernote;
+        partial void Onera_suppliernoteChanging(string value);
+        partial void Onera_suppliernoteChanged();
+        /// <summary>
+        /// There are no comments for Property era_lodgingaddress in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_lodgingaddress
+        {
+            get
+            {
+                return this._era_lodgingaddress;
+            }
+            set
+            {
+                this.Onera_lodgingaddressChanging(value);
+                this._era_lodgingaddress = value;
+                this.Onera_lodgingaddressChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_lodgingaddress;
+        partial void Onera_lodgingaddressChanging(string value);
+        partial void Onera_lodgingaddressChanged();
+        /// <summary>
+        /// There are no comments for Property era_numberofmeals in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_numberofmeals
+        {
+            get
+            {
+                return this._era_numberofmeals;
+            }
+            set
+            {
+                this.Onera_numberofmealsChanging(value);
+                this._era_numberofmeals = value;
+                this.Onera_numberofmealsChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_numberofmeals;
+        partial void Onera_numberofmealsChanging(global::System.Nullable<int> value);
+        partial void Onera_numberofmealsChanged();
+        /// <summary>
+        /// There are no comments for Property era_voidreason in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_voidreason
+        {
+            get
+            {
+                return this._era_voidreason;
+            }
+            set
+            {
+                this.Onera_voidreasonChanging(value);
+                this._era_voidreason = value;
+                this.Onera_voidreasonChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_voidreason;
+        partial void Onera_voidreasonChanging(global::System.Nullable<int> value);
+        partial void Onera_voidreasonChanged();
         /// <summary>
         /// There are no comments for Property era_toaddress in the schema.
         /// </summary>
@@ -194879,89 +194466,530 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_billetinglodgingcityChanging(string value);
         partial void Onera_billetinglodgingcityChanged();
         /// <summary>
-        /// There are no comments for Property era_suppliernote in the schema.
+        /// There are no comments for Property _modifiedonbehalfby_value in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string era_suppliernote
+        public virtual global::System.Nullable<global::System.Guid> _modifiedonbehalfby_value
         {
             get
             {
-                return this._era_suppliernote;
+                return this.__modifiedonbehalfby_value;
             }
             set
             {
-                this.Onera_suppliernoteChanging(value);
-                this._era_suppliernote = value;
-                this.Onera_suppliernoteChanged();
+                this.On_modifiedonbehalfby_valueChanging(value);
+                this.__modifiedonbehalfby_value = value;
+                this.On_modifiedonbehalfby_valueChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _era_suppliernote;
-        partial void Onera_suppliernoteChanging(string value);
-        partial void Onera_suppliernoteChanged();
+        private global::System.Nullable<global::System.Guid> __modifiedonbehalfby_value;
+        partial void On_modifiedonbehalfby_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_modifiedonbehalfby_valueChanged();
         /// <summary>
-        /// There are no comments for Property era_totalamount_base in the schema.
+        /// There are no comments for Property era_lodgingcontactnumber in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<decimal> era_totalamount_base
+        public virtual string era_lodgingcontactnumber
         {
             get
             {
-                return this._era_totalamount_base;
+                return this._era_lodgingcontactnumber;
             }
             set
             {
-                this.Onera_totalamount_baseChanging(value);
-                this._era_totalamount_base = value;
-                this.Onera_totalamount_baseChanged();
+                this.Onera_lodgingcontactnumberChanging(value);
+                this._era_lodgingcontactnumber = value;
+                this.Onera_lodgingcontactnumberChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<decimal> _era_totalamount_base;
-        partial void Onera_totalamount_baseChanging(global::System.Nullable<decimal> value);
-        partial void Onera_totalamount_baseChanged();
+        private string _era_lodgingcontactnumber;
+        partial void Onera_lodgingcontactnumberChanging(string value);
+        partial void Onera_lodgingcontactnumberChanged();
         /// <summary>
-        /// There are no comments for Property era_extremewinterconditions in the schema.
+        /// There are no comments for Property era_validfrom in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<int> era_extremewinterconditions
+        public virtual global::System.Nullable<global::System.DateTimeOffset> era_validfrom
         {
             get
             {
-                return this._era_extremewinterconditions;
+                return this._era_validfrom;
             }
             set
             {
-                this.Onera_extremewinterconditionsChanging(value);
-                this._era_extremewinterconditions = value;
-                this.Onera_extremewinterconditionsChanged();
+                this.Onera_validfromChanging(value);
+                this._era_validfrom = value;
+                this.Onera_validfromChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _era_extremewinterconditions;
-        partial void Onera_extremewinterconditionsChanging(global::System.Nullable<int> value);
-        partial void Onera_extremewinterconditionsChanged();
+        private global::System.Nullable<global::System.DateTimeOffset> _era_validfrom;
+        partial void Onera_validfromChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void Onera_validfromChanged();
         /// <summary>
-        /// There are no comments for Property versionnumber in the schema.
+        /// There are no comments for Property statecode in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual global::System.Nullable<long> versionnumber
+        public virtual global::System.Nullable<int> statecode
         {
             get
             {
-                return this._versionnumber;
+                return this._statecode;
             }
             set
             {
-                this.OnversionnumberChanging(value);
-                this._versionnumber = value;
-                this.OnversionnumberChanged();
+                this.OnstatecodeChanging(value);
+                this._statecode = value;
+                this.OnstatecodeChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<long> _versionnumber;
-        partial void OnversionnumberChanging(global::System.Nullable<long> value);
-        partial void OnversionnumberChanged();
+        private global::System.Nullable<int> _statecode;
+        partial void OnstatecodeChanging(global::System.Nullable<int> value);
+        partial void OnstatecodeChanged();
+        /// <summary>
+        /// There are no comments for Property era_numberofnights in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_numberofnights
+        {
+            get
+            {
+                return this._era_numberofnights;
+            }
+            set
+            {
+                this.Onera_numberofnightsChanging(value);
+                this._era_numberofnights = value;
+                this.Onera_numberofnightsChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_numberofnights;
+        partial void Onera_numberofnightsChanging(global::System.Nullable<int> value);
+        partial void Onera_numberofnightsChanged();
+        /// <summary>
+        /// There are no comments for Property era_totalamount in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<decimal> era_totalamount
+        {
+            get
+            {
+                return this._era_totalamount;
+            }
+            set
+            {
+                this.Onera_totalamountChanging(value);
+                this._era_totalamount = value;
+                this.Onera_totalamountChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<decimal> _era_totalamount;
+        partial void Onera_totalamountChanging(global::System.Nullable<decimal> value);
+        partial void Onera_totalamountChanged();
+        /// <summary>
+        /// There are no comments for Property era_supportdeliverytype in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_supportdeliverytype
+        {
+            get
+            {
+                return this._era_supportdeliverytype;
+            }
+            set
+            {
+                this.Onera_supportdeliverytypeChanging(value);
+                this._era_supportdeliverytype = value;
+                this.Onera_supportdeliverytypeChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_supportdeliverytype;
+        partial void Onera_supportdeliverytypeChanging(global::System.Nullable<int> value);
+        partial void Onera_supportdeliverytypeChanged();
+        /// <summary>
+        /// There are no comments for Property era_lodgingemailaddress in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_lodgingemailaddress
+        {
+            get
+            {
+                return this._era_lodgingemailaddress;
+            }
+            set
+            {
+                this.Onera_lodgingemailaddressChanging(value);
+                this._era_lodgingemailaddress = value;
+                this.Onera_lodgingemailaddressChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_lodgingemailaddress;
+        partial void Onera_lodgingemailaddressChanging(string value);
+        partial void Onera_lodgingemailaddressChanged();
+        /// <summary>
+        /// There are no comments for Property _era_supplierid_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _era_supplierid_value
+        {
+            get
+            {
+                return this.__era_supplierid_value;
+            }
+            set
+            {
+                this.On_era_supplierid_valueChanging(value);
+                this.__era_supplierid_value = value;
+                this.On_era_supplierid_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __era_supplierid_value;
+        partial void On_era_supplierid_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_era_supplierid_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_approveditems in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_approveditems
+        {
+            get
+            {
+                return this._era_approveditems;
+            }
+            set
+            {
+                this.Onera_approveditemsChanging(value);
+                this._era_approveditems = value;
+                this.Onera_approveditemsChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_approveditems;
+        partial void Onera_approveditemsChanging(string value);
+        partial void Onera_approveditemsChanged();
+        /// <summary>
+        /// There are no comments for Property _owningteam_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _owningteam_value
+        {
+            get
+            {
+                return this.__owningteam_value;
+            }
+            set
+            {
+                this.On_owningteam_valueChanging(value);
+                this.__owningteam_value = value;
+                this.On_owningteam_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __owningteam_value;
+        partial void On_owningteam_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_owningteam_valueChanged();
+        /// <summary>
+        /// There are no comments for Property _createdby_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _createdby_value
+        {
+            get
+            {
+                return this.__createdby_value;
+            }
+            set
+            {
+                this.On_createdby_valueChanging(value);
+                this.__createdby_value = value;
+                this.On_createdby_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __createdby_value;
+        partial void On_createdby_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_createdby_valueChanged();
+        /// <summary>
+        /// There are no comments for Property utcconversiontimezonecode in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> utcconversiontimezonecode
+        {
+            get
+            {
+                return this._utcconversiontimezonecode;
+            }
+            set
+            {
+                this.OnutcconversiontimezonecodeChanging(value);
+                this._utcconversiontimezonecode = value;
+                this.OnutcconversiontimezonecodeChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _utcconversiontimezonecode;
+        partial void OnutcconversiontimezonecodeChanging(global::System.Nullable<int> value);
+        partial void OnutcconversiontimezonecodeChanged();
+        /// <summary>
+        /// There are no comments for Property exchangerate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<decimal> exchangerate
+        {
+            get
+            {
+                return this._exchangerate;
+            }
+            set
+            {
+                this.OnexchangerateChanging(value);
+                this._exchangerate = value;
+                this.OnexchangerateChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<decimal> _exchangerate;
+        partial void OnexchangerateChanging(global::System.Nullable<decimal> value);
+        partial void OnexchangerateChanged();
+        /// <summary>
+        /// There are no comments for Property era_numberofrooms in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_numberofrooms
+        {
+            get
+            {
+                return this._era_numberofrooms;
+            }
+            set
+            {
+                this.Onera_numberofroomsChanging(value);
+                this._era_numberofrooms = value;
+                this.Onera_numberofroomsChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_numberofrooms;
+        partial void Onera_numberofroomsChanging(global::System.Nullable<int> value);
+        partial void Onera_numberofroomsChanged();
+        /// <summary>
+        /// There are no comments for Property era_lodgingname in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_lodgingname
+        {
+            get
+            {
+                return this._era_lodgingname;
+            }
+            set
+            {
+                this.Onera_lodgingnameChanging(value);
+                this._era_lodgingname = value;
+                this.Onera_lodgingnameChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_lodgingname;
+        partial void Onera_lodgingnameChanging(string value);
+        partial void Onera_lodgingnameChanged();
+        /// <summary>
+        /// There are no comments for Property statuscode in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> statuscode
+        {
+            get
+            {
+                return this._statuscode;
+            }
+            set
+            {
+                this.OnstatuscodeChanging(value);
+                this._statuscode = value;
+                this.OnstatuscodeChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _statuscode;
+        partial void OnstatuscodeChanging(global::System.Nullable<int> value);
+        partial void OnstatuscodeChanged();
+        /// <summary>
+        /// There are no comments for Property era_evacueesupportid in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> era_evacueesupportid
+        {
+            get
+            {
+                return this._era_evacueesupportid;
+            }
+            set
+            {
+                this.Onera_evacueesupportidChanging(value);
+                this._era_evacueesupportid = value;
+                this.Onera_evacueesupportidChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> _era_evacueesupportid;
+        partial void Onera_evacueesupportidChanging(global::System.Nullable<global::System.Guid> value);
+        partial void Onera_evacueesupportidChanged();
+        /// <summary>
+        /// There are no comments for Property _era_supporttypeid_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _era_supporttypeid_value
+        {
+            get
+            {
+                return this.__era_supporttypeid_value;
+            }
+            set
+            {
+                this.On_era_supporttypeid_valueChanging(value);
+                this.__era_supporttypeid_value = value;
+                this.On_era_supporttypeid_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __era_supporttypeid_value;
+        partial void On_era_supporttypeid_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_era_supporttypeid_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_numberofbreakfasts in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_numberofbreakfasts
+        {
+            get
+            {
+                return this._era_numberofbreakfasts;
+            }
+            set
+            {
+                this.Onera_numberofbreakfastsChanging(value);
+                this._era_numberofbreakfasts = value;
+                this.Onera_numberofbreakfastsChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_numberofbreakfasts;
+        partial void Onera_numberofbreakfastsChanging(global::System.Nullable<int> value);
+        partial void Onera_numberofbreakfastsChanged();
+        /// <summary>
+        /// There are no comments for Property overriddencreatedon in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.DateTimeOffset> overriddencreatedon
+        {
+            get
+            {
+                return this._overriddencreatedon;
+            }
+            set
+            {
+                this.OnoverriddencreatedonChanging(value);
+                this._overriddencreatedon = value;
+                this.OnoverriddencreatedonChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.DateTimeOffset> _overriddencreatedon;
+        partial void OnoverriddencreatedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void OnoverriddencreatedonChanged();
+        /// <summary>
+        /// There are no comments for Property _createdonbehalfby_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _createdonbehalfby_value
+        {
+            get
+            {
+                return this.__createdonbehalfby_value;
+            }
+            set
+            {
+                this.On_createdonbehalfby_valueChanging(value);
+                this.__createdonbehalfby_value = value;
+                this.On_createdonbehalfby_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __createdonbehalfby_value;
+        partial void On_createdonbehalfby_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_createdonbehalfby_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_purchaserofgoods in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string era_purchaserofgoods
+        {
+            get
+            {
+                return this._era_purchaserofgoods;
+            }
+            set
+            {
+                this.Onera_purchaserofgoodsChanging(value);
+                this._era_purchaserofgoods = value;
+                this.Onera_purchaserofgoodsChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_purchaserofgoods;
+        partial void Onera_purchaserofgoodsChanging(string value);
+        partial void Onera_purchaserofgoodsChanged();
+        /// <summary>
+        /// There are no comments for Property _era_evacuationfileid_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _era_evacuationfileid_value
+        {
+            get
+            {
+                return this.__era_evacuationfileid_value;
+            }
+            set
+            {
+                this.On_era_evacuationfileid_valueChanging(value);
+                this.__era_evacuationfileid_value = value;
+                this.On_era_evacuationfileid_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __era_evacuationfileid_value;
+        partial void On_era_evacuationfileid_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_era_evacuationfileid_valueChanged();
+        /// <summary>
+        /// There are no comments for Property createdon in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.DateTimeOffset> createdon
+        {
+            get
+            {
+                return this._createdon;
+            }
+            set
+            {
+                this.OncreatedonChanging(value);
+                this._createdon = value;
+                this.OncreatedonChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.DateTimeOffset> _createdon;
+        partial void OncreatedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void OncreatedonChanged();
         /// <summary>
         /// There are no comments for Property era_transportmode in the schema.
         /// </summary>
@@ -194984,26 +195012,89 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_transportmodeChanging(string value);
         partial void Onera_transportmodeChanged();
         /// <summary>
-        /// There are no comments for Property era_lodgingcity in the schema.
+        /// There are no comments for Property _era_grouplodgingcityid_value in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        public virtual string era_lodgingcity
+        public virtual global::System.Nullable<global::System.Guid> _era_grouplodgingcityid_value
         {
             get
             {
-                return this._era_lodgingcity;
+                return this.__era_grouplodgingcityid_value;
             }
             set
             {
-                this.Onera_lodgingcityChanging(value);
-                this._era_lodgingcity = value;
-                this.Onera_lodgingcityChanged();
+                this.On_era_grouplodgingcityid_valueChanging(value);
+                this.__era_grouplodgingcityid_value = value;
+                this.On_era_grouplodgingcityid_valueChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _era_lodgingcity;
-        partial void Onera_lodgingcityChanging(string value);
-        partial void Onera_lodgingcityChanged();
+        private global::System.Nullable<global::System.Guid> __era_grouplodgingcityid_value;
+        partial void On_era_grouplodgingcityid_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_era_grouplodgingcityid_valueChanged();
+        /// <summary>
+        /// There are no comments for Property _modifiedby_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<global::System.Guid> _modifiedby_value
+        {
+            get
+            {
+                return this.__modifiedby_value;
+            }
+            set
+            {
+                this.On_modifiedby_valueChanging(value);
+                this.__modifiedby_value = value;
+                this.On_modifiedby_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> __modifiedby_value;
+        partial void On_modifiedby_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_modifiedby_valueChanged();
+        /// <summary>
+        /// There are no comments for Property versionnumber in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<long> versionnumber
+        {
+            get
+            {
+                return this._versionnumber;
+            }
+            set
+            {
+                this.OnversionnumberChanging(value);
+                this._versionnumber = value;
+                this.OnversionnumberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<long> _versionnumber;
+        partial void OnversionnumberChanging(global::System.Nullable<long> value);
+        partial void OnversionnumberChanged();
+        /// <summary>
+        /// There are no comments for Property era_numberoflunches in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::System.Nullable<int> era_numberoflunches
+        {
+            get
+            {
+                return this._era_numberoflunches;
+            }
+            set
+            {
+                this.Onera_numberoflunchesChanging(value);
+                this._era_numberoflunches = value;
+                this.Onera_numberoflunchesChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_numberoflunches;
+        partial void Onera_numberoflunchesChanging(global::System.Nullable<int> value);
+        partial void Onera_numberoflunchesChanged();
         /// <summary>
         /// There are no comments for Property createdby in the schema.
         /// </summary>
@@ -195487,6 +195578,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_jurisdiction _era_GroupLodgingCityID;
         partial void Onera_GroupLodgingCityIDChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_jurisdiction value);
         partial void Onera_GroupLodgingCityIDChanged();
+        /// <summary>
+        /// There are no comments for Property era_IssuedById in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamuser era_IssuedById
+        {
+            get
+            {
+                return this._era_IssuedById;
+            }
+            set
+            {
+                this.Onera_IssuedByIdChanging(value);
+                this._era_IssuedById = value;
+                this.Onera_IssuedByIdChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamuser _era_IssuedById;
+        partial void Onera_IssuedByIdChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_essteamuser value);
+        partial void Onera_IssuedByIdChanged();
     }
         /// <summary>
         /// There are no comments for era_householdmemberSingle in the schema.
