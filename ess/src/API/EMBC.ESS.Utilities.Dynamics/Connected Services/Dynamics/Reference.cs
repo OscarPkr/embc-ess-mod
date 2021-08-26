@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-// Generation date: 2021-08-19 11:02:12 AM
+// Generation date: 2021-08-26 4:00:58 PM
 namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
 {
         /// <summary>
@@ -9258,6 +9258,15 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                     new global::Microsoft.OData.Client.BodyOperationParameter("LastName", LastName),
                     new global::Microsoft.OData.Client.BodyOperationParameter("DateOfBirth", DateOfBirth),
                     new global::Microsoft.OData.Client.BodyOperationParameter("SearchType", SearchType));
+        }
+        /// <summary>
+        /// There are no comments for era_EvacueeSearchByID in the schema.
+        /// </summary>
+        public virtual global::Microsoft.OData.Client.DataServiceActionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_EvacueeSearchByIDResponse> era_EvacueeSearchByID(string ESSFileGUIDs, string ESSFileNumbers, string RegistrantGUIDs)
+        {
+            return new global::Microsoft.OData.Client.DataServiceActionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_EvacueeSearchByIDResponse>(this, this.BaseUri.OriginalString.Trim('/') + "/era_EvacueeSearchByID", new global::Microsoft.OData.Client.BodyOperationParameter("ESSFileGUIDs", ESSFileGUIDs),
+                    new global::Microsoft.OData.Client.BodyOperationParameter("ESSFileNumbers", ESSFileNumbers),
+                    new global::Microsoft.OData.Client.BodyOperationParameter("RegistrantGUIDs", RegistrantGUIDs));
         }
         /// <summary>
         /// There are no comments for era_SubmitUnauthInvoices in the schema.
@@ -594507,6 +594516,54 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private string _JSONResults;
         partial void OnJSONResultsChanging(string value);
         partial void OnJSONResultsChanged();
+    }
+        /// <summary>
+        /// There are no comments for era_EvacueeSearchByIDResponse in the schema.
+        /// </summary>
+    public partial class era_EvacueeSearchByIDResponse
+    {
+        /// <summary>
+        /// There are no comments for Property JSONResults in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string JSONResults
+        {
+            get
+            {
+                return this._JSONResults;
+            }
+            set
+            {
+                this.OnJSONResultsChanging(value);
+                this._JSONResults = value;
+                this.OnJSONResultsChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _JSONResults;
+        partial void OnJSONResultsChanging(string value);
+        partial void OnJSONResultsChanged();
+        /// <summary>
+        /// There are no comments for Property Message in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual string Message
+        {
+            get
+            {
+                return this._Message;
+            }
+            set
+            {
+                this.OnMessageChanging(value);
+                this._Message = value;
+                this.OnMessageChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _Message;
+        partial void OnMessageChanging(string value);
+        partial void OnMessageChanged();
     }
         /// <summary>
         /// There are no comments for era_SubmitUnauthInvoicesResponse in the schema.
