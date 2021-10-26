@@ -22,7 +22,7 @@ namespace EMBC.ESS.Utilities.Transformation
     {
         public static IServiceCollection AddTransformator(this IServiceCollection services)
         {
-            services.AddTransient<ITransformator, SuperSimpleTransformator>();
+            services.AddTransient<ITransformator, HbsTransformator>();
             return services;
         }
     }
