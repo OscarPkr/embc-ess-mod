@@ -14,8 +14,9 @@ export const options: Options = {
             executor: 'ramping-vus',
             startVUs: 1,
             stages: [
-              { duration: '5m', target: 100 }, //target should be <= MAX_VU
-              { duration: '10m', target: 100 }, //target should be <= MAX_VU
+                { duration: '5m', target: 100 }, //target should be <= MAX_VU
+                { duration: '10m', target: 100 }, //target should be <= MAX_VU
+                { duration: '5m', target: 0 },
             ],
             gracefulRampDown: '5m',
 
@@ -32,6 +33,7 @@ export const options: Options = {
             stages: [
                 { duration: '5m', target: 100 }, //target should be <= MAX_VU
                 { duration: '10m', target: 100 }, //target should be <= MAX_VU
+                { duration: '5m', target: 0 },
             ],
             gracefulRampDown: '5m',
 
@@ -49,6 +51,7 @@ export const options: Options = {
             stages: [
                 { duration: '5m', target: 100 }, //target should be <= MAX_VU
                 { duration: '10m', target: 100 }, //target should be <= MAX_VU
+                { duration: '5m', target: 0 },
             ],
             gracefulRampDown: '5m',
 
@@ -67,10 +70,11 @@ export const options: Options = {
             executor: 'ramping-vus',
             startVUs: 1,
             stages: [
-              { duration: '2m', target: 15 }, //target should be <= MAX_VU
-              { duration: '41m', target: 15 }, //target should be <= MAX_VU
+                { duration: '2m', target: 15 }, //target should be <= MAX_VU
+                { duration: '41m', target: 15 }, //target should be <= MAX_VU
+                { duration: '2m', target: 0 },
             ],
-            gracefulRampDown: '2m',
+            gracefulRampDown: '5m',
 
             // executor: 'per-vu-iterations',
             // vus: 1,
@@ -86,8 +90,9 @@ export const options: Options = {
             stages: [
                 { duration: '2m', target: 15 }, //target should be <= MAX_VU
                 { duration: '41m', target: 15 }, //target should be <= MAX_VU
+                { duration: '2m', target: 0 },
             ],
-            gracefulRampDown: '2m',
+            gracefulRampDown: '5m',
 
             // executor: 'per-vu-iterations',
             // vus: 1,
@@ -97,27 +102,53 @@ export const options: Options = {
     },
 
     thresholds: {
-        'failed form submits': ['rate<0.01'], //Less than 1% are allowed to fail
-        'failed form fetches': ['rate<0.01'],
-        'failed login': ['rate<0.01'],
-        'submit_file': ['p(95)<10000'], // 10s - threshold on submit requests only (in ms)
-        'submit_anonymous': ['p(95)<5000'], // threshold on submit requests only (in ms)
-        'submit_registrant': ['p(95)<10000'], // 10s - threshold on submit requests only (in ms)
-        'submit_supports': ['p(95)<10000'], // 10s - threshold on submit requests only (in ms)
-        'submit_note': ['p(95)<10000'], // 10s - threshold on submit requests only (in ms)
-        'print_request_time': ['p(95)<90000'], // 90s - threshold on print requests only (in ms)
-        'load_time': ['p(95)<6000'], // 6s - threshold on load requests only (in ms)
-        'load_communities': ['p(95)<6000'], // 6s - threshold on load requests only (in ms)
-        'load_file': ['p(95)<6000'], // 6s - threshold on load requests only (in ms)
-        'load_registrant': ['p(95)<6000'], // 6s - threshold on load requests only (in ms)
-        'load_suppliers': ['p(95)<6000'], // 6s - threshold on load requests only (in ms)
-        'search_tasks': ['p(95)<6000'], // 6s - threshold on load requests only (in ms)
-        'search_registrations': ['p(95)<6000'], // 6s - threshold on load requests only (in ms)
+        'reg_failed_to_login': ['rate<0.01'], //Less than 1% are allowed to fail
+        'reg_failed_form_fetches': ['rate<0.01'], //Less than 1% are allowed to fail
+        'reg_failed_form_submits': ['rate<0.01'], //Less than 1% are allowed to fail
+        'reg_submit_file': ['p(95)<10000'], // 10s
+        'reg_submit_anonymous': ['p(95)<10000'], // 10s
+        'reg_submit_profile': ['p(95)<10000'], // 10s
+        'reg_load_time': ['p(95)<10000'], // 10s
+        'reg_load_auth_token': ['p(95)<10000'], // 10s
+        'reg_load_configuration': ['p(95)<10000'], // 10s
+        'reg_load_security_questions': ['p(95)<10000'], // 10s
+        'reg_load_provinces': ['p(95)<10000'], // 10s
+        'reg_load_countries': ['p(95)<10000'], // 10s
+        'reg_load_communities': ['p(95)<10000'], // 10s
+        'reg_load_profile': ['p(95)<10000'], // 10s
+        'reg_load_profile_exists': ['p(95)<10000'], // 10s
+
+        'res_failed_to_login': ['rate<0.01'], // 10s
+        'res_failed_form_fetches': ['rate<0.01'], // 10s
+        'res_failed_form_submits': ['rate<0.01'], // 10s
+        'res_submit_file': ['p(95)<10000'], // 10s
+        'res_submit_registrant': ['p(95)<10000'], // 10s
+        'res_submit_supports': ['p(95)<10000'], // 10s
+        'res_submit_note': ['p(95)<10000'], // 10s
+        'res_print_request_time': ['p(95)<45000'], // 45s
+        'res_load_time': ['p(95)<10000'], // 10s
+        'res_load_member_role': ['p(95)<10000'], // 10s
+        'res_load_member_label': ['p(95)<10000'], // 10s
+        'res_load_auth_token': ['p(95)<10000'], // 10s
+        'res_load_configuration': ['p(95)<10000'], // 10s
+        'res_load_security_questions': ['p(95)<10000'], // 10s
+        'res_load_provinces': ['p(95)<10000'], // 10s
+        'res_load_countries': ['p(95)<10000'], // 10s
+        'res_load_communities': ['p(95)<10000'], // 10s
+        'res_load_file': ['p(95)<10000'], // 10s
+        'res_load_registrant': ['p(95)<10000'], // 10s
+        'res_load_suppliers': ['p(95)<10000'], // 10s
+        'res_search_tasks': ['p(95)<10000'], // 10s
+        'res_search_registrations': ['p(95)<10000'], // 10s
+        'reg_search_registrations_no_result': ['p(95)<10000'], // 10s
     }
 };
 
 export function handleSummary(data: any) {
-    return {
-      "load-test.summary.html": htmlReport(data),
-    };
-  }
+    let dateString = new Date().toLocaleDateString().replace(/\//g, '-');
+    let fileName: string = `load-test.${dateString}.summary.html`;
+    console.log(fileName);
+    let res: any = {};
+    res[fileName] = htmlReport(data);
+    return res;
+}
