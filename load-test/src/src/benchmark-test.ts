@@ -1,30 +1,16 @@
-import { Options, Scenario } from 'k6/options';
-export { RegistrantAnonymousRegistration, RegistrantNewRegistration, RegistrantExistingProfileRegistration } from './registrant-portal-test';
-export { ResponderNewRegistration, ResponderExistingRegistration } from './responder-portal-test';
+import { Options } from 'k6/options';
+export { RegistrantAnonymousRegistration, RegistrantNewRegistration, RegistrantExistingProfileRegistration } from './registrant-portal-scripts';
+export { ResponderNewRegistration, ResponderExistingRegistration } from './responder-portal-scripts';
 
 // @ts-ignore
 import { htmlReport } from "https://raw.githubusercontent.com/benc-uk/k6-reporter/main/dist/bundle.js";
+import { getExecutionType, getSummaryFileDescriptor } from './utilities';
 
-let TARGET_VUS = parseInt(__ENV.VUS || "1");
-let TARGET_ITERATIONS = parseInt(__ENV.ITERS || "1");
-
-let type_name = `${TARGET_VUS}-VUS`;
-
-let execution_type: Scenario = {
-    executor: 'constant-vus',
-    vus: TARGET_VUS,
-    duration: '5m',
-};
-
-if (__ENV.ITERS) {
-    execution_type = {
-        executor: 'per-vu-iterations',
-        vus: TARGET_VUS,
-        iterations: TARGET_ITERATIONS,
-        maxDuration: '1h30m',
-    };
-    type_name += `-${TARGET_ITERATIONS}-ITERS`;
+//benchmark default to 5m duration
+if (!__ENV.ITERS) {
+    __ENV.DUR = '5m';
 }
+let execution_type = getExecutionType();
 
 export const options: Options = {
     scenarios: {
@@ -61,7 +47,7 @@ export const options: Options = {
         'reg_submit_file': ['p(95)<10000'], // 10s
         'reg_submit_anonymous': ['p(95)<10000'], // 10s
         'reg_submit_profile': ['p(95)<10000'], // 10s
-        'reg_load_time': ['p(95)<10000'], // 10s
+        'res_load_html_time': ['p(95)<10000'], // 10s
         'reg_load_auth_token': ['p(95)<10000'], // 10s
         'reg_load_configuration': ['p(95)<10000'], // 10s
         'reg_load_security_questions': ['p(95)<10000'], // 10s
@@ -99,8 +85,8 @@ export const options: Options = {
 };
 
 export function handleSummary(data: any) {
-    let fileName: string = `benchmark.${type_name}.summary.html`;
-    console.log(fileName);
+    let dateString = new Date().toLocaleString().replace(/[\/:]/g, '-').replace(/,/g, '');
+    let fileName: string = `benchmark.${getSummaryFileDescriptor()}.${dateString}.summary.html`;
     let res: any = {};
     res[fileName] = htmlReport(data);
     return res;
