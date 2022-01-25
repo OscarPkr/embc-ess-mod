@@ -1,10 +1,12 @@
 import { Options } from 'k6/options';
 export { RegistrantAnonymousRegistration, RegistrantNewRegistration, RegistrantExistingProfileRegistration } from './registrant-portal-scripts';
 export { ResponderNewRegistration, ResponderExistingRegistration } from './responder-portal-scripts';
+import { setUseRandomWaitTime, getSummaryRes } from './utilities';
 
 // @ts-ignore
 import { htmlReport } from "https://raw.githubusercontent.com/benc-uk/k6-reporter/main/dist/bundle.js";
-import { setUseRandomWaitTime } from './utilities';
+// @ts-ignore
+import { jUnit, textSummary } from 'https://jslib.k6.io/k6-summary/0.0.1/index.js';
 
 export const options: Options = {
     scenarios: {
@@ -147,10 +149,8 @@ export const options: Options = {
 
 setUseRandomWaitTime(true);
 
+const TEST_TYPE = "load-test";
+
 export function handleSummary(data: any) {
-    let dateString = new Date().toLocaleString().replace(/[\/:]/g, '-').replace(/,/g, '');
-    let fileName: string = `load-test.${dateString}.summary.html`;
-    let res: any = {};
-    res[fileName] = htmlReport(data);
-    return res;
+    return getSummaryRes(TEST_TYPE, data);
 }
