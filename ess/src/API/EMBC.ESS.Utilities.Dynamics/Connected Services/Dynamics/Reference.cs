@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-// Generation date: 2022-01-28 1:21:28 PM
+// Generation date: 2022-01-28 4:06:07 PM
 namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
 {
     /// <summary>
@@ -214576,27 +214576,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void OntimezoneruleversionnumberChanging(global::System.Nullable<int> value);
         partial void OntimezoneruleversionnumberChanged();
         /// <summary>
-        /// There are no comments for Property era_numberofevacueesforsupport in the schema.
+        /// There are no comments for Property statecode in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
 
-        public virtual global::System.Nullable<int> era_numberofevacueesforsupport
+        public virtual global::System.Nullable<int> statecode
         {
             get
             {
-                return this._era_numberofevacueesforsupport;
+                return this._statecode;
             }
             set
             {
-                this.Onera_numberofevacueesforsupportChanging(value);
-                this._era_numberofevacueesforsupport = value;
-                this.Onera_numberofevacueesforsupportChanged();
+                this.OnstatecodeChanging(value);
+                this._statecode = value;
+                this.OnstatecodeChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _era_numberofevacueesforsupport;
-        partial void Onera_numberofevacueesforsupportChanging(global::System.Nullable<int> value);
-        partial void Onera_numberofevacueesforsupportChanged();
+        private global::System.Nullable<int> _statecode;
+        partial void OnstatecodeChanging(global::System.Nullable<int> value);
+        partial void OnstatecodeChanged();
         /// <summary>
         /// There are no comments for Property _transactioncurrencyid_value in the schema.
         /// </summary>
@@ -214707,6 +214707,28 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private string _era_lodgingcity;
         partial void Onera_lodgingcityChanging(string value);
         partial void Onera_lodgingcityChanged();
+        /// <summary>
+        /// There are no comments for Property era_numberofevacueesforsupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+
+        public virtual global::System.Nullable<int> era_numberofevacueesforsupport
+        {
+            get
+            {
+                return this._era_numberofevacueesforsupport;
+            }
+            set
+            {
+                this.Onera_numberofevacueesforsupportChanging(value);
+                this._era_numberofevacueesforsupport = value;
+                this.Onera_numberofevacueesforsupportChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<int> _era_numberofevacueesforsupport;
+        partial void Onera_numberofevacueesforsupportChanging(global::System.Nullable<int> value);
+        partial void Onera_numberofevacueesforsupportChanged();
         /// <summary>
         /// There are no comments for Property _modifiedby_value in the schema.
         /// </summary>
@@ -214950,27 +214972,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_extremewinterconditionsChanging(global::System.Nullable<int> value);
         partial void Onera_extremewinterconditionsChanged();
         /// <summary>
-        /// There are no comments for Property era_supportdeliverytype in the schema.
+        /// There are no comments for Property importsequencenumber in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
 
-        public virtual global::System.Nullable<int> era_supportdeliverytype
+        public virtual global::System.Nullable<int> importsequencenumber
         {
             get
             {
-                return this._era_supportdeliverytype;
+                return this._importsequencenumber;
             }
             set
             {
-                this.Onera_supportdeliverytypeChanging(value);
-                this._era_supportdeliverytype = value;
-                this.Onera_supportdeliverytypeChanged();
+                this.OnimportsequencenumberChanging(value);
+                this._importsequencenumber = value;
+                this.OnimportsequencenumberChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _era_supportdeliverytype;
-        partial void Onera_supportdeliverytypeChanging(global::System.Nullable<int> value);
-        partial void Onera_supportdeliverytypeChanged();
+        private global::System.Nullable<int> _importsequencenumber;
+        partial void OnimportsequencenumberChanging(global::System.Nullable<int> value);
+        partial void OnimportsequencenumberChanged();
         /// <summary>
         /// There are no comments for Property era_suppliernote in the schema.
         /// </summary>
@@ -215170,27 +215192,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_validfromChanging(global::System.Nullable<global::System.DateTimeOffset> value);
         partial void Onera_validfromChanged();
         /// <summary>
-        /// There are no comments for Property statecode in the schema.
+        /// There are no comments for Property era_paperreferralcompletedon in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
 
-        public virtual global::System.Nullable<int> statecode
+        public virtual global::System.Nullable<global::System.DateTimeOffset> era_paperreferralcompletedon
         {
             get
             {
-                return this._statecode;
+                return this._era_paperreferralcompletedon;
             }
             set
             {
-                this.OnstatecodeChanging(value);
-                this._statecode = value;
-                this.OnstatecodeChanged();
+                this.Onera_paperreferralcompletedonChanging(value);
+                this._era_paperreferralcompletedon = value;
+                this.Onera_paperreferralcompletedonChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _statecode;
-        partial void OnstatecodeChanging(global::System.Nullable<int> value);
-        partial void OnstatecodeChanged();
+        private global::System.Nullable<global::System.DateTimeOffset> _era_paperreferralcompletedon;
+        partial void Onera_paperreferralcompletedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void Onera_paperreferralcompletedonChanged();
         /// <summary>
         /// There are no comments for Property era_numberofnights in the schema.
         /// </summary>
@@ -215236,27 +215258,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_totalamountChanging(global::System.Nullable<decimal> value);
         partial void Onera_totalamountChanged();
         /// <summary>
-        /// There are no comments for Property era_paperreferralcompletedon in the schema.
+        /// There are no comments for Property era_supportdeliverytype in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
 
-        public virtual string era_paperreferralcompletedon
+        public virtual global::System.Nullable<int> era_supportdeliverytype
         {
             get
             {
-                return this._era_paperreferralcompletedon;
+                return this._era_supportdeliverytype;
             }
             set
             {
-                this.Onera_paperreferralcompletedonChanging(value);
-                this._era_paperreferralcompletedon = value;
-                this.Onera_paperreferralcompletedonChanged();
+                this.Onera_supportdeliverytypeChanging(value);
+                this._era_supportdeliverytype = value;
+                this.Onera_supportdeliverytypeChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _era_paperreferralcompletedon;
-        partial void Onera_paperreferralcompletedonChanging(string value);
-        partial void Onera_paperreferralcompletedonChanged();
+        private global::System.Nullable<int> _era_supportdeliverytype;
+        partial void Onera_supportdeliverytypeChanging(global::System.Nullable<int> value);
+        partial void Onera_supportdeliverytypeChanged();
         /// <summary>
         /// There are no comments for Property era_lodgingemailaddress in the schema.
         /// </summary>
@@ -215301,28 +215323,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Nullable<global::System.Guid> __era_supplierid_value;
         partial void On_era_supplierid_valueChanging(global::System.Nullable<global::System.Guid> value);
         partial void On_era_supplierid_valueChanged();
-        /// <summary>
-        /// There are no comments for Property importsequencenumber in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-
-        public virtual global::System.Nullable<int> importsequencenumber
-        {
-            get
-            {
-                return this._importsequencenumber;
-            }
-            set
-            {
-                this.OnimportsequencenumberChanging(value);
-                this._importsequencenumber = value;
-                this.OnimportsequencenumberChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<int> _importsequencenumber;
-        partial void OnimportsequencenumberChanging(global::System.Nullable<int> value);
-        partial void OnimportsequencenumberChanged();
         /// <summary>
         /// There are no comments for Property era_approveditems in the schema.
         /// </summary>
