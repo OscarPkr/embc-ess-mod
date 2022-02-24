@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-// Generation date: 2022-01-28 4:06:07 PM
+// Generation date: 2022-02-24 11:20:35 AM
 namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
 {
     /// <summary>
@@ -211260,6 +211260,28 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Nullable<global::System.Guid> __owningbusinessunit_value;
         partial void On_owningbusinessunit_valueChanging(global::System.Nullable<global::System.Guid> value);
         partial void On_owningbusinessunit_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_interviewername in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+
+        public virtual string era_interviewername
+        {
+            get
+            {
+                return this._era_interviewername;
+            }
+            set
+            {
+                this.Onera_interviewernameChanging(value);
+                this._era_interviewername = value;
+                this.Onera_interviewernameChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private string _era_interviewername;
+        partial void Onera_interviewernameChanging(string value);
+        partial void Onera_interviewernameChanged();
         /// <summary>
         /// There are no comments for Property era_totalhouseholdanimals_date in the schema.
         /// </summary>
