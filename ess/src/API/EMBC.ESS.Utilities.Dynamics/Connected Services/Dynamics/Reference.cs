@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-// Generation date: 2022-03-31 2:51:22 PM
+// Generation date: 2022-04-01 3:34:34 PM
 namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
 {
     /// <summary>
@@ -17160,6 +17160,7 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         </NavigationProperty>
         <NavigationProperty Name=""era_evacueesupport_QueueItems"" Type=""Collection(mscrm.queueitem)"" Partner=""objectid_era_evacueesupport"" />
         <NavigationProperty Name=""era_era_evacueesupport_era_supportflag_EvacueeSupport"" Type=""Collection(mscrm.era_supportflag)"" Partner=""era_EvacueeSupport"" />
+        <NavigationProperty Name=""era_era_evacueesupport_era_supportflag_SupportDuplicate"" Type=""Collection(mscrm.era_supportflag)"" Partner=""era_SupportDuplicate"" />
       </EntityType>
       <EntityType Name=""era_householdmember"" BaseType=""mscrm.crmbaseentity"">
         <Key>
@@ -18149,24 +18150,26 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         </Key>
         <Property Name=""_owningbusinessunit_value"" Type=""Edm.Guid"" />
         <Property Name=""_owningteam_value"" Type=""Edm.Guid"" />
+        <Property Name=""_era_evacueesupport_value"" Type=""Edm.Guid"" />
         <Property Name=""_modifiedby_value"" Type=""Edm.Guid"" />
         <Property Name=""_createdby_value"" Type=""Edm.Guid"" />
         <Property Name=""modifiedon"" Type=""Edm.DateTimeOffset"" />
         <Property Name=""era_name"" Type=""Edm.String"" Unicode=""false"" />
+        <Property Name=""_era_supportduplicate_value"" Type=""Edm.Guid"" />
         <Property Name=""versionnumber"" Type=""Edm.Int64"" />
         <Property Name=""era_supportflagid"" Type=""Edm.Guid"" />
         <Property Name=""_ownerid_value"" Type=""Edm.Guid"" />
         <Property Name=""_modifiedonbehalfby_value"" Type=""Edm.Guid"" />
-        <Property Name=""_era_evacueesupport_value"" Type=""Edm.Guid"" />
+        <Property Name=""importsequencenumber"" Type=""Edm.Int32"" />
         <Property Name=""statecode"" Type=""Edm.Int32"" />
         <Property Name=""timezoneruleversionnumber"" Type=""Edm.Int32"" />
         <Property Name=""statuscode"" Type=""Edm.Int32"" />
         <Property Name=""_owninguser_value"" Type=""Edm.Guid"" />
         <Property Name=""era_description"" Type=""Edm.String"" Unicode=""false"" />
         <Property Name=""_era_flagtype_value"" Type=""Edm.Guid"" />
-        <Property Name=""importsequencenumber"" Type=""Edm.Int32"" />
         <Property Name=""createdon"" Type=""Edm.DateTimeOffset"" />
         <Property Name=""overriddencreatedon"" Type=""Edm.DateTimeOffset"" />
+        <Property Name=""era_amountoverrider"" Type=""Edm.String"" Unicode=""false"" />
         <Property Name=""utcconversiontimezonecode"" Type=""Edm.Int32"" />
         <Property Name=""_createdonbehalfby_value"" Type=""Edm.Guid"" />
         <NavigationProperty Name=""createdby"" Type=""mscrm.systemuser"" Nullable=""false"" Partner=""lk_era_supportflag_createdby"">
@@ -18206,6 +18209,9 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         </NavigationProperty>
         <NavigationProperty Name=""era_EvacueeSupport"" Type=""mscrm.era_evacueesupport"" Nullable=""false"" Partner=""era_era_evacueesupport_era_supportflag_EvacueeSupport"">
           <ReferentialConstraint Property=""_era_evacueesupport_value"" ReferencedProperty=""era_evacueesupportid"" />
+        </NavigationProperty>
+        <NavigationProperty Name=""era_SupportDuplicate"" Type=""mscrm.era_evacueesupport"" Nullable=""false"" Partner=""era_era_evacueesupport_era_supportflag_SupportDuplicate"">
+          <ReferentialConstraint Property=""_era_supportduplicate_value"" ReferencedProperty=""era_evacueesupportid"" />
         </NavigationProperty>
       </EntityType>
       <EntityType Name=""era_supportflagtype"" BaseType=""mscrm.crmbaseentity"">
@@ -41303,6 +41309,7 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
           <NavigationPropertyBinding Path=""era_PayeeId"" Target=""contacts"" />
           <NavigationPropertyBinding Path=""era_evacueesupport_QueueItems"" Target=""queueitems"" />
           <NavigationPropertyBinding Path=""era_era_evacueesupport_era_supportflag_EvacueeSupport"" Target=""era_supportflags"" />
+          <NavigationPropertyBinding Path=""era_era_evacueesupport_era_supportflag_SupportDuplicate"" Target=""era_supportflags"" />
         </EntitySet>
         <EntitySet Name=""era_householdmembers"" EntityType=""Microsoft.Dynamics.CRM.era_householdmember"">
           <NavigationPropertyBinding Path=""createdby"" Target=""systemusers"" />
@@ -41636,6 +41643,7 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
           <NavigationPropertyBinding Path=""era_supportflag_PrincipalObjectAttributeAccesses"" Target=""principalobjectattributeaccessset"" />
           <NavigationPropertyBinding Path=""era_FlagType"" Target=""era_supportflagtypes"" />
           <NavigationPropertyBinding Path=""era_EvacueeSupport"" Target=""era_evacueesupports"" />
+          <NavigationPropertyBinding Path=""era_SupportDuplicate"" Target=""era_evacueesupports"" />
         </EntitySet>
         <EntitySet Name=""era_supportflagtypes"" EntityType=""Microsoft.Dynamics.CRM.era_supportflagtype"">
           <NavigationPropertyBinding Path=""createdby"" Target=""systemusers"" />
@@ -248911,6 +248919,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
         private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supportflag> _era_era_evacueesupport_era_supportflag_EvacueeSupport;
+        /// <summary>
+        /// There are no comments for era_era_evacueesupport_era_supportflag_SupportDuplicate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supportflag> era_era_evacueesupport_era_supportflag_SupportDuplicate
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_era_evacueesupport_era_supportflag_SupportDuplicate == null))
+                {
+                    this._era_era_evacueesupport_era_supportflag_SupportDuplicate = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supportflag>(GetPath("era_era_evacueesupport_era_supportflag_SupportDuplicate"));
+                }
+                return this._era_era_evacueesupport_era_supportflag_SupportDuplicate;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supportflag> _era_era_evacueesupport_era_supportflag_SupportDuplicate;
     }
     /// <summary>
     /// There are no comments for era_evacueesupport in the schema.
@@ -250924,6 +250953,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supportflag> _era_era_evacueesupport_era_supportflag_EvacueeSupport = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supportflag>();
         partial void Onera_era_evacueesupport_era_supportflag_EvacueeSupportChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supportflag> value);
         partial void Onera_era_evacueesupport_era_supportflag_EvacueeSupportChanged();
+        /// <summary>
+        /// There are no comments for Property era_era_evacueesupport_era_supportflag_SupportDuplicate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supportflag> era_era_evacueesupport_era_supportflag_SupportDuplicate
+        {
+            get
+            {
+                return this._era_era_evacueesupport_era_supportflag_SupportDuplicate;
+            }
+            set
+            {
+                this.Onera_era_evacueesupport_era_supportflag_SupportDuplicateChanging(value);
+                this._era_era_evacueesupport_era_supportflag_SupportDuplicate = value;
+                this.Onera_era_evacueesupport_era_supportflag_SupportDuplicateChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supportflag> _era_era_evacueesupport_era_supportflag_SupportDuplicate = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supportflag>();
+        partial void Onera_era_evacueesupport_era_supportflag_SupportDuplicateChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supportflag> value);
+        partial void Onera_era_evacueesupport_era_supportflag_SupportDuplicateChanged();
     }
     /// <summary>
     /// There are no comments for era_householdmemberSingle in the schema.
@@ -273061,6 +273111,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle _era_EvacueeSupport;
+        /// <summary>
+        /// There are no comments for era_SupportDuplicate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle era_SupportDuplicate
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_SupportDuplicate == null))
+                {
+                    this._era_SupportDuplicate = new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle(this.Context, GetPath("era_SupportDuplicate"));
+                }
+                return this._era_SupportDuplicate;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupportSingle _era_SupportDuplicate;
     }
     /// <summary>
     /// There are no comments for era_supportflag in the schema.
@@ -273084,6 +273155,7 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <param name="owningbusinessunit">Initial value of owningbusinessunit.</param>
         /// <param name="era_FlagType">Initial value of era_FlagType.</param>
         /// <param name="era_EvacueeSupport">Initial value of era_EvacueeSupport.</param>
+        /// <param name="era_SupportDuplicate">Initial value of era_SupportDuplicate.</param>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
         public static era_supportflag Createera_supportflag(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser createdby, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser createdonbehalfby, 
@@ -273094,7 +273166,8 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.principal ownerid, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.businessunit owningbusinessunit, 
                     global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_supportflagtype era_FlagType, 
-                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport era_EvacueeSupport)
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport era_EvacueeSupport, 
+                    global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport era_SupportDuplicate)
         {
             era_supportflag era_supportflag = new era_supportflag();
             if ((createdby == null))
@@ -273147,6 +273220,11 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
                 throw new global::System.ArgumentNullException("era_EvacueeSupport");
             }
             era_supportflag.era_EvacueeSupport = era_EvacueeSupport;
+            if ((era_SupportDuplicate == null))
+            {
+                throw new global::System.ArgumentNullException("era_SupportDuplicate");
+            }
+            era_supportflag.era_SupportDuplicate = era_SupportDuplicate;
             return era_supportflag;
         }
         /// <summary>
@@ -273191,6 +273269,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Nullable<global::System.Guid> __owningteam_value;
         partial void On_owningteam_valueChanging(global::System.Nullable<global::System.Guid> value);
         partial void On_owningteam_valueChanged();
+        /// <summary>
+        /// There are no comments for Property _era_evacueesupport_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public global::System.Nullable<global::System.Guid> _era_evacueesupport_value
+        {
+            get
+            {
+                return this.__era_evacueesupport_value;
+            }
+            set
+            {
+                this.On_era_evacueesupport_valueChanging(value);
+                this.__era_evacueesupport_value = value;
+                this.On_era_evacueesupport_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private global::System.Nullable<global::System.Guid> __era_evacueesupport_value;
+        partial void On_era_evacueesupport_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_era_evacueesupport_valueChanged();
         /// <summary>
         /// There are no comments for Property _modifiedby_value in the schema.
         /// </summary>
@@ -273276,6 +273375,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_nameChanging(string value);
         partial void Onera_nameChanged();
         /// <summary>
+        /// There are no comments for Property _era_supportduplicate_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public global::System.Nullable<global::System.Guid> _era_supportduplicate_value
+        {
+            get
+            {
+                return this.__era_supportduplicate_value;
+            }
+            set
+            {
+                this.On_era_supportduplicate_valueChanging(value);
+                this.__era_supportduplicate_value = value;
+                this.On_era_supportduplicate_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private global::System.Nullable<global::System.Guid> __era_supportduplicate_value;
+        partial void On_era_supportduplicate_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_era_supportduplicate_valueChanged();
+        /// <summary>
         /// There are no comments for Property versionnumber in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
@@ -273360,26 +273480,26 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void On_modifiedonbehalfby_valueChanging(global::System.Nullable<global::System.Guid> value);
         partial void On_modifiedonbehalfby_valueChanged();
         /// <summary>
-        /// There are no comments for Property _era_evacueesupport_value in the schema.
+        /// There are no comments for Property importsequencenumber in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
-        public global::System.Nullable<global::System.Guid> _era_evacueesupport_value
+        public global::System.Nullable<int> importsequencenumber
         {
             get
             {
-                return this.__era_evacueesupport_value;
+                return this._importsequencenumber;
             }
             set
             {
-                this.On_era_evacueesupport_valueChanging(value);
-                this.__era_evacueesupport_value = value;
-                this.On_era_evacueesupport_valueChanged();
+                this.OnimportsequencenumberChanging(value);
+                this._importsequencenumber = value;
+                this.OnimportsequencenumberChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
-        private global::System.Nullable<global::System.Guid> __era_evacueesupport_value;
-        partial void On_era_evacueesupport_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_era_evacueesupport_valueChanged();
+        private global::System.Nullable<int> _importsequencenumber;
+        partial void OnimportsequencenumberChanging(global::System.Nullable<int> value);
+        partial void OnimportsequencenumberChanged();
         /// <summary>
         /// There are no comments for Property statecode in the schema.
         /// </summary>
@@ -273507,27 +273627,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void On_era_flagtype_valueChanging(global::System.Nullable<global::System.Guid> value);
         partial void On_era_flagtype_valueChanged();
         /// <summary>
-        /// There are no comments for Property importsequencenumber in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
-        public global::System.Nullable<int> importsequencenumber
-        {
-            get
-            {
-                return this._importsequencenumber;
-            }
-            set
-            {
-                this.OnimportsequencenumberChanging(value);
-                this._importsequencenumber = value;
-                this.OnimportsequencenumberChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
-        private global::System.Nullable<int> _importsequencenumber;
-        partial void OnimportsequencenumberChanging(global::System.Nullable<int> value);
-        partial void OnimportsequencenumberChanged();
-        /// <summary>
         /// There are no comments for Property createdon in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
@@ -273569,6 +273668,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Nullable<global::System.DateTimeOffset> _overriddencreatedon;
         partial void OnoverriddencreatedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
         partial void OnoverriddencreatedonChanged();
+        /// <summary>
+        /// There are no comments for Property era_amountoverrider in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public string era_amountoverrider
+        {
+            get
+            {
+                return this._era_amountoverrider;
+            }
+            set
+            {
+                this.Onera_amountoverriderChanging(value);
+                this._era_amountoverrider = value;
+                this.Onera_amountoverriderChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private string _era_amountoverrider;
+        partial void Onera_amountoverriderChanging(string value);
+        partial void Onera_amountoverriderChanged();
         /// <summary>
         /// There are no comments for Property utcconversiontimezonecode in the schema.
         /// </summary>
@@ -273989,6 +274109,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport _era_EvacueeSupport;
         partial void Onera_EvacueeSupportChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport value);
         partial void Onera_EvacueeSupportChanged();
+        /// <summary>
+        /// There are no comments for Property era_SupportDuplicate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport era_SupportDuplicate
+        {
+            get
+            {
+                return this._era_SupportDuplicate;
+            }
+            set
+            {
+                this.Onera_SupportDuplicateChanging(value);
+                this._era_SupportDuplicate = value;
+                this.Onera_SupportDuplicateChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport _era_SupportDuplicate;
+        partial void Onera_SupportDuplicateChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport value);
+        partial void Onera_SupportDuplicateChanged();
     }
     /// <summary>
     /// There are no comments for era_supportflagtypeSingle in the schema.
