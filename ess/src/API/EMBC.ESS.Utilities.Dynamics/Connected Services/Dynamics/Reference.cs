@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-// Generation date: 2022-04-29 9:24:16 AM
+// Generation date: 2022-05-17 12:24:14 PM
 namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
 {
     /// <summary>
@@ -1751,6 +1751,23 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
         private global::Microsoft.OData.Client.DataServiceQuery<era_era_etransfertransaction_era_evacueesup> _era_era_etransfertransaction_era_evacueesupset;
+        /// <summary>
+        /// There are no comments for era_era_evacueesupport_era_etransfertransacset in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public global::Microsoft.OData.Client.DataServiceQuery<era_era_evacueesupport_era_etransfertransac> era_era_evacueesupport_era_etransfertransacset
+        {
+            get
+            {
+                if ((this._era_era_evacueesupport_era_etransfertransacset == null))
+                {
+                    this._era_era_evacueesupport_era_etransfertransacset = base.CreateQuery<era_era_evacueesupport_era_etransfertransac>("era_era_evacueesupport_era_etransfertransacset");
+                }
+                return this._era_era_evacueesupport_era_etransfertransacset;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private global::Microsoft.OData.Client.DataServiceQuery<era_era_evacueesupport_era_etransfertransac> _era_era_evacueesupport_era_etransfertransacset;
         /// <summary>
         /// There are no comments for era_era_householdmember_era_evacueesupportset in the schema.
         /// </summary>
@@ -6469,6 +6486,14 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         public void AddToera_era_etransfertransaction_era_evacueesupset(era_era_etransfertransaction_era_evacueesup era_era_etransfertransaction_era_evacueesup)
         {
             base.AddObject("era_era_etransfertransaction_era_evacueesupset", era_era_etransfertransaction_era_evacueesup);
+        }
+        /// <summary>
+        /// There are no comments for era_era_evacueesupport_era_etransfertransacset in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public void AddToera_era_evacueesupport_era_etransfertransacset(era_era_evacueesupport_era_etransfertransac era_era_evacueesupport_era_etransfertransac)
+        {
+            base.AddObject("era_era_evacueesupport_era_etransfertransacset", era_era_evacueesupport_era_etransfertransac);
         }
         /// <summary>
         /// There are no comments for era_era_householdmember_era_evacueesupportset in the schema.
@@ -16503,6 +16528,15 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         <Property Name=""era_etransfertransactionid"" Type=""Edm.Guid"" />
         <Property Name=""versionnumber"" Type=""Edm.Int64"" />
       </EntityType>
+      <EntityType Name=""era_era_evacueesupport_era_etransfertransac"" BaseType=""mscrm.crmbaseentity"">
+        <Key>
+          <PropertyRef Name=""era_era_evacueesupport_era_etransfertransacid"" />
+        </Key>
+        <Property Name=""era_era_evacueesupport_era_etransfertransacid"" Type=""Edm.Guid"" />
+        <Property Name=""era_evacueesupportid"" Type=""Edm.Guid"" />
+        <Property Name=""era_etransfertransactionid"" Type=""Edm.Guid"" />
+        <Property Name=""versionnumber"" Type=""Edm.Int64"" />
+      </EntityType>
       <EntityType Name=""era_era_householdmember_era_evacueesupport"" BaseType=""mscrm.crmbaseentity"">
         <Key>
           <PropertyRef Name=""era_era_householdmember_era_evacueesupportid"" />
@@ -17050,11 +17084,13 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
           <PropertyRef Name=""era_etransfertransactionid"" />
         </Key>
         <Property Name=""era_etransfertransactionid"" Type=""Edm.Guid"" />
+        <Property Name=""_era_payee_value"" Type=""Edm.Guid"" />
         <Property Name=""era_casresponsedate"" Type=""Edm.DateTimeOffset"" />
         <Property Name=""overriddencreatedon"" Type=""Edm.DateTimeOffset"" />
         <Property Name=""era_processingresponse"" Type=""Edm.String"" Unicode=""false"" />
         <Property Name=""_modifiedonbehalfby_value"" Type=""Edm.Guid"" />
         <Property Name=""createdon"" Type=""Edm.DateTimeOffset"" />
+        <Property Name=""era_queueprocessingstatus"" Type=""Edm.Int32"" />
         <Property Name=""_createdonbehalfby_value"" Type=""Edm.Guid"" />
         <Property Name=""era_firstname"" Type=""Edm.String"" Unicode=""false"" />
         <Property Name=""modifiedon"" Type=""Edm.DateTimeOffset"" />
@@ -17064,11 +17100,12 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         <Property Name=""_owningbusinessunit_value"" Type=""Edm.Guid"" />
         <Property Name=""era_lastname"" Type=""Edm.String"" Unicode=""false"" />
         <Property Name=""era_sitesuppliernumber"" Type=""Edm.String"" Unicode=""false"" />
-        <Property Name=""_era_payee_value"" Type=""Edm.Guid"" />
+        <Property Name=""era_queuefailreason"" Type=""Edm.String"" Unicode=""false"" />
+        <Property Name=""timezoneruleversionnumber"" Type=""Edm.Int32"" />
         <Property Name=""_owninguser_value"" Type=""Edm.Guid"" />
         <Property Name=""versionnumber"" Type=""Edm.Int64"" />
-        <Property Name=""timezoneruleversionnumber"" Type=""Edm.Int32"" />
-        <Property Name=""era_totalamount"" Type=""Edm.Decimal"" Scale=""Variable"" />
+        <Property Name=""era_queuenumberoftries"" Type=""Edm.Int32"" />
+        <Property Name=""era_queuetransitiondate"" Type=""Edm.DateTimeOffset"" />
         <Property Name=""era_dateinvoicereceived"" Type=""Edm.DateTimeOffset"" />
         <Property Name=""era_emailaddress"" Type=""Edm.String"" Unicode=""false"" />
         <Property Name=""statuscode"" Type=""Edm.Int32"" />
@@ -17087,6 +17124,7 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         <Property Name=""era_gldate"" Type=""Edm.DateTimeOffset"" />
         <Property Name=""era_securityquestion"" Type=""Edm.String"" Unicode=""false"" />
         <Property Name=""era_suppliernumber"" Type=""Edm.String"" Unicode=""false"" />
+        <Property Name=""era_totalamount"" Type=""Edm.Decimal"" Scale=""Variable"" />
         <Property Name=""era_phonenumber"" Type=""Edm.String"" Unicode=""false"" />
         <Property Name=""era_name"" Type=""Edm.String"" Unicode=""false"" />
         <NavigationProperty Name=""createdby"" Type=""mscrm.systemuser"" Nullable=""false"" Partner=""lk_era_etransfertransaction_createdby"">
@@ -17131,6 +17169,7 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         <NavigationProperty Name=""era_Payee_contact"" Type=""mscrm.contact"" Nullable=""false"" Partner=""era_contact_era_etransfertransaction_Payee"">
           <ReferentialConstraint Property=""_era_payee_value"" ReferencedProperty=""contactid"" />
         </NavigationProperty>
+        <NavigationProperty Name=""era_era_evacueesupport_era_etransfertransacti"" Type=""Collection(mscrm.era_evacueesupport)"" Partner=""era_era_evacueesupport_era_etransfertransacti"" />
       </EntityType>
       <EntityType Name=""era_evacuationfile"" BaseType=""mscrm.crmbaseentity"">
         <Key>
@@ -17312,11 +17351,13 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         <Property Name=""_ownerid_value"" Type=""Edm.Guid"" />
         <Property Name=""_createdonbehalfby_value"" Type=""Edm.Guid"" />
         <Property Name=""era_numberofdinners"" Type=""Edm.Int32"" />
+        <Property Name=""era_paperissuedby"" Type=""Edm.String"" Unicode=""false"" />
         <Property Name=""timezoneruleversionnumber"" Type=""Edm.Int32"" />
+        <Property Name=""era_queuetransitiondate"" Type=""Edm.DateTimeOffset"" />
         <Property Name=""era_lodgingname"" Type=""Edm.String"" Unicode=""false"" />
         <Property Name=""_era_issuedbyid_value"" Type=""Edm.Guid"" />
         <Property Name=""era_qualifiedreceivercomments"" Type=""Edm.String"" Unicode=""false"" />
-        <Property Name=""era_transportmode"" Type=""Edm.String"" Unicode=""false"" />
+        <Property Name=""era_queuenumberoftries"" Type=""Edm.Int32"" />
         <Property Name=""era_totalamount_base"" Type=""Edm.Decimal"" Scale=""Variable"" />
         <Property Name=""era_supportoverrideauthority"" Type=""Edm.String"" Unicode=""false"" />
         <Property Name=""_createdby_value"" Type=""Edm.Guid"" />
@@ -17324,18 +17365,19 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         <Property Name=""era_numberofrooms"" Type=""Edm.Int32"" />
         <Property Name=""utcconversiontimezonecode"" Type=""Edm.Int32"" />
         <Property Name=""era_lastcontactattempt"" Type=""Edm.DateTimeOffset"" />
-        <Property Name=""era_lodgingcontactnumber"" Type=""Edm.String"" Unicode=""false"" />
+        <Property Name=""era_transportmode"" Type=""Edm.String"" Unicode=""false"" />
         <Property Name=""era_notificationemailaddress"" Type=""Edm.String"" Unicode=""false"" />
         <Property Name=""era_validto"" Type=""Edm.DateTimeOffset"" />
         <Property Name=""era_fromaddress"" Type=""Edm.String"" Unicode=""false"" />
         <Property Name=""era_paperreferralcompletedon"" Type=""Edm.DateTimeOffset"" />
         <Property Name=""era_expenseauthoritycomments"" Type=""Edm.String"" Unicode=""false"" />
-        <Property Name=""era_paperissuedby"" Type=""Edm.String"" Unicode=""false"" />
         <Property Name=""_modifiedby_value"" Type=""Edm.Guid"" />
         <Property Name=""_era_evacuationfileid_value"" Type=""Edm.Guid"" />
         <Property Name=""era_evacueesupportid"" Type=""Edm.Guid"" />
         <Property Name=""_owninguser_value"" Type=""Edm.Guid"" />
+        <Property Name=""era_billetinglodgingcity"" Type=""Edm.String"" Unicode=""false"" />
         <Property Name=""_modifiedonbehalfby_value"" Type=""Edm.Guid"" />
+        <Property Name=""era_validfrom"" Type=""Edm.DateTimeOffset"" />
         <Property Name=""era_numberofbreakfasts"" Type=""Edm.Int32"" />
         <Property Name=""era_numberofmeals"" Type=""Edm.Int32"" />
         <Property Name=""era_suppliernote"" Type=""Edm.String"" Unicode=""false"" />
@@ -17349,13 +17391,14 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         <Property Name=""createdon"" Type=""Edm.DateTimeOffset"" />
         <Property Name=""era_amountoverride"" Type=""Edm.Boolean"" />
         <Property Name=""era_numberofevacueesforsupport"" Type=""Edm.Int32"" />
+        <Property Name=""era_queuefailreason"" Type=""Edm.String"" Unicode=""false"" />
         <Property Name=""_era_internalqualifiedreceiver_value"" Type=""Edm.Guid"" />
         <Property Name=""era_lodgingaddress"" Type=""Edm.String"" Unicode=""false"" />
         <Property Name=""era_supportdeliverytype"" Type=""Edm.Int32"" />
         <Property Name=""era_name"" Type=""Edm.String"" Unicode=""false"" />
         <Property Name=""era_manualsupport"" Type=""Edm.String"" Unicode=""false"" />
+        <Property Name=""era_lodgingcontactnumber"" Type=""Edm.String"" Unicode=""false"" />
         <Property Name=""_era_payeeid_value"" Type=""Edm.Guid"" />
-        <Property Name=""era_validfrom"" Type=""Edm.DateTimeOffset"" />
         <Property Name=""era_supporttype"" Type=""Edm.Int32"" />
         <Property Name=""processid"" Type=""Edm.Guid"" />
         <Property Name=""overriddencreatedon"" Type=""Edm.DateTimeOffset"" />
@@ -17369,9 +17412,10 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         <Property Name=""_era_grouplodgingcityid_value"" Type=""Edm.Guid"" />
         <Property Name=""era_lodgingcity"" Type=""Edm.String"" Unicode=""false"" />
         <Property Name=""statecode"" Type=""Edm.Int32"" />
+        <Property Name=""era_autonumber"" Type=""Edm.String"" Unicode=""false"" />
         <Property Name=""_owningteam_value"" Type=""Edm.Guid"" />
         <Property Name=""era_numberoflunches"" Type=""Edm.Int32"" />
-        <Property Name=""era_billetinglodgingcity"" Type=""Edm.String"" Unicode=""false"" />
+        <Property Name=""era_queueprocessingstatus"" Type=""Edm.Int32"" />
         <Property Name=""exchangerate"" Type=""Edm.Decimal"" Scale=""Variable"" />
         <Property Name=""era_etransfertransactioncreated"" Type=""Edm.Boolean"" />
         <Property Name=""_era_supplierid_value"" Type=""Edm.Guid"" />
@@ -17444,6 +17488,7 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         <NavigationProperty Name=""era_InternalQualifiedReceiver"" Type=""mscrm.systemuser"" Nullable=""false"" Partner=""era_systemuser_era_evacueesupport_InternalQualifiedReceiver"">
           <ReferentialConstraint Property=""_era_internalqualifiedreceiver_value"" ReferencedProperty=""systemuserid"" />
         </NavigationProperty>
+        <NavigationProperty Name=""era_era_evacueesupport_era_etransfertransacti"" Type=""Collection(mscrm.era_etransfertransaction)"" Partner=""era_era_evacueesupport_era_etransfertransacti"" />
       </EntityType>
       <EntityType Name=""era_householdmember"" BaseType=""mscrm.crmbaseentity"">
         <Key>
@@ -34153,7 +34198,7 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         <Property Name=""SeriesCanBeExpanded"" Type=""Edm.Boolean"" />
       </ComplexType>
       <Action Name=""CreateInstance"">
-        <Parameter Name=""Target"" Type=""mscrm.crmbaseentity"" Nullable=""false"" />
+        <Parameter Name=""Target"" Type=""mscrm.recurringappointmentmaster"" Nullable=""false"" />
         <Parameter Name=""Count"" Type=""Edm.Int32"" Nullable=""false"" />
         <ReturnType Type=""mscrm.CreateInstanceResponse"" Nullable=""false"" />
       </Action>
@@ -34219,7 +34264,7 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         <Parameter Name=""Importance"" Type=""Edm.String"" Nullable=""false"" Unicode=""false"" />
         <Parameter Name=""Body"" Type=""Edm.String"" Nullable=""false"" Unicode=""false"" />
         <Parameter Name=""Attachments"" Type=""Collection(mscrm.activitymimeattachment)"" Nullable=""false"" />
-        <Parameter Name=""ExtraProperties"" Type=""mscrm.crmbaseentity"" />
+        <Parameter Name=""ExtraProperties"" Type=""mscrm.email"" />
         <Parameter Name=""ValidateBeforeCreate"" Type=""Edm.Boolean"" />
         <ReturnType Type=""mscrm.email"" Nullable=""false"" />
       </Action>
@@ -34236,7 +34281,7 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         <Parameter Name=""Importance"" Type=""Edm.String"" Nullable=""false"" Unicode=""false"" />
         <Parameter Name=""Body"" Type=""Edm.String"" Nullable=""false"" Unicode=""false"" />
         <Parameter Name=""Attachments"" Type=""Collection(mscrm.activitymimeattachment)"" Nullable=""false"" />
-        <Parameter Name=""ExtraProperties"" Type=""mscrm.crmbaseentity"" />
+        <Parameter Name=""ExtraProperties"" Type=""mscrm.email"" />
         <ReturnType Type=""mscrm.email"" Nullable=""false"" />
       </Action>
       <Action Name=""DeprovisionLanguage"">
@@ -35180,7 +35225,7 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
       </Function>
       <Function Name=""RetrieveUnpublished"" IsBound=""true"" IsComposable=""true"">
         <Parameter Name=""entity"" Type=""mscrm.savedqueryvisualization"" Nullable=""false"" />
-        <ReturnType Type=""mscrm.savedqueryvisualization"" Nullable=""false"" />
+        <ReturnType Type=""mscrm.systemform"" Nullable=""false"" />
       </Function>
       <Function Name=""RetrieveUnpublished"" IsBound=""true"" IsComposable=""true"">
         <Parameter Name=""entity"" Type=""mscrm.systemform"" Nullable=""false"" />
@@ -35188,43 +35233,43 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
       </Function>
       <Function Name=""RetrieveUnpublished"" IsBound=""true"" IsComposable=""true"">
         <Parameter Name=""entity"" Type=""mscrm.customcontroldefaultconfig"" Nullable=""false"" />
-        <ReturnType Type=""mscrm.customcontroldefaultconfig"" Nullable=""false"" />
+        <ReturnType Type=""mscrm.systemform"" Nullable=""false"" />
       </Function>
       <Function Name=""RetrieveUnpublished"" IsBound=""true"" IsComposable=""true"">
         <Parameter Name=""entity"" Type=""mscrm.webresource"" Nullable=""false"" />
-        <ReturnType Type=""mscrm.webresource"" Nullable=""false"" />
+        <ReturnType Type=""mscrm.systemform"" Nullable=""false"" />
       </Function>
       <Function Name=""RetrieveUnpublished"" IsBound=""true"" IsComposable=""true"">
         <Parameter Name=""entity"" Type=""mscrm.sitemap"" Nullable=""false"" />
-        <ReturnType Type=""mscrm.sitemap"" Nullable=""false"" />
+        <ReturnType Type=""mscrm.systemform"" Nullable=""false"" />
       </Function>
       <Function Name=""RetrieveUnpublished"" IsBound=""true"" IsComposable=""true"">
         <Parameter Name=""entity"" Type=""mscrm.savedquery"" Nullable=""false"" />
-        <ReturnType Type=""mscrm.savedquery"" Nullable=""false"" />
+        <ReturnType Type=""mscrm.systemform"" Nullable=""false"" />
       </Function>
       <Function Name=""RetrieveUnpublished"" IsBound=""true"" IsComposable=""true"">
         <Parameter Name=""entity"" Type=""mscrm.mobileofflineprofileitem"" Nullable=""false"" />
-        <ReturnType Type=""mscrm.mobileofflineprofileitem"" Nullable=""false"" />
+        <ReturnType Type=""mscrm.systemform"" Nullable=""false"" />
       </Function>
       <Function Name=""RetrieveUnpublished"" IsBound=""true"" IsComposable=""true"">
         <Parameter Name=""entity"" Type=""mscrm.mobileofflineprofile"" Nullable=""false"" />
-        <ReturnType Type=""mscrm.mobileofflineprofile"" Nullable=""false"" />
+        <ReturnType Type=""mscrm.systemform"" Nullable=""false"" />
       </Function>
       <Function Name=""RetrieveUnpublished"" IsBound=""true"" IsComposable=""true"">
         <Parameter Name=""entity"" Type=""mscrm.appconfig"" Nullable=""false"" />
-        <ReturnType Type=""mscrm.appconfig"" Nullable=""false"" />
+        <ReturnType Type=""mscrm.systemform"" Nullable=""false"" />
       </Function>
       <Function Name=""RetrieveUnpublished"" IsBound=""true"" IsComposable=""true"">
         <Parameter Name=""entity"" Type=""mscrm.appconfiginstance"" Nullable=""false"" />
-        <ReturnType Type=""mscrm.appconfiginstance"" Nullable=""false"" />
+        <ReturnType Type=""mscrm.systemform"" Nullable=""false"" />
       </Function>
       <Function Name=""RetrieveUnpublished"" IsBound=""true"" IsComposable=""true"">
         <Parameter Name=""entity"" Type=""mscrm.navigationsetting"" Nullable=""false"" />
-        <ReturnType Type=""mscrm.navigationsetting"" Nullable=""false"" />
+        <ReturnType Type=""mscrm.systemform"" Nullable=""false"" />
       </Function>
       <Function Name=""RetrieveUnpublished"" IsBound=""true"" IsComposable=""true"">
         <Parameter Name=""entity"" Type=""mscrm.appmodule"" Nullable=""false"" />
-        <ReturnType Type=""mscrm.appmodule"" Nullable=""false"" />
+        <ReturnType Type=""mscrm.systemform"" Nullable=""false"" />
       </Function>
       <Function Name=""RetrieveUnpublishedMultiple"" IsBound=""true"" IsComposable=""true"">
         <Parameter Name=""entityset"" Type=""Collection(mscrm.savedqueryvisualization)"" Nullable=""false"" />
@@ -41457,6 +41502,7 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
           <NavigationPropertyBinding Path=""era_era_embcregion_era_supplierinvoice_EMBCRegion"" Target=""era_supplierinvoices"" />
         </EntitySet>
         <EntitySet Name=""era_era_etransfertransaction_era_evacueesupset"" EntityType=""Microsoft.Dynamics.CRM.era_era_etransfertransaction_era_evacueesup"" />
+        <EntitySet Name=""era_era_evacueesupport_era_etransfertransacset"" EntityType=""Microsoft.Dynamics.CRM.era_era_evacueesupport_era_etransfertransac"" />
         <EntitySet Name=""era_era_householdmember_era_evacueesupportset"" EntityType=""Microsoft.Dynamics.CRM.era_era_householdmember_era_evacueesupport"" />
         <EntitySet Name=""era_era_householdmember_era_needassessmentset"" EntityType=""Microsoft.Dynamics.CRM.era_era_householdmember_era_needassessment"" />
         <EntitySet Name=""era_era_referralprint_era_evacueesupportset"" EntityType=""Microsoft.Dynamics.CRM.era_era_referralprint_era_evacueesupport"" />
@@ -41640,6 +41686,7 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
           <NavigationPropertyBinding Path=""transactioncurrencyid"" Target=""transactioncurrencies"" />
           <NavigationPropertyBinding Path=""era_Payee_account"" Target=""accounts"" />
           <NavigationPropertyBinding Path=""era_Payee_contact"" Target=""contacts"" />
+          <NavigationPropertyBinding Path=""era_era_evacueesupport_era_etransfertransacti"" Target=""era_evacueesupports"" />
         </EntitySet>
         <EntitySet Name=""era_evacuationfiles"" EntityType=""Microsoft.Dynamics.CRM.era_evacuationfile"">
           <NavigationPropertyBinding Path=""createdby"" Target=""systemusers"" />
@@ -41721,6 +41768,7 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
           <NavigationPropertyBinding Path=""stageid"" Target=""processstages"" />
           <NavigationPropertyBinding Path=""bpf_era_evacueesupport_era_essevacueeetransfersupport"" Target=""era_essevacueeetransfersupports"" />
           <NavigationPropertyBinding Path=""era_InternalQualifiedReceiver"" Target=""systemusers"" />
+          <NavigationPropertyBinding Path=""era_era_evacueesupport_era_etransfertransacti"" Target=""era_etransfertransactions"" />
         </EntitySet>
         <EntitySet Name=""era_householdmembers"" EntityType=""Microsoft.Dynamics.CRM.era_householdmember"">
           <NavigationPropertyBinding Path=""createdby"" Target=""systemusers"" />
@@ -48440,7 +48488,7 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <summary>
         /// There are no comments for CreateInstance in the schema.
         /// </summary>
-        public global::Microsoft.OData.Client.DataServiceActionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.CreateInstanceResponse> CreateInstance(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.crmbaseentity Target, int Count)
+        public global::Microsoft.OData.Client.DataServiceActionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.CreateInstanceResponse> CreateInstance(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.recurringappointmentmaster Target, int Count)
         {
             return new global::Microsoft.OData.Client.DataServiceActionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.CreateInstanceResponse>(this, this.BaseUri.OriginalString.Trim('/') + "/CreateInstance", new global::Microsoft.OData.Client.BodyOperationParameter("Target", Target),
                     new global::Microsoft.OData.Client.BodyOperationParameter("Count", Count));
@@ -78800,12 +78848,12 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <summary>
         /// There are no comments for RetrieveUnpublished in the schema.
         /// </summary>
-        public global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.appconfiginstanceSingle RetrieveUnpublished()
+        public global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle RetrieveUnpublished()
         {
             global::System.Uri requestUri;
             Context.TryGetUri(this, out requestUri);
 
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.appconfiginstanceSingle(this.Context.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.appconfiginstance>(string.Join("/", global::System.Linq.Enumerable.Select(global::System.Linq.Enumerable.Skip(requestUri.Segments, this.Context.BaseUri.Segments.Length), s => s.Trim('/'))), "Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle(this.Context.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemform>(string.Join("/", global::System.Linq.Enumerable.Select(global::System.Linq.Enumerable.Skip(requestUri.Segments, this.Context.BaseUri.Segments.Length), s => s.Trim('/'))), "Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
         }
     }
     /// <summary>
@@ -80353,12 +80401,12 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <summary>
         /// There are no comments for RetrieveUnpublished in the schema.
         /// </summary>
-        public global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.appconfigSingle RetrieveUnpublished()
+        public global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle RetrieveUnpublished()
         {
             global::System.Uri requestUri;
             Context.TryGetUri(this, out requestUri);
 
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.appconfigSingle(this.Context.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.appconfig>(string.Join("/", global::System.Linq.Enumerable.Select(global::System.Linq.Enumerable.Skip(requestUri.Segments, this.Context.BaseUri.Segments.Length), s => s.Trim('/'))), "Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle(this.Context.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemform>(string.Join("/", global::System.Linq.Enumerable.Select(global::System.Linq.Enumerable.Skip(requestUri.Segments, this.Context.BaseUri.Segments.Length), s => s.Trim('/'))), "Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
         }
     }
     /// <summary>
@@ -82486,12 +82534,12 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <summary>
         /// There are no comments for RetrieveUnpublished in the schema.
         /// </summary>
-        public global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.appmoduleSingle RetrieveUnpublished()
+        public global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle RetrieveUnpublished()
         {
             global::System.Uri requestUri;
             Context.TryGetUri(this, out requestUri);
 
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.appmoduleSingle(this.Context.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.appmodule>(string.Join("/", global::System.Linq.Enumerable.Select(global::System.Linq.Enumerable.Skip(requestUri.Segments, this.Context.BaseUri.Segments.Length), s => s.Trim('/'))), "Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle(this.Context.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemform>(string.Join("/", global::System.Linq.Enumerable.Select(global::System.Linq.Enumerable.Skip(requestUri.Segments, this.Context.BaseUri.Segments.Length), s => s.Trim('/'))), "Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
         }
     }
     /// <summary>
@@ -186911,12 +186959,12 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <summary>
         /// There are no comments for RetrieveUnpublished in the schema.
         /// </summary>
-        public global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.customcontroldefaultconfigSingle RetrieveUnpublished()
+        public global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle RetrieveUnpublished()
         {
             global::System.Uri requestUri;
             Context.TryGetUri(this, out requestUri);
 
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.customcontroldefaultconfigSingle(this.Context.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.customcontroldefaultconfig>(string.Join("/", global::System.Linq.Enumerable.Select(global::System.Linq.Enumerable.Skip(requestUri.Segments, this.Context.BaseUri.Segments.Length), s => s.Trim('/'))), "Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle(this.Context.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemform>(string.Join("/", global::System.Linq.Enumerable.Select(global::System.Linq.Enumerable.Skip(requestUri.Segments, this.Context.BaseUri.Segments.Length), s => s.Trim('/'))), "Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
         }
     }
     /// <summary>
@@ -216016,7 +216064,7 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <summary>
         /// There are no comments for DeliverPromoteEmail in the schema.
         /// </summary>
-        public global::Microsoft.OData.Client.DataServiceActionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.email> DeliverPromoteEmail(string MessageId, string Subject, string From, string To, string Cc, string Bcc, global::System.DateTimeOffset ReceivedOn, string SubmittedBy, string Importance, string Body, global::System.Collections.Generic.ICollection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.activitymimeattachment> Attachments, global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.crmbaseentity ExtraProperties)
+        public global::Microsoft.OData.Client.DataServiceActionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.email> DeliverPromoteEmail(string MessageId, string Subject, string From, string To, string Cc, string Bcc, global::System.DateTimeOffset ReceivedOn, string SubmittedBy, string Importance, string Body, global::System.Collections.Generic.ICollection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.activitymimeattachment> Attachments, global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.email ExtraProperties)
         {
             global::Microsoft.OData.Client.EntityDescriptor resource = Context.EntityTracker.TryGetEntityDescriptor(this);
             if (resource == null)
@@ -236166,6 +236214,124 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void OnversionnumberChanged();
     }
     /// <summary>
+    /// There are no comments for era_era_evacueesupport_era_etransfertransacSingle in the schema.
+    /// </summary>
+    public partial class era_era_evacueesupport_era_etransfertransacSingle : global::Microsoft.OData.Client.DataServiceQuerySingle<era_era_evacueesupport_era_etransfertransac>
+    {
+        /// <summary>
+        /// Initialize a new era_era_evacueesupport_era_etransfertransacSingle object.
+        /// </summary>
+        public era_era_evacueesupport_era_etransfertransacSingle(global::Microsoft.OData.Client.DataServiceContext context, string path)
+            : base(context, path) {}
+
+        /// <summary>
+        /// Initialize a new era_era_evacueesupport_era_etransfertransacSingle object.
+        /// </summary>
+        public era_era_evacueesupport_era_etransfertransacSingle(global::Microsoft.OData.Client.DataServiceContext context, string path, bool isComposable)
+            : base(context, path, isComposable) {}
+
+        /// <summary>
+        /// Initialize a new era_era_evacueesupport_era_etransfertransacSingle object.
+        /// </summary>
+        public era_era_evacueesupport_era_etransfertransacSingle(global::Microsoft.OData.Client.DataServiceQuerySingle<era_era_evacueesupport_era_etransfertransac> query)
+            : base(query) {}
+
+    }
+    /// <summary>
+    /// There are no comments for era_era_evacueesupport_era_etransfertransac in the schema.
+    /// </summary>
+    /// <KeyProperties>
+    /// era_era_evacueesupport_era_etransfertransacid
+    /// </KeyProperties>
+    [global::Microsoft.OData.Client.Key("era_era_evacueesupport_era_etransfertransacid")]
+    public partial class era_era_evacueesupport_era_etransfertransac : crmbaseentity
+    {
+        /// <summary>
+        /// There are no comments for Property era_era_evacueesupport_era_etransfertransacid in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public global::System.Nullable<global::System.Guid> era_era_evacueesupport_era_etransfertransacid
+        {
+            get
+            {
+                return this._era_era_evacueesupport_era_etransfertransacid;
+            }
+            set
+            {
+                this.Onera_era_evacueesupport_era_etransfertransacidChanging(value);
+                this._era_era_evacueesupport_era_etransfertransacid = value;
+                this.Onera_era_evacueesupport_era_etransfertransacidChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private global::System.Nullable<global::System.Guid> _era_era_evacueesupport_era_etransfertransacid;
+        partial void Onera_era_evacueesupport_era_etransfertransacidChanging(global::System.Nullable<global::System.Guid> value);
+        partial void Onera_era_evacueesupport_era_etransfertransacidChanged();
+        /// <summary>
+        /// There are no comments for Property era_evacueesupportid in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public global::System.Nullable<global::System.Guid> era_evacueesupportid
+        {
+            get
+            {
+                return this._era_evacueesupportid;
+            }
+            set
+            {
+                this.Onera_evacueesupportidChanging(value);
+                this._era_evacueesupportid = value;
+                this.Onera_evacueesupportidChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private global::System.Nullable<global::System.Guid> _era_evacueesupportid;
+        partial void Onera_evacueesupportidChanging(global::System.Nullable<global::System.Guid> value);
+        partial void Onera_evacueesupportidChanged();
+        /// <summary>
+        /// There are no comments for Property era_etransfertransactionid in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public global::System.Nullable<global::System.Guid> era_etransfertransactionid
+        {
+            get
+            {
+                return this._era_etransfertransactionid;
+            }
+            set
+            {
+                this.Onera_etransfertransactionidChanging(value);
+                this._era_etransfertransactionid = value;
+                this.Onera_etransfertransactionidChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private global::System.Nullable<global::System.Guid> _era_etransfertransactionid;
+        partial void Onera_etransfertransactionidChanging(global::System.Nullable<global::System.Guid> value);
+        partial void Onera_etransfertransactionidChanged();
+        /// <summary>
+        /// There are no comments for Property versionnumber in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public global::System.Nullable<long> versionnumber
+        {
+            get
+            {
+                return this._versionnumber;
+            }
+            set
+            {
+                this.OnversionnumberChanging(value);
+                this._versionnumber = value;
+                this.OnversionnumberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private global::System.Nullable<long> _versionnumber;
+        partial void OnversionnumberChanging(global::System.Nullable<long> value);
+        partial void OnversionnumberChanged();
+    }
+    /// <summary>
     /// There are no comments for era_era_householdmember_era_evacueesupportSingle in the schema.
     /// </summary>
     public partial class era_era_householdmember_era_evacueesupportSingle : global::Microsoft.OData.Client.DataServiceQuerySingle<era_era_householdmember_era_evacueesupport>
@@ -247756,6 +247922,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.contactSingle _era_Payee_contact;
+        /// <summary>
+        /// There are no comments for era_era_evacueesupport_era_etransfertransacti in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> era_era_evacueesupport_era_etransfertransacti
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_era_evacueesupport_era_etransfertransacti == null))
+                {
+                    this._era_era_evacueesupport_era_etransfertransacti = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>(GetPath("era_era_evacueesupport_era_etransfertransacti"));
+                }
+                return this._era_era_evacueesupport_era_etransfertransacti;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _era_era_evacueesupport_era_etransfertransacti;
     }
     /// <summary>
     /// There are no comments for era_etransfertransaction in the schema.
@@ -247873,6 +248060,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_etransfertransactionidChanging(global::System.Nullable<global::System.Guid> value);
         partial void Onera_etransfertransactionidChanged();
         /// <summary>
+        /// There are no comments for Property _era_payee_value in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public global::System.Nullable<global::System.Guid> _era_payee_value
+        {
+            get
+            {
+                return this.__era_payee_value;
+            }
+            set
+            {
+                this.On_era_payee_valueChanging(value);
+                this.__era_payee_value = value;
+                this.On_era_payee_valueChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private global::System.Nullable<global::System.Guid> __era_payee_value;
+        partial void On_era_payee_valueChanging(global::System.Nullable<global::System.Guid> value);
+        partial void On_era_payee_valueChanged();
+        /// <summary>
         /// There are no comments for Property era_casresponsedate in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
@@ -247977,6 +248185,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Nullable<global::System.DateTimeOffset> _createdon;
         partial void OncreatedonChanging(global::System.Nullable<global::System.DateTimeOffset> value);
         partial void OncreatedonChanged();
+        /// <summary>
+        /// There are no comments for Property era_queueprocessingstatus in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public global::System.Nullable<int> era_queueprocessingstatus
+        {
+            get
+            {
+                return this._era_queueprocessingstatus;
+            }
+            set
+            {
+                this.Onera_queueprocessingstatusChanging(value);
+                this._era_queueprocessingstatus = value;
+                this.Onera_queueprocessingstatusChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private global::System.Nullable<int> _era_queueprocessingstatus;
+        partial void Onera_queueprocessingstatusChanging(global::System.Nullable<int> value);
+        partial void Onera_queueprocessingstatusChanged();
         /// <summary>
         /// There are no comments for Property _createdonbehalfby_value in the schema.
         /// </summary>
@@ -248167,26 +248396,47 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_sitesuppliernumberChanging(string value);
         partial void Onera_sitesuppliernumberChanged();
         /// <summary>
-        /// There are no comments for Property _era_payee_value in the schema.
+        /// There are no comments for Property era_queuefailreason in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
-        public global::System.Nullable<global::System.Guid> _era_payee_value
+        public string era_queuefailreason
         {
             get
             {
-                return this.__era_payee_value;
+                return this._era_queuefailreason;
             }
             set
             {
-                this.On_era_payee_valueChanging(value);
-                this.__era_payee_value = value;
-                this.On_era_payee_valueChanged();
+                this.Onera_queuefailreasonChanging(value);
+                this._era_queuefailreason = value;
+                this.Onera_queuefailreasonChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
-        private global::System.Nullable<global::System.Guid> __era_payee_value;
-        partial void On_era_payee_valueChanging(global::System.Nullable<global::System.Guid> value);
-        partial void On_era_payee_valueChanged();
+        private string _era_queuefailreason;
+        partial void Onera_queuefailreasonChanging(string value);
+        partial void Onera_queuefailreasonChanged();
+        /// <summary>
+        /// There are no comments for Property timezoneruleversionnumber in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public global::System.Nullable<int> timezoneruleversionnumber
+        {
+            get
+            {
+                return this._timezoneruleversionnumber;
+            }
+            set
+            {
+                this.OntimezoneruleversionnumberChanging(value);
+                this._timezoneruleversionnumber = value;
+                this.OntimezoneruleversionnumberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private global::System.Nullable<int> _timezoneruleversionnumber;
+        partial void OntimezoneruleversionnumberChanging(global::System.Nullable<int> value);
+        partial void OntimezoneruleversionnumberChanged();
         /// <summary>
         /// There are no comments for Property _owninguser_value in the schema.
         /// </summary>
@@ -248230,47 +248480,47 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void OnversionnumberChanging(global::System.Nullable<long> value);
         partial void OnversionnumberChanged();
         /// <summary>
-        /// There are no comments for Property timezoneruleversionnumber in the schema.
+        /// There are no comments for Property era_queuenumberoftries in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
-        public global::System.Nullable<int> timezoneruleversionnumber
+        public global::System.Nullable<int> era_queuenumberoftries
         {
             get
             {
-                return this._timezoneruleversionnumber;
+                return this._era_queuenumberoftries;
             }
             set
             {
-                this.OntimezoneruleversionnumberChanging(value);
-                this._timezoneruleversionnumber = value;
-                this.OntimezoneruleversionnumberChanged();
+                this.Onera_queuenumberoftriesChanging(value);
+                this._era_queuenumberoftries = value;
+                this.Onera_queuenumberoftriesChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
-        private global::System.Nullable<int> _timezoneruleversionnumber;
-        partial void OntimezoneruleversionnumberChanging(global::System.Nullable<int> value);
-        partial void OntimezoneruleversionnumberChanged();
+        private global::System.Nullable<int> _era_queuenumberoftries;
+        partial void Onera_queuenumberoftriesChanging(global::System.Nullable<int> value);
+        partial void Onera_queuenumberoftriesChanged();
         /// <summary>
-        /// There are no comments for Property era_totalamount in the schema.
+        /// There are no comments for Property era_queuetransitiondate in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
-        public global::System.Nullable<decimal> era_totalamount
+        public global::System.Nullable<global::System.DateTimeOffset> era_queuetransitiondate
         {
             get
             {
-                return this._era_totalamount;
+                return this._era_queuetransitiondate;
             }
             set
             {
-                this.Onera_totalamountChanging(value);
-                this._era_totalamount = value;
-                this.Onera_totalamountChanged();
+                this.Onera_queuetransitiondateChanging(value);
+                this._era_queuetransitiondate = value;
+                this.Onera_queuetransitiondateChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
-        private global::System.Nullable<decimal> _era_totalamount;
-        partial void Onera_totalamountChanging(global::System.Nullable<decimal> value);
-        partial void Onera_totalamountChanged();
+        private global::System.Nullable<global::System.DateTimeOffset> _era_queuetransitiondate;
+        partial void Onera_queuetransitiondateChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void Onera_queuetransitiondateChanged();
         /// <summary>
         /// There are no comments for Property era_dateinvoicereceived in the schema.
         /// </summary>
@@ -248649,6 +248899,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private string _era_suppliernumber;
         partial void Onera_suppliernumberChanging(string value);
         partial void Onera_suppliernumberChanged();
+        /// <summary>
+        /// There are no comments for Property era_totalamount in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public global::System.Nullable<decimal> era_totalamount
+        {
+            get
+            {
+                return this._era_totalamount;
+            }
+            set
+            {
+                this.Onera_totalamountChanging(value);
+                this._era_totalamount = value;
+                this.Onera_totalamountChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private global::System.Nullable<decimal> _era_totalamount;
+        partial void Onera_totalamountChanging(global::System.Nullable<decimal> value);
+        partial void Onera_totalamountChanged();
         /// <summary>
         /// There are no comments for Property era_phonenumber in the schema.
         /// </summary>
@@ -249111,6 +249382,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.contact _era_Payee_contact;
         partial void Onera_Payee_contactChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.contact value);
         partial void Onera_Payee_contactChanged();
+        /// <summary>
+        /// There are no comments for Property era_era_evacueesupport_era_etransfertransacti in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> era_era_evacueesupport_era_etransfertransacti
+        {
+            get
+            {
+                return this._era_era_evacueesupport_era_etransfertransacti;
+            }
+            set
+            {
+                this.Onera_era_evacueesupport_era_etransfertransactiChanging(value);
+                this._era_era_evacueesupport_era_etransfertransacti = value;
+                this.Onera_era_evacueesupport_era_etransfertransactiChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> _era_era_evacueesupport_era_etransfertransacti = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport>();
+        partial void Onera_era_evacueesupport_era_etransfertransactiChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_evacueesupport> value);
+        partial void Onera_era_evacueesupport_era_etransfertransactiChanged();
     }
     /// <summary>
     /// There are no comments for era_evacuationfileSingle in the schema.
@@ -253349,6 +253641,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuserSingle _era_InternalQualifiedReceiver;
+        /// <summary>
+        /// There are no comments for era_era_evacueesupport_era_etransfertransacti in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_etransfertransaction> era_era_evacueesupport_era_etransfertransacti
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_era_evacueesupport_era_etransfertransacti == null))
+                {
+                    this._era_era_evacueesupport_era_etransfertransacti = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_etransfertransaction>(GetPath("era_era_evacueesupport_era_etransfertransacti"));
+                }
+                return this._era_era_evacueesupport_era_etransfertransacti;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_etransfertransaction> _era_era_evacueesupport_era_etransfertransacti;
     }
     /// <summary>
     /// There are no comments for era_evacueesupport in the schema.
@@ -253613,6 +253926,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_numberofdinnersChanging(global::System.Nullable<int> value);
         partial void Onera_numberofdinnersChanged();
         /// <summary>
+        /// There are no comments for Property era_paperissuedby in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public string era_paperissuedby
+        {
+            get
+            {
+                return this._era_paperissuedby;
+            }
+            set
+            {
+                this.Onera_paperissuedbyChanging(value);
+                this._era_paperissuedby = value;
+                this.Onera_paperissuedbyChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private string _era_paperissuedby;
+        partial void Onera_paperissuedbyChanging(string value);
+        partial void Onera_paperissuedbyChanged();
+        /// <summary>
         /// There are no comments for Property timezoneruleversionnumber in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
@@ -253633,6 +253967,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Nullable<int> _timezoneruleversionnumber;
         partial void OntimezoneruleversionnumberChanging(global::System.Nullable<int> value);
         partial void OntimezoneruleversionnumberChanged();
+        /// <summary>
+        /// There are no comments for Property era_queuetransitiondate in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public global::System.Nullable<global::System.DateTimeOffset> era_queuetransitiondate
+        {
+            get
+            {
+                return this._era_queuetransitiondate;
+            }
+            set
+            {
+                this.Onera_queuetransitiondateChanging(value);
+                this._era_queuetransitiondate = value;
+                this.Onera_queuetransitiondateChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private global::System.Nullable<global::System.DateTimeOffset> _era_queuetransitiondate;
+        partial void Onera_queuetransitiondateChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void Onera_queuetransitiondateChanged();
         /// <summary>
         /// There are no comments for Property era_lodgingname in the schema.
         /// </summary>
@@ -253697,26 +254052,26 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_qualifiedreceivercommentsChanging(string value);
         partial void Onera_qualifiedreceivercommentsChanged();
         /// <summary>
-        /// There are no comments for Property era_transportmode in the schema.
+        /// There are no comments for Property era_queuenumberoftries in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
-        public string era_transportmode
+        public global::System.Nullable<int> era_queuenumberoftries
         {
             get
             {
-                return this._era_transportmode;
+                return this._era_queuenumberoftries;
             }
             set
             {
-                this.Onera_transportmodeChanging(value);
-                this._era_transportmode = value;
-                this.Onera_transportmodeChanged();
+                this.Onera_queuenumberoftriesChanging(value);
+                this._era_queuenumberoftries = value;
+                this.Onera_queuenumberoftriesChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
-        private string _era_transportmode;
-        partial void Onera_transportmodeChanging(string value);
-        partial void Onera_transportmodeChanged();
+        private global::System.Nullable<int> _era_queuenumberoftries;
+        partial void Onera_queuenumberoftriesChanging(global::System.Nullable<int> value);
+        partial void Onera_queuenumberoftriesChanged();
         /// <summary>
         /// There are no comments for Property era_totalamount_base in the schema.
         /// </summary>
@@ -253865,26 +254220,26 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_lastcontactattemptChanging(global::System.Nullable<global::System.DateTimeOffset> value);
         partial void Onera_lastcontactattemptChanged();
         /// <summary>
-        /// There are no comments for Property era_lodgingcontactnumber in the schema.
+        /// There are no comments for Property era_transportmode in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
-        public string era_lodgingcontactnumber
+        public string era_transportmode
         {
             get
             {
-                return this._era_lodgingcontactnumber;
+                return this._era_transportmode;
             }
             set
             {
-                this.Onera_lodgingcontactnumberChanging(value);
-                this._era_lodgingcontactnumber = value;
-                this.Onera_lodgingcontactnumberChanged();
+                this.Onera_transportmodeChanging(value);
+                this._era_transportmode = value;
+                this.Onera_transportmodeChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
-        private string _era_lodgingcontactnumber;
-        partial void Onera_lodgingcontactnumberChanging(string value);
-        partial void Onera_lodgingcontactnumberChanged();
+        private string _era_transportmode;
+        partial void Onera_transportmodeChanging(string value);
+        partial void Onera_transportmodeChanged();
         /// <summary>
         /// There are no comments for Property era_notificationemailaddress in the schema.
         /// </summary>
@@ -253991,27 +254346,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_expenseauthoritycommentsChanging(string value);
         partial void Onera_expenseauthoritycommentsChanged();
         /// <summary>
-        /// There are no comments for Property era_paperissuedby in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
-        public string era_paperissuedby
-        {
-            get
-            {
-                return this._era_paperissuedby;
-            }
-            set
-            {
-                this.Onera_paperissuedbyChanging(value);
-                this._era_paperissuedby = value;
-                this.Onera_paperissuedbyChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
-        private string _era_paperissuedby;
-        partial void Onera_paperissuedbyChanging(string value);
-        partial void Onera_paperissuedbyChanged();
-        /// <summary>
         /// There are no comments for Property _modifiedby_value in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
@@ -254096,6 +254430,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void On_owninguser_valueChanging(global::System.Nullable<global::System.Guid> value);
         partial void On_owninguser_valueChanged();
         /// <summary>
+        /// There are no comments for Property era_billetinglodgingcity in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public string era_billetinglodgingcity
+        {
+            get
+            {
+                return this._era_billetinglodgingcity;
+            }
+            set
+            {
+                this.Onera_billetinglodgingcityChanging(value);
+                this._era_billetinglodgingcity = value;
+                this.Onera_billetinglodgingcityChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private string _era_billetinglodgingcity;
+        partial void Onera_billetinglodgingcityChanging(string value);
+        partial void Onera_billetinglodgingcityChanged();
+        /// <summary>
         /// There are no comments for Property _modifiedonbehalfby_value in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
@@ -254116,6 +254471,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Nullable<global::System.Guid> __modifiedonbehalfby_value;
         partial void On_modifiedonbehalfby_valueChanging(global::System.Nullable<global::System.Guid> value);
         partial void On_modifiedonbehalfby_valueChanged();
+        /// <summary>
+        /// There are no comments for Property era_validfrom in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public global::System.Nullable<global::System.DateTimeOffset> era_validfrom
+        {
+            get
+            {
+                return this._era_validfrom;
+            }
+            set
+            {
+                this.Onera_validfromChanging(value);
+                this._era_validfrom = value;
+                this.Onera_validfromChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private global::System.Nullable<global::System.DateTimeOffset> _era_validfrom;
+        partial void Onera_validfromChanging(global::System.Nullable<global::System.DateTimeOffset> value);
+        partial void Onera_validfromChanged();
         /// <summary>
         /// There are no comments for Property era_numberofbreakfasts in the schema.
         /// </summary>
@@ -254390,6 +254766,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_numberofevacueesforsupportChanging(global::System.Nullable<int> value);
         partial void Onera_numberofevacueesforsupportChanged();
         /// <summary>
+        /// There are no comments for Property era_queuefailreason in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public string era_queuefailreason
+        {
+            get
+            {
+                return this._era_queuefailreason;
+            }
+            set
+            {
+                this.Onera_queuefailreasonChanging(value);
+                this._era_queuefailreason = value;
+                this.Onera_queuefailreasonChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private string _era_queuefailreason;
+        partial void Onera_queuefailreasonChanging(string value);
+        partial void Onera_queuefailreasonChanged();
+        /// <summary>
         /// There are no comments for Property _era_internalqualifiedreceiver_value in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
@@ -254495,6 +254892,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_manualsupportChanging(string value);
         partial void Onera_manualsupportChanged();
         /// <summary>
+        /// There are no comments for Property era_lodgingcontactnumber in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public string era_lodgingcontactnumber
+        {
+            get
+            {
+                return this._era_lodgingcontactnumber;
+            }
+            set
+            {
+                this.Onera_lodgingcontactnumberChanging(value);
+                this._era_lodgingcontactnumber = value;
+                this.Onera_lodgingcontactnumberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private string _era_lodgingcontactnumber;
+        partial void Onera_lodgingcontactnumberChanging(string value);
+        partial void Onera_lodgingcontactnumberChanged();
+        /// <summary>
         /// There are no comments for Property _era_payeeid_value in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
@@ -254515,27 +254933,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Nullable<global::System.Guid> __era_payeeid_value;
         partial void On_era_payeeid_valueChanging(global::System.Nullable<global::System.Guid> value);
         partial void On_era_payeeid_valueChanged();
-        /// <summary>
-        /// There are no comments for Property era_validfrom in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
-        public global::System.Nullable<global::System.DateTimeOffset> era_validfrom
-        {
-            get
-            {
-                return this._era_validfrom;
-            }
-            set
-            {
-                this.Onera_validfromChanging(value);
-                this._era_validfrom = value;
-                this.Onera_validfromChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
-        private global::System.Nullable<global::System.DateTimeOffset> _era_validfrom;
-        partial void Onera_validfromChanging(global::System.Nullable<global::System.DateTimeOffset> value);
-        partial void Onera_validfromChanged();
         /// <summary>
         /// There are no comments for Property era_supporttype in the schema.
         /// </summary>
@@ -254810,6 +255207,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void OnstatecodeChanging(global::System.Nullable<int> value);
         partial void OnstatecodeChanged();
         /// <summary>
+        /// There are no comments for Property era_autonumber in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public string era_autonumber
+        {
+            get
+            {
+                return this._era_autonumber;
+            }
+            set
+            {
+                this.Onera_autonumberChanging(value);
+                this._era_autonumber = value;
+                this.Onera_autonumberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private string _era_autonumber;
+        partial void Onera_autonumberChanging(string value);
+        partial void Onera_autonumberChanged();
+        /// <summary>
         /// There are no comments for Property _owningteam_value in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
@@ -254852,26 +255270,26 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_numberoflunchesChanging(global::System.Nullable<int> value);
         partial void Onera_numberoflunchesChanged();
         /// <summary>
-        /// There are no comments for Property era_billetinglodgingcity in the schema.
+        /// There are no comments for Property era_queueprocessingstatus in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
-        public string era_billetinglodgingcity
+        public global::System.Nullable<int> era_queueprocessingstatus
         {
             get
             {
-                return this._era_billetinglodgingcity;
+                return this._era_queueprocessingstatus;
             }
             set
             {
-                this.Onera_billetinglodgingcityChanging(value);
-                this._era_billetinglodgingcity = value;
-                this.Onera_billetinglodgingcityChanged();
+                this.Onera_queueprocessingstatusChanging(value);
+                this._era_queueprocessingstatus = value;
+                this.Onera_queueprocessingstatusChanged();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
-        private string _era_billetinglodgingcity;
-        partial void Onera_billetinglodgingcityChanging(string value);
-        partial void Onera_billetinglodgingcityChanged();
+        private global::System.Nullable<int> _era_queueprocessingstatus;
+        partial void Onera_queueprocessingstatusChanging(global::System.Nullable<int> value);
+        partial void Onera_queueprocessingstatusChanged();
         /// <summary>
         /// There are no comments for Property exchangerate in the schema.
         /// </summary>
@@ -255670,6 +256088,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser _era_InternalQualifiedReceiver;
         partial void Onera_InternalQualifiedReceiverChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemuser value);
         partial void Onera_InternalQualifiedReceiverChanged();
+        /// <summary>
+        /// There are no comments for Property era_era_evacueesupport_era_etransfertransacti in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        public global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_etransfertransaction> era_era_evacueesupport_era_etransfertransacti
+        {
+            get
+            {
+                return this._era_era_evacueesupport_era_etransfertransacti;
+            }
+            set
+            {
+                this.Onera_era_evacueesupport_era_etransfertransactiChanging(value);
+                this._era_era_evacueesupport_era_etransfertransacti = value;
+                this.Onera_era_evacueesupport_era_etransfertransactiChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "2.7.0")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_etransfertransaction> _era_era_evacueesupport_era_etransfertransacti = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_etransfertransaction>();
+        partial void Onera_era_evacueesupport_era_etransfertransactiChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_etransfertransaction> value);
+        partial void Onera_era_evacueesupport_era_etransfertransactiChanged();
     }
     /// <summary>
     /// There are no comments for era_householdmemberSingle in the schema.
@@ -370060,12 +370499,12 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <summary>
         /// There are no comments for RetrieveUnpublished in the schema.
         /// </summary>
-        public global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mobileofflineprofileitemSingle RetrieveUnpublished()
+        public global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle RetrieveUnpublished()
         {
             global::System.Uri requestUri;
             Context.TryGetUri(this, out requestUri);
 
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mobileofflineprofileitemSingle(this.Context.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mobileofflineprofileitem>(string.Join("/", global::System.Linq.Enumerable.Select(global::System.Linq.Enumerable.Skip(requestUri.Segments, this.Context.BaseUri.Segments.Length), s => s.Trim('/'))), "Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle(this.Context.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemform>(string.Join("/", global::System.Linq.Enumerable.Select(global::System.Linq.Enumerable.Skip(requestUri.Segments, this.Context.BaseUri.Segments.Length), s => s.Trim('/'))), "Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
         }
     }
     /// <summary>
@@ -370962,12 +371401,12 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <summary>
         /// There are no comments for RetrieveUnpublished in the schema.
         /// </summary>
-        public global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mobileofflineprofileSingle RetrieveUnpublished()
+        public global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle RetrieveUnpublished()
         {
             global::System.Uri requestUri;
             Context.TryGetUri(this, out requestUri);
 
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mobileofflineprofileSingle(this.Context.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mobileofflineprofile>(string.Join("/", global::System.Linq.Enumerable.Select(global::System.Linq.Enumerable.Skip(requestUri.Segments, this.Context.BaseUri.Segments.Length), s => s.Trim('/'))), "Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle(this.Context.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemform>(string.Join("/", global::System.Linq.Enumerable.Select(global::System.Linq.Enumerable.Skip(requestUri.Segments, this.Context.BaseUri.Segments.Length), s => s.Trim('/'))), "Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
         }
         /// <summary>
         /// There are no comments for CloneMobileOfflineProfile in the schema.
@@ -383809,12 +384248,12 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <summary>
         /// There are no comments for RetrieveUnpublished in the schema.
         /// </summary>
-        public global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.navigationsettingSingle RetrieveUnpublished()
+        public global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle RetrieveUnpublished()
         {
             global::System.Uri requestUri;
             Context.TryGetUri(this, out requestUri);
 
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.navigationsettingSingle(this.Context.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.navigationsetting>(string.Join("/", global::System.Linq.Enumerable.Select(global::System.Linq.Enumerable.Skip(requestUri.Segments, this.Context.BaseUri.Segments.Length), s => s.Trim('/'))), "Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle(this.Context.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemform>(string.Join("/", global::System.Linq.Enumerable.Select(global::System.Linq.Enumerable.Skip(requestUri.Segments, this.Context.BaseUri.Segments.Length), s => s.Trim('/'))), "Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
         }
     }
     /// <summary>
@@ -514368,12 +514807,12 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <summary>
         /// There are no comments for RetrieveUnpublished in the schema.
         /// </summary>
-        public global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.savedquerySingle RetrieveUnpublished()
+        public global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle RetrieveUnpublished()
         {
             global::System.Uri requestUri;
             Context.TryGetUri(this, out requestUri);
 
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.savedquerySingle(this.Context.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.savedquery>(string.Join("/", global::System.Linq.Enumerable.Select(global::System.Linq.Enumerable.Skip(requestUri.Segments, this.Context.BaseUri.Segments.Length), s => s.Trim('/'))), "Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle(this.Context.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemform>(string.Join("/", global::System.Linq.Enumerable.Select(global::System.Linq.Enumerable.Skip(requestUri.Segments, this.Context.BaseUri.Segments.Length), s => s.Trim('/'))), "Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
         }
     }
     /// <summary>
@@ -515302,12 +515741,12 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <summary>
         /// There are no comments for RetrieveUnpublished in the schema.
         /// </summary>
-        public global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.savedqueryvisualizationSingle RetrieveUnpublished()
+        public global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle RetrieveUnpublished()
         {
             global::System.Uri requestUri;
             Context.TryGetUri(this, out requestUri);
 
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.savedqueryvisualizationSingle(this.Context.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.savedqueryvisualization>(string.Join("/", global::System.Linq.Enumerable.Select(global::System.Linq.Enumerable.Skip(requestUri.Segments, this.Context.BaseUri.Segments.Length), s => s.Trim('/'))), "Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle(this.Context.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemform>(string.Join("/", global::System.Linq.Enumerable.Select(global::System.Linq.Enumerable.Skip(requestUri.Segments, this.Context.BaseUri.Segments.Length), s => s.Trim('/'))), "Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
         }
     }
     /// <summary>
@@ -534232,12 +534671,12 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <summary>
         /// There are no comments for RetrieveUnpublished in the schema.
         /// </summary>
-        public global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.sitemapSingle RetrieveUnpublished()
+        public global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle RetrieveUnpublished()
         {
             global::System.Uri requestUri;
             Context.TryGetUri(this, out requestUri);
 
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.sitemapSingle(this.Context.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.sitemap>(string.Join("/", global::System.Linq.Enumerable.Select(global::System.Linq.Enumerable.Skip(requestUri.Segments, this.Context.BaseUri.Segments.Length), s => s.Trim('/'))), "Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle(this.Context.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemform>(string.Join("/", global::System.Linq.Enumerable.Select(global::System.Linq.Enumerable.Skip(requestUri.Segments, this.Context.BaseUri.Segments.Length), s => s.Trim('/'))), "Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
         }
     }
     /// <summary>
@@ -658841,12 +659280,12 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <summary>
         /// There are no comments for RetrieveUnpublished in the schema.
         /// </summary>
-        public global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.webresourceSingle RetrieveUnpublished()
+        public global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle RetrieveUnpublished()
         {
             global::System.Uri requestUri;
             Context.TryGetUri(this, out requestUri);
 
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.webresourceSingle(this.Context.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.webresource>(string.Join("/", global::System.Linq.Enumerable.Select(global::System.Linq.Enumerable.Skip(requestUri.Segments, this.Context.BaseUri.Segments.Length), s => s.Trim('/'))), "Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle(this.Context.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemform>(string.Join("/", global::System.Linq.Enumerable.Select(global::System.Linq.Enumerable.Skip(requestUri.Segments, this.Context.BaseUri.Segments.Length), s => s.Trim('/'))), "Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
         }
     }
     /// <summary>
@@ -695682,6 +696121,38 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
             return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_etransfertransaction_era_evacueesupSingle(_source.Context, query.GetPath(null));
         }
         /// <summary>
+        /// Get an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_etransfertransac as global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_etransfertransacSingle specified by key from an entity set
+        /// </summary>
+        /// <param name="_source">source entity set</param>
+        /// <param name="keys">dictionary with the names and values of keys</param>
+        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_etransfertransacSingle ByKey(this global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_etransfertransac> _source, global::System.Collections.Generic.IDictionary<string, object> keys)
+        {
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_etransfertransacSingle(_source.Context, _source.GetKeyPath(global::Microsoft.OData.Client.Serializer.GetKeyString(_source.Context, keys)));
+        }
+        /// <summary>
+        /// Get an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_etransfertransac as global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_etransfertransacSingle specified by key from an entity set
+        /// </summary>
+        /// <param name="_source">source entity set</param>
+        /// <param name="era_era_evacueesupport_era_etransfertransacid">The value of era_era_evacueesupport_era_etransfertransacid</param>
+        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_etransfertransacSingle ByKey(this global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_etransfertransac> _source,
+            global::System.Nullable<global::System.Guid> era_era_evacueesupport_era_etransfertransacid)
+        {
+            global::System.Collections.Generic.IDictionary<string, object> keys = new global::System.Collections.Generic.Dictionary<string, object>
+            {
+                { "era_era_evacueesupport_era_etransfertransacid", era_era_evacueesupport_era_etransfertransacid }
+            };
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_etransfertransacSingle(_source.Context, _source.GetKeyPath(global::Microsoft.OData.Client.Serializer.GetKeyString(_source.Context, keys)));
+        }
+        /// <summary>
+        /// Cast an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.crmbaseentity to its derived type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_etransfertransac
+        /// </summary>
+        /// <param name="_source">source entity</param>
+        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_etransfertransacSingle CastToera_era_evacueesupport_era_etransfertransac(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.crmbaseentity> _source)
+        {
+            global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_etransfertransac> query = _source.CastTo<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_etransfertransac>();
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_evacueesupport_era_etransfertransacSingle(_source.Context, query.GetPath(null));
+        }
+        /// <summary>
         /// Get an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_householdmember_era_evacueesupport as global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_era_householdmember_era_evacueesupportSingle specified by key from an entity set
         /// </summary>
         /// <param name="_source">source entity set</param>
@@ -704854,14 +705325,14 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <summary>
         /// There are no comments for RetrieveUnpublished in the schema.
         /// </summary>
-        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.savedqueryvisualizationSingle RetrieveUnpublished(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.savedqueryvisualization> _source)
+        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle RetrieveUnpublished(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.savedqueryvisualization> _source)
         {
             if (!_source.IsComposable)
             {
                 throw new global::System.NotSupportedException("The previous function is not composable.");
             }
 
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.savedqueryvisualizationSingle(_source.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.savedqueryvisualization>("Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle(_source.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemform>("Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
         }
         /// <summary>
         /// There are no comments for RetrieveUnpublished in the schema.
@@ -704878,122 +705349,122 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <summary>
         /// There are no comments for RetrieveUnpublished in the schema.
         /// </summary>
-        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.customcontroldefaultconfigSingle RetrieveUnpublished(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.customcontroldefaultconfig> _source)
+        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle RetrieveUnpublished(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.customcontroldefaultconfig> _source)
         {
             if (!_source.IsComposable)
             {
                 throw new global::System.NotSupportedException("The previous function is not composable.");
             }
 
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.customcontroldefaultconfigSingle(_source.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.customcontroldefaultconfig>("Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle(_source.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemform>("Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
         }
         /// <summary>
         /// There are no comments for RetrieveUnpublished in the schema.
         /// </summary>
-        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.webresourceSingle RetrieveUnpublished(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.webresource> _source)
+        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle RetrieveUnpublished(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.webresource> _source)
         {
             if (!_source.IsComposable)
             {
                 throw new global::System.NotSupportedException("The previous function is not composable.");
             }
 
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.webresourceSingle(_source.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.webresource>("Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle(_source.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemform>("Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
         }
         /// <summary>
         /// There are no comments for RetrieveUnpublished in the schema.
         /// </summary>
-        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.sitemapSingle RetrieveUnpublished(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.sitemap> _source)
+        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle RetrieveUnpublished(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.sitemap> _source)
         {
             if (!_source.IsComposable)
             {
                 throw new global::System.NotSupportedException("The previous function is not composable.");
             }
 
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.sitemapSingle(_source.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.sitemap>("Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle(_source.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemform>("Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
         }
         /// <summary>
         /// There are no comments for RetrieveUnpublished in the schema.
         /// </summary>
-        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.savedquerySingle RetrieveUnpublished(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.savedquery> _source)
+        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle RetrieveUnpublished(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.savedquery> _source)
         {
             if (!_source.IsComposable)
             {
                 throw new global::System.NotSupportedException("The previous function is not composable.");
             }
 
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.savedquerySingle(_source.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.savedquery>("Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle(_source.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemform>("Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
         }
         /// <summary>
         /// There are no comments for RetrieveUnpublished in the schema.
         /// </summary>
-        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mobileofflineprofileitemSingle RetrieveUnpublished(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mobileofflineprofileitem> _source)
+        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle RetrieveUnpublished(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mobileofflineprofileitem> _source)
         {
             if (!_source.IsComposable)
             {
                 throw new global::System.NotSupportedException("The previous function is not composable.");
             }
 
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mobileofflineprofileitemSingle(_source.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mobileofflineprofileitem>("Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle(_source.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemform>("Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
         }
         /// <summary>
         /// There are no comments for RetrieveUnpublished in the schema.
         /// </summary>
-        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mobileofflineprofileSingle RetrieveUnpublished(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mobileofflineprofile> _source)
+        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle RetrieveUnpublished(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mobileofflineprofile> _source)
         {
             if (!_source.IsComposable)
             {
                 throw new global::System.NotSupportedException("The previous function is not composable.");
             }
 
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mobileofflineprofileSingle(_source.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.mobileofflineprofile>("Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle(_source.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemform>("Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
         }
         /// <summary>
         /// There are no comments for RetrieveUnpublished in the schema.
         /// </summary>
-        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.appconfigSingle RetrieveUnpublished(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.appconfig> _source)
+        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle RetrieveUnpublished(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.appconfig> _source)
         {
             if (!_source.IsComposable)
             {
                 throw new global::System.NotSupportedException("The previous function is not composable.");
             }
 
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.appconfigSingle(_source.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.appconfig>("Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle(_source.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemform>("Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
         }
         /// <summary>
         /// There are no comments for RetrieveUnpublished in the schema.
         /// </summary>
-        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.appconfiginstanceSingle RetrieveUnpublished(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.appconfiginstance> _source)
+        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle RetrieveUnpublished(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.appconfiginstance> _source)
         {
             if (!_source.IsComposable)
             {
                 throw new global::System.NotSupportedException("The previous function is not composable.");
             }
 
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.appconfiginstanceSingle(_source.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.appconfiginstance>("Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle(_source.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemform>("Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
         }
         /// <summary>
         /// There are no comments for RetrieveUnpublished in the schema.
         /// </summary>
-        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.navigationsettingSingle RetrieveUnpublished(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.navigationsetting> _source)
+        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle RetrieveUnpublished(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.navigationsetting> _source)
         {
             if (!_source.IsComposable)
             {
                 throw new global::System.NotSupportedException("The previous function is not composable.");
             }
 
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.navigationsettingSingle(_source.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.navigationsetting>("Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle(_source.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemform>("Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
         }
         /// <summary>
         /// There are no comments for RetrieveUnpublished in the schema.
         /// </summary>
-        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.appmoduleSingle RetrieveUnpublished(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.appmodule> _source)
+        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle RetrieveUnpublished(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.appmodule> _source)
         {
             if (!_source.IsComposable)
             {
                 throw new global::System.NotSupportedException("The previous function is not composable.");
             }
 
-            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.appmoduleSingle(_source.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.appmodule>("Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemformSingle(_source.CreateFunctionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.systemform>("Microsoft.Dynamics.CRM.RetrieveUnpublished", true));
         }
         /// <summary>
         /// There are no comments for RetrieveUnpublishedMultiple in the schema.
@@ -705603,7 +706074,7 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <summary>
         /// There are no comments for DeliverIncomingEmail in the schema.
         /// </summary>
-        public static global::Microsoft.OData.Client.DataServiceActionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.email> DeliverIncomingEmail(this global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.email> _source, string MessageId, string Subject, string From, string To, string Cc, string Bcc, global::System.DateTimeOffset ReceivedOn, string SubmittedBy, string Importance, string Body, global::System.Collections.Generic.ICollection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.activitymimeattachment> Attachments, global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.crmbaseentity ExtraProperties, global::System.Nullable<bool> ValidateBeforeCreate)
+        public static global::Microsoft.OData.Client.DataServiceActionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.email> DeliverIncomingEmail(this global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.email> _source, string MessageId, string Subject, string From, string To, string Cc, string Bcc, global::System.DateTimeOffset ReceivedOn, string SubmittedBy, string Importance, string Body, global::System.Collections.Generic.ICollection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.activitymimeattachment> Attachments, global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.email ExtraProperties, global::System.Nullable<bool> ValidateBeforeCreate)
         {
             if (!_source.IsComposable)
             {
@@ -705627,7 +706098,7 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         /// <summary>
         /// There are no comments for DeliverPromoteEmail in the schema.
         /// </summary>
-        public static global::Microsoft.OData.Client.DataServiceActionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.email> DeliverPromoteEmail(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.email> _source, string MessageId, string Subject, string From, string To, string Cc, string Bcc, global::System.DateTimeOffset ReceivedOn, string SubmittedBy, string Importance, string Body, global::System.Collections.Generic.ICollection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.activitymimeattachment> Attachments, global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.crmbaseentity ExtraProperties)
+        public static global::Microsoft.OData.Client.DataServiceActionQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.email> DeliverPromoteEmail(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.email> _source, string MessageId, string Subject, string From, string To, string Cc, string Bcc, global::System.DateTimeOffset ReceivedOn, string SubmittedBy, string Importance, string Body, global::System.Collections.Generic.ICollection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.activitymimeattachment> Attachments, global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.email ExtraProperties)
         {
             if (!_source.IsComposable)
             {
