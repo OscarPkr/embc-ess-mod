@@ -181,20 +181,29 @@ export class ExistingSupportDetailsService {
       selectedSupport.category === SupportCategory.Incidentals
         ? category
         : subCategory;
+
+    //fix bug where from/to time was being pushed forward during save. Save expects the date to have a time of 0,0,0,0
+    //and adds the time field to it
+    const fromDate = new Date(selectedSupport.from);
+    const fromTime = this.dateConversionService.convertDateTimeToTime(
+      fromDate.toISOString()
+    );
+    const toDate = new Date(selectedSupport.to);
+    const toTime = this.dateConversionService.convertDateTimeToTime(
+      toDate.toISOString()
+    );
+    fromDate.setHours(0, 0, 0, 0);
+    toDate.setHours(0, 0, 0, 0);
     this.stepSupportsService.supportDetails = {
       externalReferenceId: (
         selectedSupport.supportDelivery as Referral
       ).manualReferralId?.substring(1),
       issuedBy: selectedSupport.issuedBy,
       issuedOn: selectedSupport.issuedOn,
-      fromDate: selectedSupport.from,
-      toDate: selectedSupport.to,
-      toTime: this.dateConversionService.convertDateTimeToTime(
-        selectedSupport.to
-      ),
-      fromTime: this.dateConversionService.convertDateTimeToTime(
-        selectedSupport.from
-      ),
+      fromDate: fromDate.toISOString(),
+      toDate: toDate.toISOString(),
+      toTime,
+      fromTime,
       members,
       noOfDays: this.dateConversionService.getNoOfDays(
         selectedSupport.to,
