@@ -2,13 +2,13 @@
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
+using System.Threading;
 using System.Threading.Tasks;
 using AutoMapper;
-using EMBC.ESS.Engines.Supporting.SupportGeneration.ReferralPrinting;
 using EMBC.ESS.Resources.Metadata;
 using EMBC.Utilities.Extensions;
 
-namespace EMBC.ESS.Engines.Supporting.SupportGeneration
+namespace EMBC.ESS.Engines.Supporting.SupportGeneration.ReferralPrinting
 {
     internal class SingleDocumentStrategy : ISupportGenerationStrategy
     {
@@ -21,15 +21,15 @@ namespace EMBC.ESS.Engines.Supporting.SupportGeneration
             this.metadataRepository = metadataRepository;
         }
 
-        public async Task<GenerateResponse> Generate(GenerateRequest request)
+        public async Task<GenerateResponse> Generate(GenerateRequest request, CancellationToken ct)
         {
             if (!(request is GenerateReferralsRequest r))
                 throw new InvalidOperationException($"{nameof(ISupportGenerationStrategy)} of type {nameof(SingleDocumentStrategy)} can only handle {nameof(GenerateReferralsRequest)} request types");
 
-            return await GenerateSingleReferralDocument(r);
+            return await GenerateSingleReferralDocument(r, ct);
         }
 
-        private async Task<GenerateReferralsResponse> GenerateSingleReferralDocument(GenerateReferralsRequest request)
+        private async Task<GenerateReferralsResponse> GenerateSingleReferralDocument(GenerateReferralsRequest request, CancellationToken ct)
         {
             var referrals = mapper.Map<IEnumerable<PrintReferral>>(request.Supports.Where(s => s.SupportDelivery is Shared.Contracts.Events.Referral), opts => opts.Items.Add("evacuationFile", request.File)).ToArray();
             var summaryItems = mapper.Map<IEnumerable<PrintSummary>>(request.Supports, opts => opts.Items.Add("evacuationFile", request.File)).ToArray();
