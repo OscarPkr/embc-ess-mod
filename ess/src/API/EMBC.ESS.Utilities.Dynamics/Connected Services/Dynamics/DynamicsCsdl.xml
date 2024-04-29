@@ -11220,13 +11220,15 @@
         <Property Name="_modifiedonbehalfby_value" Type="Edm.Guid" />
         <Property Name="importsequencenumber" Type="Edm.Int32" />
         <Property Name="era_eligibilitycheckid" Type="Edm.Guid" />
-        <Property Name="era_name" Type="Edm.String" Unicode="false" />
         <Property Name="_createdby_value" Type="Edm.Guid" />
         <Property Name="overriddencreatedon" Type="Edm.DateTimeOffset" />
         <Property Name="_era_task_value" Type="Edm.Guid" />
         <Property Name="_era_bcscaddress_value" Type="Edm.Guid" />
+        <Property Name="_era_needsassessment_value" Type="Edm.Guid" />
+        <Property Name="era_name" Type="Edm.String" Unicode="false" />
         <Property Name="createdon" Type="Edm.DateTimeOffset" />
         <Property Name="timezoneruleversionnumber" Type="Edm.Int32" />
+        <Property Name="era_reason" Type="Edm.String" Unicode="false" />
         <Property Name="versionnumber" Type="Edm.Int64" />
         <Property Name="statuscode" Type="Edm.Int32" />
         <Property Name="_owningbusinessunit_value" Type="Edm.Guid" />
@@ -11274,6 +11276,10 @@
           <ReferentialConstraint Property="_era_bcscaddress_value" ReferencedProperty="era_bcscaddressid" />
         </NavigationProperty>
         <NavigationProperty Name="era_era_eligibilitycheck_era_task_Eligibility" Type="Collection(mscrm.era_task)" Partner="era_EligibilityCheck" />
+        <NavigationProperty Name="era_era_eligibilitycheck_era_needassessment_EligibilityCheck" Type="Collection(mscrm.era_needassessment)" Partner="era_EligibilityCheck" />
+        <NavigationProperty Name="era_NeedsAssessment" Type="mscrm.era_needassessment" Nullable="false" Partner="era_era_needassessment_era_eligibilitycheck_NeedsAssessment">
+          <ReferentialConstraint Property="_era_needsassessment_value" ReferencedProperty="era_needassessmentid" />
+        </NavigationProperty>
       </EntityType>
       <EntityType Name="era_embcregion" BaseType="mscrm.crmbaseentity">
         <Key>
@@ -12467,12 +12473,13 @@
         <Property Name="era_hasinquiryreferral" Type="Edm.Boolean" />
         <Property Name="timezoneruleversionnumber" Type="Edm.Int32" />
         <Property Name="era_postalcode" Type="Edm.String" Unicode="false" />
+        <Property Name="_owninguser_value" Type="Edm.Guid" />
         <Property Name="era_dietaryrequirementdetails" Type="Edm.String" Unicode="false" />
         <Property Name="_era_jurisdictionid_value" Type="Edm.Guid" />
         <Property Name="era_medicationrequirement" Type="Edm.Boolean" />
         <Property Name="_modifiedby_value" Type="Edm.Guid" />
         <Property Name="era_haschildcarereferral" Type="Edm.Boolean" />
-        <Property Name="era_hashealthservicesreferral" Type="Edm.Boolean" />
+        <Property Name="era_addressline1" Type="Edm.String" Unicode="false" />
         <Property Name="statecode" Type="Edm.Int32" />
         <Property Name="_era_tasknumber_value" Type="Edm.Guid" />
         <Property Name="era_registrationlocation" Type="Edm.String" Unicode="false" />
@@ -12490,12 +12497,11 @@
         <Property Name="era_selfserveeligible" Type="Edm.Boolean" />
         <Property Name="era_haspersonalservicesreferral" Type="Edm.Boolean" />
         <Property Name="era_canevacueeprovideclothing" Type="Edm.Int32" />
-        <Property Name="era_addressline1" Type="Edm.String" Unicode="false" />
+        <Property Name="_era_eligibilitycheck_value" Type="Edm.Guid" />
         <Property Name="era_canevacueeprovidefood" Type="Edm.Int32" />
         <Property Name="era_hasenoughsupply" Type="Edm.Boolean" />
         <Property Name="overriddencreatedon" Type="Edm.DateTimeOffset" />
         <Property Name="era_insurancecoverage" Type="Edm.Int32" />
-        <Property Name="_owninguser_value" Type="Edm.Guid" />
         <Property Name="_ownerid_value" Type="Edm.Guid" />
         <Property Name="era_canevacueeprovideincidentals" Type="Edm.Int32" />
         <Property Name="era_externalreferralsdetails" Type="Edm.String" Unicode="false" />
@@ -12508,6 +12514,7 @@
         <Property Name="_era_payeeid_value" Type="Edm.Guid" />
         <Property Name="era_shelteroptions" Type="Edm.Int32" />
         <Property Name="era_name" Type="Edm.String" Unicode="false" />
+        <Property Name="era_hashealthservicesreferral" Type="Edm.Boolean" />
         <Property Name="era_selfserveoptout" Type="Edm.Boolean" />
         <Property Name="era_canevacueeprovidetransportation" Type="Edm.Int32" />
         <Property Name="createdon" Type="Edm.DateTimeOffset" />
@@ -12564,6 +12571,10 @@
         <NavigationProperty Name="era_TaskNumber" Type="mscrm.era_task" Nullable="false" Partner="era_era_task_era_needassessment_TaskNumber">
           <ReferentialConstraint Property="_era_tasknumber_value" ReferencedProperty="era_taskid" />
         </NavigationProperty>
+        <NavigationProperty Name="era_EligibilityCheck" Type="mscrm.era_eligibilitycheck" Nullable="false" Partner="era_era_eligibilitycheck_era_needassessment_EligibilityCheck">
+          <ReferentialConstraint Property="_era_eligibilitycheck_value" ReferencedProperty="era_eligibilitycheckid" />
+        </NavigationProperty>
+        <NavigationProperty Name="era_era_needassessment_era_eligibilitycheck_NeedsAssessment" Type="Collection(mscrm.era_eligibilitycheck)" Partner="era_NeedsAssessment" />
       </EntityType>
       <EntityType Name="era_portalbanner" BaseType="mscrm.crmbaseentity">
         <Key>
@@ -12913,11 +12924,12 @@
         <Property Name="utcconversiontimezonecode" Type="Edm.Int32" />
         <Property Name="_createdby_value" Type="Edm.Guid" />
         <Property Name="era_taskenddate" Type="Edm.DateTimeOffset" />
-        <Property Name="createdon" Type="Edm.DateTimeOffset" />
+        <Property Name="era_supporttypeoption" Type="Edm.Int32" />
         <Property Name="overriddencreatedon" Type="Edm.DateTimeOffset" />
         <Property Name="_ownerid_value" Type="Edm.Guid" />
         <Property Name="_createdonbehalfby_value" Type="Edm.Guid" />
         <Property Name="era_selfservesupportlimitsid" Type="Edm.Guid" />
+        <Property Name="createdon" Type="Edm.DateTimeOffset" />
         <Property Name="_owninguser_value" Type="Edm.Guid" />
         <Property Name="versionnumber" Type="Edm.Int64" />
         <NavigationProperty Name="createdby" Type="mscrm.systemuser" Nullable="false" Partner="lk_era_selfservesupportlimits_createdby">
@@ -45385,8 +45397,10 @@
           <NavigationPropertyBinding Path="era_eligibilitycheck_PrincipalObjectAttributeAccesses" Target="principalobjectattributeaccessset" />
           <NavigationPropertyBinding Path="era_eligibilitycheck_ProcessSession" Target="processsessions" />
           <NavigationPropertyBinding Path="era_eligibilitycheck_SyncErrors" Target="syncerrors" />
+          <NavigationPropertyBinding Path="era_era_eligibilitycheck_era_needassessment_EligibilityCheck" Target="era_needassessments" />
           <NavigationPropertyBinding Path="era_era_eligibilitycheck_era_task_Eligibility" Target="era_tasks" />
           <NavigationPropertyBinding Path="era_ESSFile" Target="era_evacuationfiles" />
+          <NavigationPropertyBinding Path="era_NeedsAssessment" Target="era_needassessments" />
           <NavigationPropertyBinding Path="era_Task" Target="era_tasks" />
           <NavigationPropertyBinding Path="modifiedby" Target="systemusers" />
           <NavigationPropertyBinding Path="modifiedonbehalfby" Target="systemusers" />
@@ -45740,7 +45754,9 @@
         <EntitySet Name="era_needassessments" EntityType="Microsoft.Dynamics.CRM.era_needassessment">
           <NavigationPropertyBinding Path="createdby" Target="systemusers" />
           <NavigationPropertyBinding Path="createdonbehalfby" Target="systemusers" />
+          <NavigationPropertyBinding Path="era_EligibilityCheck" Target="era_eligibilitychecks" />
           <NavigationPropertyBinding Path="era_era_householdmember_era_needassessment" Target="era_householdmembers" />
+          <NavigationPropertyBinding Path="era_era_needassessment_era_eligibilitycheck_NeedsAssessment" Target="era_eligibilitychecks" />
           <NavigationPropertyBinding Path="era_era_needassessment_era_evacuationfile_CurrentNeedsAssessmentid" Target="era_evacuationfiles" />
           <NavigationPropertyBinding Path="era_era_needassessment_era_evacueesupport_NeedsAssessmentID" Target="era_evacueesupports" />
           <NavigationPropertyBinding Path="era_EvacuationFile" Target="era_evacuationfiles" />
