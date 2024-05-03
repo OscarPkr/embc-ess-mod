@@ -2579,6 +2579,9 @@
         <NavigationProperty Name="regardingobjectid_era_eligibilitycheck" Type="mscrm.era_eligibilitycheck" Nullable="false" Partner="era_eligibilitycheck_AsyncOperations">
           <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_eligibilitycheckid" />
         </NavigationProperty>
+        <NavigationProperty Name="regardingobjectid_era_portalaccessauditlogs" Type="mscrm.era_portalaccessauditlogs" Nullable="false" Partner="era_portalaccessauditlogs_AsyncOperations">
+          <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_portalaccessauditlogsid" />
+        </NavigationProperty>
       </EntityType>
       <EntityType Name="attachment" BaseType="mscrm.crmbaseentity">
         <Key>
@@ -4350,6 +4353,9 @@
         <NavigationProperty Name="regardingobjectid_era_eligibilitycheck" Type="mscrm.era_eligibilitycheck" Nullable="false" Partner="era_eligibilitycheck_BulkDeleteFailures">
           <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_eligibilitycheckid" />
         </NavigationProperty>
+        <NavigationProperty Name="regardingobjectid_era_portalaccessauditlogs" Type="mscrm.era_portalaccessauditlogs" Nullable="false" Partner="era_portalaccessauditlogs_BulkDeleteFailures">
+          <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_portalaccessauditlogsid" />
+        </NavigationProperty>
       </EntityType>
       <EntityType Name="bulkdeleteoperation" BaseType="mscrm.crmbaseentity">
         <Key>
@@ -4871,6 +4877,7 @@
         <NavigationProperty Name="business_unit_era_selfservesupportlimits" Type="Collection(mscrm.era_selfservesupportlimits)" Partner="owningbusinessunit" />
         <NavigationProperty Name="business_unit_era_bcscaddress" Type="Collection(mscrm.era_bcscaddress)" Partner="owningbusinessunit" />
         <NavigationProperty Name="business_unit_era_eligibilitycheck" Type="Collection(mscrm.era_eligibilitycheck)" Partner="owningbusinessunit" />
+        <NavigationProperty Name="business_unit_era_portalaccessauditlogs" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="owningbusinessunit" />
       </EntityType>
       <EntityType Name="calendarrule" BaseType="mscrm.crmbaseentity">
         <Key>
@@ -7126,6 +7133,7 @@
         <NavigationProperty Name="era_BCSCAddress" Type="mscrm.era_bcscaddress" Nullable="false" Partner="era_era_bcscaddress_contact_BCSCAddress">
           <ReferentialConstraint Property="_era_bcscaddress_value" ReferencedProperty="era_bcscaddressid" />
         </NavigationProperty>
+        <NavigationProperty Name="era_contact_era_portalaccessauditlogs_EvacueeProfile" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="era_EvacueeProfile" />
         <Annotation Term="OData.Community.Keys.V1.AlternateKeys">
           <Collection>
             <Record Type="OData.Community.Keys.V1.AlternateKey">
@@ -11212,30 +11220,33 @@
         <Key>
           <PropertyRef Name="era_eligibilitycheckid" />
         </Key>
-        <Property Name="_modifiedby_value" Type="Edm.Guid" />
-        <Property Name="_era_essfile_value" Type="Edm.Guid" />
-        <Property Name="modifiedon" Type="Edm.DateTimeOffset" />
-        <Property Name="_owningteam_value" Type="Edm.Guid" />
-        <Property Name="statecode" Type="Edm.Int32" />
-        <Property Name="_modifiedonbehalfby_value" Type="Edm.Guid" />
-        <Property Name="importsequencenumber" Type="Edm.Int32" />
-        <Property Name="era_eligibilitycheckid" Type="Edm.Guid" />
-        <Property Name="_createdby_value" Type="Edm.Guid" />
-        <Property Name="overriddencreatedon" Type="Edm.DateTimeOffset" />
-        <Property Name="_era_task_value" Type="Edm.Guid" />
-        <Property Name="_era_bcscaddress_value" Type="Edm.Guid" />
+        <Property Name="era_eligibilityperiodfrom" Type="Edm.DateTimeOffset" />
         <Property Name="_era_needsassessment_value" Type="Edm.Guid" />
-        <Property Name="era_name" Type="Edm.String" Unicode="false" />
-        <Property Name="createdon" Type="Edm.DateTimeOffset" />
-        <Property Name="timezoneruleversionnumber" Type="Edm.Int32" />
-        <Property Name="era_reason" Type="Edm.String" Unicode="false" />
-        <Property Name="versionnumber" Type="Edm.Int64" />
+        <Property Name="era_iseligible" Type="Edm.Int32" />
         <Property Name="statuscode" Type="Edm.Int32" />
-        <Property Name="_owningbusinessunit_value" Type="Edm.Guid" />
-        <Property Name="_createdonbehalfby_value" Type="Edm.Guid" />
-        <Property Name="_ownerid_value" Type="Edm.Guid" />
+        <Property Name="era_reason" Type="Edm.String" Unicode="false" />
         <Property Name="utcconversiontimezonecode" Type="Edm.Int32" />
+        <Property Name="modifiedon" Type="Edm.DateTimeOffset" />
+        <Property Name="era_name" Type="Edm.String" Unicode="false" />
+        <Property Name="_createdonbehalfby_value" Type="Edm.Guid" />
+        <Property Name="era_eligibilitycheckid" Type="Edm.Guid" />
+        <Property Name="_era_essfile_value" Type="Edm.Guid" />
+        <Property Name="statecode" Type="Edm.Int32" />
+        <Property Name="era_eligibilityperiodto" Type="Edm.DateTimeOffset" />
+        <Property Name="_owningbusinessunit_value" Type="Edm.Guid" />
+        <Property Name="timezoneruleversionnumber" Type="Edm.Int32" />
+        <Property Name="_ownerid_value" Type="Edm.Guid" />
+        <Property Name="_createdby_value" Type="Edm.Guid" />
+        <Property Name="_modifiedby_value" Type="Edm.Guid" />
+        <Property Name="_owningteam_value" Type="Edm.Guid" />
+        <Property Name="_era_task_value" Type="Edm.Guid" />
+        <Property Name="overriddencreatedon" Type="Edm.DateTimeOffset" />
+        <Property Name="createdon" Type="Edm.DateTimeOffset" />
         <Property Name="_owninguser_value" Type="Edm.Guid" />
+        <Property Name="_modifiedonbehalfby_value" Type="Edm.Guid" />
+        <Property Name="_era_bcscaddress_value" Type="Edm.Guid" />
+        <Property Name="versionnumber" Type="Edm.Int64" />
+        <Property Name="importsequencenumber" Type="Edm.Int32" />
         <NavigationProperty Name="createdby" Type="mscrm.systemuser" Nullable="false" Partner="lk_era_eligibilitycheck_createdby">
           <ReferentialConstraint Property="_createdby_value" ReferencedProperty="systemuserid" />
         </NavigationProperty>
@@ -11895,6 +11906,7 @@
         <NavigationProperty Name="era_era_essteamuser_era_evacueesupport_IssuedBy" Type="Collection(mscrm.era_evacueesupport)" Partner="era_IssuedById" />
         <NavigationProperty Name="era_era_essteamuser_era_referralprint_RequestingUserId" Type="Collection(mscrm.era_referralprint)" Partner="era_RequestingUserId" />
         <NavigationProperty Name="era_era_essteamuser_era_evacueeemailinvite_ESSTeamUser" Type="Collection(mscrm.era_evacueeemailinvite)" Partner="era_ESSTeamUser" />
+        <NavigationProperty Name="era_era_essteamuser_era_portalaccessauditlogs_Responder" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="era_Responder" />
       </EntityType>
       <EntityType Name="era_etransfertransaction" BaseType="mscrm.crmbaseentity">
         <Key>
@@ -12098,6 +12110,7 @@
         </NavigationProperty>
         <NavigationProperty Name="era_era_evacuationfile_era_referralprint_ESSFile" Type="Collection(mscrm.era_referralprint)" Partner="era_ESSFileId" />
         <NavigationProperty Name="era_era_evacuationfile_era_eligibilitycheck_ESSFile" Type="Collection(mscrm.era_eligibilitycheck)" Partner="era_ESSFile" />
+        <NavigationProperty Name="era_era_evacuationfile_era_portalaccessauditlogs_ESSFileNumber" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="era_ESSFileNumber" />
       </EntityType>
       <EntityType Name="era_evacueeemailinvite" BaseType="mscrm.crmbaseentity">
         <Key>
@@ -12575,6 +12588,74 @@
           <ReferentialConstraint Property="_era_eligibilitycheck_value" ReferencedProperty="era_eligibilitycheckid" />
         </NavigationProperty>
         <NavigationProperty Name="era_era_needassessment_era_eligibilitycheck_NeedsAssessment" Type="Collection(mscrm.era_eligibilitycheck)" Partner="era_NeedsAssessment" />
+      </EntityType>
+      <EntityType Name="era_portalaccessauditlogs" BaseType="mscrm.crmbaseentity">
+        <Key>
+          <PropertyRef Name="era_portalaccessauditlogsid" />
+        </Key>
+        <Property Name="versionnumber" Type="Edm.Int64" />
+        <Property Name="_owningteam_value" Type="Edm.Guid" />
+        <Property Name="timezoneruleversionnumber" Type="Edm.Int32" />
+        <Property Name="createdon" Type="Edm.DateTimeOffset" />
+        <Property Name="utcconversiontimezonecode" Type="Edm.Int32" />
+        <Property Name="statecode" Type="Edm.Int32" />
+        <Property Name="statuscode" Type="Edm.Int32" />
+        <Property Name="_owninguser_value" Type="Edm.Guid" />
+        <Property Name="overriddencreatedon" Type="Edm.DateTimeOffset" />
+        <Property Name="era_name" Type="Edm.String" Unicode="false" />
+        <Property Name="era_fileaccessreason" Type="Edm.Int32" />
+        <Property Name="_era_essfilenumber_value" Type="Edm.Guid" />
+        <Property Name="_modifiedby_value" Type="Edm.Guid" />
+        <Property Name="_createdby_value" Type="Edm.Guid" />
+        <Property Name="_era_evacueeprofile_value" Type="Edm.Guid" />
+        <Property Name="_createdonbehalfby_value" Type="Edm.Guid" />
+        <Property Name="_ownerid_value" Type="Edm.Guid" />
+        <Property Name="era_datetimeaccessed" Type="Edm.DateTimeOffset" />
+        <Property Name="modifiedon" Type="Edm.DateTimeOffset" />
+        <Property Name="_era_responder_value" Type="Edm.Guid" />
+        <Property Name="era_portalaccessauditlogsid" Type="Edm.Guid" />
+        <Property Name="_modifiedonbehalfby_value" Type="Edm.Guid" />
+        <Property Name="_owningbusinessunit_value" Type="Edm.Guid" />
+        <Property Name="importsequencenumber" Type="Edm.Int32" />
+        <NavigationProperty Name="createdby" Type="mscrm.systemuser" Nullable="false" Partner="lk_era_portalaccessauditlogs_createdby">
+          <ReferentialConstraint Property="_createdby_value" ReferencedProperty="systemuserid" />
+        </NavigationProperty>
+        <NavigationProperty Name="createdonbehalfby" Type="mscrm.systemuser" Nullable="false" Partner="lk_era_portalaccessauditlogs_createdonbehalfby">
+          <ReferentialConstraint Property="_createdonbehalfby_value" ReferencedProperty="systemuserid" />
+        </NavigationProperty>
+        <NavigationProperty Name="modifiedby" Type="mscrm.systemuser" Nullable="false" Partner="lk_era_portalaccessauditlogs_modifiedby">
+          <ReferentialConstraint Property="_modifiedby_value" ReferencedProperty="systemuserid" />
+        </NavigationProperty>
+        <NavigationProperty Name="modifiedonbehalfby" Type="mscrm.systemuser" Nullable="false" Partner="lk_era_portalaccessauditlogs_modifiedonbehalfby">
+          <ReferentialConstraint Property="_modifiedonbehalfby_value" ReferencedProperty="systemuserid" />
+        </NavigationProperty>
+        <NavigationProperty Name="owninguser" Type="mscrm.systemuser" Nullable="false" Partner="user_era_portalaccessauditlogs">
+          <ReferentialConstraint Property="_owninguser_value" ReferencedProperty="systemuserid" />
+        </NavigationProperty>
+        <NavigationProperty Name="owningteam" Type="mscrm.team" Nullable="false" Partner="team_era_portalaccessauditlogs">
+          <ReferentialConstraint Property="_owningteam_value" ReferencedProperty="teamid" />
+        </NavigationProperty>
+        <NavigationProperty Name="ownerid" Type="mscrm.principal" Nullable="false" Partner="owner_era_portalaccessauditlogs">
+          <ReferentialConstraint Property="_ownerid_value" ReferencedProperty="ownerid" />
+        </NavigationProperty>
+        <NavigationProperty Name="owningbusinessunit" Type="mscrm.businessunit" Nullable="false" Partner="business_unit_era_portalaccessauditlogs">
+          <ReferentialConstraint Property="_owningbusinessunit_value" ReferencedProperty="businessunitid" />
+        </NavigationProperty>
+        <NavigationProperty Name="era_portalaccessauditlogs_SyncErrors" Type="Collection(mscrm.syncerror)" Partner="regardingobjectid_era_portalaccessauditlogs" />
+        <NavigationProperty Name="era_portalaccessauditlogs_AsyncOperations" Type="Collection(mscrm.asyncoperation)" Partner="regardingobjectid_era_portalaccessauditlogs" />
+        <NavigationProperty Name="era_portalaccessauditlogs_MailboxTrackingFolders" Type="Collection(mscrm.mailboxtrackingfolder)" Partner="regardingobjectid_era_portalaccessauditlogs" />
+        <NavigationProperty Name="era_portalaccessauditlogs_ProcessSession" Type="Collection(mscrm.processsession)" Partner="regardingobjectid_era_portalaccessauditlogs" />
+        <NavigationProperty Name="era_portalaccessauditlogs_BulkDeleteFailures" Type="Collection(mscrm.bulkdeletefailure)" Partner="regardingobjectid_era_portalaccessauditlogs" />
+        <NavigationProperty Name="era_portalaccessauditlogs_PrincipalObjectAttributeAccesses" Type="Collection(mscrm.principalobjectattributeaccess)" Partner="objectid_era_portalaccessauditlogs" />
+        <NavigationProperty Name="era_Responder" Type="mscrm.era_essteamuser" Nullable="false" Partner="era_era_essteamuser_era_portalaccessauditlogs_Responder">
+          <ReferentialConstraint Property="_era_responder_value" ReferencedProperty="era_essteamuserid" />
+        </NavigationProperty>
+        <NavigationProperty Name="era_ESSFileNumber" Type="mscrm.era_evacuationfile" Nullable="false" Partner="era_era_evacuationfile_era_portalaccessauditlogs_ESSFileNumber">
+          <ReferentialConstraint Property="_era_essfilenumber_value" ReferencedProperty="era_evacuationfileid" />
+        </NavigationProperty>
+        <NavigationProperty Name="era_EvacueeProfile" Type="mscrm.contact" Nullable="false" Partner="era_contact_era_portalaccessauditlogs_EvacueeProfile">
+          <ReferentialConstraint Property="_era_evacueeprofile_value" ReferencedProperty="contactid" />
+        </NavigationProperty>
       </EntityType>
       <EntityType Name="era_portalbanner" BaseType="mscrm.crmbaseentity">
         <Key>
@@ -17836,6 +17917,9 @@
         </NavigationProperty>
         <NavigationProperty Name="regardingobjectid_era_eligibilitycheck" Type="mscrm.era_eligibilitycheck" Nullable="false" Partner="era_eligibilitycheck_MailboxTrackingFolders">
           <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_eligibilitycheckid" />
+        </NavigationProperty>
+        <NavigationProperty Name="regardingobjectid_era_portalaccessauditlogs" Type="mscrm.era_portalaccessauditlogs" Nullable="false" Partner="era_portalaccessauditlogs_MailboxTrackingFolders">
+          <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_portalaccessauditlogsid" />
         </NavigationProperty>
       </EntityType>
       <EntityType Name="mailmergetemplate" BaseType="mscrm.crmbaseentity">
@@ -23571,6 +23655,7 @@
         <NavigationProperty Name="owner_era_selfservesupportlimits" Type="Collection(mscrm.era_selfservesupportlimits)" Partner="ownerid" />
         <NavigationProperty Name="owner_era_bcscaddress" Type="Collection(mscrm.era_bcscaddress)" Partner="ownerid" />
         <NavigationProperty Name="owner_era_eligibilitycheck" Type="Collection(mscrm.era_eligibilitycheck)" Partner="ownerid" />
+        <NavigationProperty Name="owner_era_portalaccessauditlogs" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="ownerid" />
       </EntityType>
       <EntityType Name="package_solution" BaseType="mscrm.crmbaseentity">
         <Key>
@@ -25151,6 +25236,9 @@
         <NavigationProperty Name="objectid_era_eligibilitycheck" Type="mscrm.era_eligibilitycheck" Nullable="false" Partner="era_eligibilitycheck_PrincipalObjectAttributeAccesses">
           <ReferentialConstraint Property="_objectid_value" ReferencedProperty="era_eligibilitycheckid" />
         </NavigationProperty>
+        <NavigationProperty Name="objectid_era_portalaccessauditlogs" Type="mscrm.era_portalaccessauditlogs" Nullable="false" Partner="era_portalaccessauditlogs_PrincipalObjectAttributeAccesses">
+          <ReferentialConstraint Property="_objectid_value" ReferencedProperty="era_portalaccessauditlogsid" />
+        </NavigationProperty>
       </EntityType>
       <EntityType Name="privilege" BaseType="mscrm.crmbaseentity">
         <Key>
@@ -25930,6 +26018,9 @@
         </NavigationProperty>
         <NavigationProperty Name="regardingobjectid_era_eligibilitycheck" Type="mscrm.era_eligibilitycheck" Nullable="false" Partner="era_eligibilitycheck_ProcessSession">
           <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_eligibilitycheckid" />
+        </NavigationProperty>
+        <NavigationProperty Name="regardingobjectid_era_portalaccessauditlogs" Type="mscrm.era_portalaccessauditlogs" Nullable="false" Partner="era_portalaccessauditlogs_ProcessSession">
+          <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_portalaccessauditlogsid" />
         </NavigationProperty>
       </EntityType>
       <EntityType Name="processstageparameter" BaseType="mscrm.crmbaseentity">
@@ -31446,6 +31537,9 @@
         <NavigationProperty Name="regardingobjectid_era_eligibilitycheck" Type="mscrm.era_eligibilitycheck" Nullable="false" Partner="era_eligibilitycheck_SyncErrors">
           <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_eligibilitycheckid" />
         </NavigationProperty>
+        <NavigationProperty Name="regardingobjectid_era_portalaccessauditlogs" Type="mscrm.era_portalaccessauditlogs" Nullable="false" Partner="era_portalaccessauditlogs_SyncErrors">
+          <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_portalaccessauditlogsid" />
+        </NavigationProperty>
       </EntityType>
       <EntityType Name="systemform" BaseType="mscrm.crmbaseentity">
         <Key>
@@ -33253,6 +33347,11 @@
         <NavigationProperty Name="lk_era_eligibilitycheck_modifiedby" Type="Collection(mscrm.era_eligibilitycheck)" Partner="modifiedby" />
         <NavigationProperty Name="lk_era_eligibilitycheck_modifiedonbehalfby" Type="Collection(mscrm.era_eligibilitycheck)" Partner="modifiedonbehalfby" />
         <NavigationProperty Name="user_era_eligibilitycheck" Type="Collection(mscrm.era_eligibilitycheck)" Partner="owninguser" />
+        <NavigationProperty Name="lk_era_portalaccessauditlogs_createdby" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="createdby" />
+        <NavigationProperty Name="lk_era_portalaccessauditlogs_createdonbehalfby" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="createdonbehalfby" />
+        <NavigationProperty Name="lk_era_portalaccessauditlogs_modifiedby" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="modifiedby" />
+        <NavigationProperty Name="lk_era_portalaccessauditlogs_modifiedonbehalfby" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="modifiedonbehalfby" />
+        <NavigationProperty Name="user_era_portalaccessauditlogs" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="owninguser" />
       </EntityType>
       <EntityType Name="systemusersyncmappingprofiles" BaseType="mscrm.crmbaseentity">
         <Key>
@@ -33623,6 +33722,7 @@
         <NavigationProperty Name="team_era_selfservesupportlimits" Type="Collection(mscrm.era_selfservesupportlimits)" Partner="owningteam" />
         <NavigationProperty Name="team_era_bcscaddress" Type="Collection(mscrm.era_bcscaddress)" Partner="owningteam" />
         <NavigationProperty Name="team_era_eligibilitycheck" Type="Collection(mscrm.era_eligibilitycheck)" Partner="owningteam" />
+        <NavigationProperty Name="team_era_portalaccessauditlogs" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="owningteam" />
         <Annotation Term="OData.Community.Keys.V1.AlternateKeys">
           <Collection>
             <Record Type="OData.Community.Keys.V1.AlternateKey">
@@ -42529,6 +42629,7 @@
           <NavigationPropertyBinding Path="regardingobjectid_era_householdmember" Target="era_householdmembers" />
           <NavigationPropertyBinding Path="regardingobjectid_era_jurisdiction" Target="era_jurisdictions" />
           <NavigationPropertyBinding Path="regardingobjectid_era_needassessment" Target="era_needassessments" />
+          <NavigationPropertyBinding Path="regardingobjectid_era_portalaccessauditlogs" Target="era_portalaccessauditlogses" />
           <NavigationPropertyBinding Path="regardingobjectid_era_portalbanner" Target="era_portalbanners" />
           <NavigationPropertyBinding Path="regardingobjectid_era_provinceterritories" Target="era_provinceterritorieses" />
           <NavigationPropertyBinding Path="regardingobjectid_era_referral" Target="era_referrals" />
@@ -43105,6 +43206,7 @@
           <NavigationPropertyBinding Path="regardingobjectid_era_householdmember" Target="era_householdmembers" />
           <NavigationPropertyBinding Path="regardingobjectid_era_jurisdiction" Target="era_jurisdictions" />
           <NavigationPropertyBinding Path="regardingobjectid_era_needassessment" Target="era_needassessments" />
+          <NavigationPropertyBinding Path="regardingobjectid_era_portalaccessauditlogs" Target="era_portalaccessauditlogses" />
           <NavigationPropertyBinding Path="regardingobjectid_era_portalbanner" Target="era_portalbanners" />
           <NavigationPropertyBinding Path="regardingobjectid_era_provinceterritories" Target="era_provinceterritorieses" />
           <NavigationPropertyBinding Path="regardingobjectid_era_referral" Target="era_referrals" />
@@ -43432,6 +43534,7 @@
           <NavigationPropertyBinding Path="business_unit_era_householdmember" Target="era_householdmembers" />
           <NavigationPropertyBinding Path="business_unit_era_jurisdiction" Target="era_jurisdictions" />
           <NavigationPropertyBinding Path="business_unit_era_needassessment" Target="era_needassessments" />
+          <NavigationPropertyBinding Path="business_unit_era_portalaccessauditlogs" Target="era_portalaccessauditlogses" />
           <NavigationPropertyBinding Path="business_unit_era_portalbanner" Target="era_portalbanners" />
           <NavigationPropertyBinding Path="business_unit_era_provinceterritories" Target="era_provinceterritorieses" />
           <NavigationPropertyBinding Path="business_unit_era_referral" Target="era_referrals" />
@@ -44211,6 +44314,7 @@
           <NavigationPropertyBinding Path="era_contact_era_evacueesupport" Target="era_evacueesupports" />
           <NavigationPropertyBinding Path="era_contact_era_householdmember_Registrantid" Target="era_householdmembers" />
           <NavigationPropertyBinding Path="era_contact_era_needassessment" Target="era_needassessments" />
+          <NavigationPropertyBinding Path="era_contact_era_portalaccessauditlogs_EvacueeProfile" Target="era_portalaccessauditlogses" />
           <NavigationPropertyBinding Path="era_Country" Target="era_countries" />
           <NavigationPropertyBinding Path="era_evacuationfile_Registrant" Target="era_evacuationfiles" />
           <NavigationPropertyBinding Path="era_MailingCity" Target="era_jurisdictions" />
@@ -45576,6 +45680,7 @@
           <NavigationPropertyBinding Path="era_era_essteamuser_era_evacueeemailinvite_ESSTeamUser" Target="era_evacueeemailinvites" />
           <NavigationPropertyBinding Path="era_era_essteamuser_era_evacueesupport_IssuedBy" Target="era_evacueesupports" />
           <NavigationPropertyBinding Path="era_era_essteamuser_era_needassessment_ReviewedByid" Target="era_needassessments" />
+          <NavigationPropertyBinding Path="era_era_essteamuser_era_portalaccessauditlogs_Responder" Target="era_portalaccessauditlogses" />
           <NavigationPropertyBinding Path="era_era_essteamuser_era_referralprint_RequestingUserId" Target="era_referralprints" />
           <NavigationPropertyBinding Path="era_ESSTeamId" Target="era_essteams" />
           <NavigationPropertyBinding Path="era_essteamuser_AsyncOperations" Target="asyncoperations" />
@@ -45625,6 +45730,7 @@
           <NavigationPropertyBinding Path="era_era_evacuationfile_era_essfilenote_ESSFileID" Target="era_essfilenotes" />
           <NavigationPropertyBinding Path="era_era_evacuationfile_era_evacueesupport_ESSFileId" Target="era_evacueesupports" />
           <NavigationPropertyBinding Path="era_era_evacuationfile_era_householdmember_EvacuationFileid" Target="era_householdmembers" />
+          <NavigationPropertyBinding Path="era_era_evacuationfile_era_portalaccessauditlogs_ESSFileNumber" Target="era_portalaccessauditlogses" />
           <NavigationPropertyBinding Path="era_era_evacuationfile_era_referralprint_ESSFile" Target="era_referralprints" />
           <NavigationPropertyBinding Path="era_EvacuatedFromID" Target="era_jurisdictions" />
           <NavigationPropertyBinding Path="era_evacuationfile_AsyncOperations" Target="asyncoperations" />
@@ -45773,6 +45879,25 @@
           <NavigationPropertyBinding Path="era_PayeeId" Target="contacts" />
           <NavigationPropertyBinding Path="era_ReviewedByid" Target="era_essteamusers" />
           <NavigationPropertyBinding Path="era_TaskNumber" Target="era_tasks" />
+          <NavigationPropertyBinding Path="modifiedby" Target="systemusers" />
+          <NavigationPropertyBinding Path="modifiedonbehalfby" Target="systemusers" />
+          <NavigationPropertyBinding Path="ownerid" Target="owners" />
+          <NavigationPropertyBinding Path="owningbusinessunit" Target="businessunits" />
+          <NavigationPropertyBinding Path="owningteam" Target="teams" />
+          <NavigationPropertyBinding Path="owninguser" Target="systemusers" />
+        </EntitySet>
+        <EntitySet Name="era_portalaccessauditlogses" EntityType="Microsoft.Dynamics.CRM.era_portalaccessauditlogs">
+          <NavigationPropertyBinding Path="createdby" Target="systemusers" />
+          <NavigationPropertyBinding Path="createdonbehalfby" Target="systemusers" />
+          <NavigationPropertyBinding Path="era_ESSFileNumber" Target="era_evacuationfiles" />
+          <NavigationPropertyBinding Path="era_EvacueeProfile" Target="contacts" />
+          <NavigationPropertyBinding Path="era_portalaccessauditlogs_AsyncOperations" Target="asyncoperations" />
+          <NavigationPropertyBinding Path="era_portalaccessauditlogs_BulkDeleteFailures" Target="bulkdeletefailures" />
+          <NavigationPropertyBinding Path="era_portalaccessauditlogs_MailboxTrackingFolders" Target="mailboxtrackingfolders" />
+          <NavigationPropertyBinding Path="era_portalaccessauditlogs_PrincipalObjectAttributeAccesses" Target="principalobjectattributeaccessset" />
+          <NavigationPropertyBinding Path="era_portalaccessauditlogs_ProcessSession" Target="processsessions" />
+          <NavigationPropertyBinding Path="era_portalaccessauditlogs_SyncErrors" Target="syncerrors" />
+          <NavigationPropertyBinding Path="era_Responder" Target="era_essteamusers" />
           <NavigationPropertyBinding Path="modifiedby" Target="systemusers" />
           <NavigationPropertyBinding Path="modifiedonbehalfby" Target="systemusers" />
           <NavigationPropertyBinding Path="ownerid" Target="owners" />
@@ -47254,6 +47379,7 @@
           <NavigationPropertyBinding Path="regardingobjectid_era_householdmember" Target="era_householdmembers" />
           <NavigationPropertyBinding Path="regardingobjectid_era_jurisdiction" Target="era_jurisdictions" />
           <NavigationPropertyBinding Path="regardingobjectid_era_needassessment" Target="era_needassessments" />
+          <NavigationPropertyBinding Path="regardingobjectid_era_portalaccessauditlogs" Target="era_portalaccessauditlogses" />
           <NavigationPropertyBinding Path="regardingobjectid_era_portalbanner" Target="era_portalbanners" />
           <NavigationPropertyBinding Path="regardingobjectid_era_provinceterritories" Target="era_provinceterritorieses" />
           <NavigationPropertyBinding Path="regardingobjectid_era_referral" Target="era_referrals" />
@@ -49266,6 +49392,7 @@
           <NavigationPropertyBinding Path="objectid_era_householdmember" Target="era_householdmembers" />
           <NavigationPropertyBinding Path="objectid_era_jurisdiction" Target="era_jurisdictions" />
           <NavigationPropertyBinding Path="objectid_era_needassessment" Target="era_needassessments" />
+          <NavigationPropertyBinding Path="objectid_era_portalaccessauditlogs" Target="era_portalaccessauditlogses" />
           <NavigationPropertyBinding Path="objectid_era_portalbanner" Target="era_portalbanners" />
           <NavigationPropertyBinding Path="objectid_era_provinceterritories" Target="era_provinceterritorieses" />
           <NavigationPropertyBinding Path="objectid_era_referral" Target="era_referrals" />
@@ -49535,6 +49662,7 @@
           <NavigationPropertyBinding Path="regardingobjectid_era_householdmember" Target="era_householdmembers" />
           <NavigationPropertyBinding Path="regardingobjectid_era_jurisdiction" Target="era_jurisdictions" />
           <NavigationPropertyBinding Path="regardingobjectid_era_needassessment" Target="era_needassessments" />
+          <NavigationPropertyBinding Path="regardingobjectid_era_portalaccessauditlogs" Target="era_portalaccessauditlogses" />
           <NavigationPropertyBinding Path="regardingobjectid_era_portalbanner" Target="era_portalbanners" />
           <NavigationPropertyBinding Path="regardingobjectid_era_provinceterritories" Target="era_provinceterritorieses" />
           <NavigationPropertyBinding Path="regardingobjectid_era_referral" Target="era_referrals" />
@@ -51151,6 +51279,7 @@
           <NavigationPropertyBinding Path="regardingobjectid_era_householdmember" Target="era_householdmembers" />
           <NavigationPropertyBinding Path="regardingobjectid_era_jurisdiction" Target="era_jurisdictions" />
           <NavigationPropertyBinding Path="regardingobjectid_era_needassessment" Target="era_needassessments" />
+          <NavigationPropertyBinding Path="regardingobjectid_era_portalaccessauditlogs" Target="era_portalaccessauditlogses" />
           <NavigationPropertyBinding Path="regardingobjectid_era_portalbanner" Target="era_portalbanners" />
           <NavigationPropertyBinding Path="regardingobjectid_era_provinceterritories" Target="era_provinceterritorieses" />
           <NavigationPropertyBinding Path="regardingobjectid_era_referral" Target="era_referrals" />
@@ -51786,6 +51915,10 @@
           <NavigationPropertyBinding Path="lk_era_needassessment_createdonbehalfby" Target="era_needassessments" />
           <NavigationPropertyBinding Path="lk_era_needassessment_modifiedby" Target="era_needassessments" />
           <NavigationPropertyBinding Path="lk_era_needassessment_modifiedonbehalfby" Target="era_needassessments" />
+          <NavigationPropertyBinding Path="lk_era_portalaccessauditlogs_createdby" Target="era_portalaccessauditlogses" />
+          <NavigationPropertyBinding Path="lk_era_portalaccessauditlogs_createdonbehalfby" Target="era_portalaccessauditlogses" />
+          <NavigationPropertyBinding Path="lk_era_portalaccessauditlogs_modifiedby" Target="era_portalaccessauditlogses" />
+          <NavigationPropertyBinding Path="lk_era_portalaccessauditlogs_modifiedonbehalfby" Target="era_portalaccessauditlogses" />
           <NavigationPropertyBinding Path="lk_era_portalbanner_createdby" Target="era_portalbanners" />
           <NavigationPropertyBinding Path="lk_era_portalbanner_createdonbehalfby" Target="era_portalbanners" />
           <NavigationPropertyBinding Path="lk_era_portalbanner_modifiedby" Target="era_portalbanners" />
@@ -52820,6 +52953,7 @@
           <NavigationPropertyBinding Path="user_era_householdmember" Target="era_householdmembers" />
           <NavigationPropertyBinding Path="user_era_jurisdiction" Target="era_jurisdictions" />
           <NavigationPropertyBinding Path="user_era_needassessment" Target="era_needassessments" />
+          <NavigationPropertyBinding Path="user_era_portalaccessauditlogs" Target="era_portalaccessauditlogses" />
           <NavigationPropertyBinding Path="user_era_portalbanner" Target="era_portalbanners" />
           <NavigationPropertyBinding Path="user_era_provinceterritories" Target="era_provinceterritorieses" />
           <NavigationPropertyBinding Path="user_era_referral" Target="era_referrals" />
@@ -53068,6 +53202,7 @@
           <NavigationPropertyBinding Path="team_era_householdmember" Target="era_householdmembers" />
           <NavigationPropertyBinding Path="team_era_jurisdiction" Target="era_jurisdictions" />
           <NavigationPropertyBinding Path="team_era_needassessment" Target="era_needassessments" />
+          <NavigationPropertyBinding Path="team_era_portalaccessauditlogs" Target="era_portalaccessauditlogses" />
           <NavigationPropertyBinding Path="team_era_portalbanner" Target="era_portalbanners" />
           <NavigationPropertyBinding Path="team_era_provinceterritories" Target="era_provinceterritorieses" />
           <NavigationPropertyBinding Path="team_era_referral" Target="era_referrals" />
