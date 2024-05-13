@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-// Generation date: 2024-05-04 10:06:51 AM
+// Generation date: 2024-05-10 2:09:25 PM
 namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
 {
     /// <summary>
@@ -291862,28 +291862,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_haschildcarereferralChanging(global::System.Nullable<bool> value);
         partial void Onera_haschildcarereferralChanged();
         /// <summary>
-        /// There are no comments for Property era_addressline1 in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-
-        public virtual string era_addressline1
-        {
-            get
-            {
-                return this._era_addressline1;
-            }
-            set
-            {
-                this.Onera_addressline1Changing(value);
-                this._era_addressline1 = value;
-                this.Onera_addressline1Changed();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private string _era_addressline1;
-        partial void Onera_addressline1Changing(string value);
-        partial void Onera_addressline1Changed();
-        /// <summary>
         /// There are no comments for Property _era_tasknumber_value in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
@@ -292346,27 +292324,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_insurancecoverageChanging(global::System.Nullable<int> value);
         partial void Onera_insurancecoverageChanged();
         /// <summary>
-        /// There are no comments for Property era_selfserveeligible in the schema.
+        /// There are no comments for Property era_addressline1 in the schema.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
 
-        public virtual global::System.Nullable<bool> era_selfserveeligible
+        public virtual string era_addressline1
         {
             get
             {
-                return this._era_selfserveeligible;
+                return this._era_addressline1;
             }
             set
             {
-                this.Onera_selfserveeligibleChanging(value);
-                this._era_selfserveeligible = value;
-                this.Onera_selfserveeligibleChanged();
+                this.Onera_addressline1Changing(value);
+                this._era_addressline1 = value;
+                this.Onera_addressline1Changed();
             }
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<bool> _era_selfserveeligible;
-        partial void Onera_selfserveeligibleChanging(global::System.Nullable<bool> value);
-        partial void Onera_selfserveeligibleChanged();
+        private string _era_addressline1;
+        partial void Onera_addressline1Changing(string value);
+        partial void Onera_addressline1Changed();
         /// <summary>
         /// There are no comments for Property era_needsassessmenttype in the schema.
         /// </summary>
@@ -292587,28 +292565,6 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::System.Nullable<global::System.Guid> __era_reviewedbyid_value;
         partial void On_era_reviewedbyid_valueChanging(global::System.Nullable<global::System.Guid> value);
         partial void On_era_reviewedbyid_valueChanged();
-        /// <summary>
-        /// There are no comments for Property era_selfserveoptout in the schema.
-        /// </summary>
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-
-        public virtual global::System.Nullable<bool> era_selfserveoptout
-        {
-            get
-            {
-                return this._era_selfserveoptout;
-            }
-            set
-            {
-                this.Onera_selfserveoptoutChanging(value);
-                this._era_selfserveoptout = value;
-                this.Onera_selfserveoptoutChanged();
-            }
-        }
-        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
-        private global::System.Nullable<bool> _era_selfserveoptout;
-        partial void Onera_selfserveoptoutChanging(global::System.Nullable<bool> value);
-        partial void Onera_selfserveoptoutChanged();
         /// <summary>
         /// There are no comments for Property _era_payeeid_value in the schema.
         /// </summary>
