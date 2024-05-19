@@ -11216,6 +11216,15 @@
         <NavigationProperty Name="era_customautonumberrequest_BulkDeleteFailures" Type="Collection(mscrm.bulkdeletefailure)" Partner="regardingobjectid_era_customautonumberrequest" />
         <NavigationProperty Name="era_customautonumberrequest_PrincipalObjectAttributeAccesses" Type="Collection(mscrm.principalobjectattributeaccess)" Partner="objectid_era_customautonumberrequest" />
       </EntityType>
+      <EntityType Name="era_eligibilitycheck_era_selfservesupport" BaseType="mscrm.crmbaseentity">
+        <Key>
+          <PropertyRef Name="era_eligibilitycheck_era_selfservesupportid" />
+        </Key>
+        <Property Name="versionnumber" Type="Edm.Int64" />
+        <Property Name="era_selfservesupportlimitsid" Type="Edm.Guid" />
+        <Property Name="era_eligibilitycheck_era_selfservesupportid" Type="Edm.Guid" />
+        <Property Name="era_eligibilitycheckid" Type="Edm.Guid" />
+      </EntityType>
       <EntityType Name="era_eligibilitycheck" BaseType="mscrm.crmbaseentity">
         <Key>
           <PropertyRef Name="era_eligibilitycheckid" />
@@ -11292,6 +11301,7 @@
         <NavigationProperty Name="era_NeedsAssessment" Type="mscrm.era_needassessment" Nullable="false" Partner="era_era_needassessment_era_eligibilitycheck_NeedsAssessment">
           <ReferentialConstraint Property="_era_needsassessment_value" ReferencedProperty="era_needassessmentid" />
         </NavigationProperty>
+        <NavigationProperty Name="era_eligibilitycheck_era_selfservesupport" Type="Collection(mscrm.era_selfservesupportlimits)" Partner="era_eligibilitycheck_era_selfservesupport" />
       </EntityType>
       <EntityType Name="era_embcregion" BaseType="mscrm.crmbaseentity">
         <Key>
@@ -13051,6 +13061,7 @@
         <NavigationProperty Name="transactioncurrencyid" Type="mscrm.transactioncurrency" Nullable="false" Partner="TransactionCurrency_era_selfservesupportlimits">
           <ReferentialConstraint Property="_transactioncurrencyid_value" ReferencedProperty="transactioncurrencyid" />
         </NavigationProperty>
+        <NavigationProperty Name="era_eligibilitycheck_era_selfservesupport" Type="Collection(mscrm.era_eligibilitycheck)" Partner="era_eligibilitycheck_era_selfservesupport" />
       </EntityType>
       <EntityType Name="era_suppliercontact" BaseType="mscrm.crmbaseentity">
         <Key>
@@ -45490,12 +45501,14 @@
           <NavigationPropertyBinding Path="modifiedonbehalfby" Target="systemusers" />
           <NavigationPropertyBinding Path="organizationid" Target="organizations" />
         </EntitySet>
+        <EntitySet Name="era_eligibilitycheck_era_selfservesupportset" EntityType="Microsoft.Dynamics.CRM.era_eligibilitycheck_era_selfservesupport" />
         <EntitySet Name="era_eligibilitychecks" EntityType="Microsoft.Dynamics.CRM.era_eligibilitycheck">
           <NavigationPropertyBinding Path="createdby" Target="systemusers" />
           <NavigationPropertyBinding Path="createdonbehalfby" Target="systemusers" />
           <NavigationPropertyBinding Path="era_BCSCAddress" Target="era_bcscaddresses" />
           <NavigationPropertyBinding Path="era_eligibilitycheck_AsyncOperations" Target="asyncoperations" />
           <NavigationPropertyBinding Path="era_eligibilitycheck_BulkDeleteFailures" Target="bulkdeletefailures" />
+          <NavigationPropertyBinding Path="era_eligibilitycheck_era_selfservesupport" Target="era_selfservesupportlimitses" />
           <NavigationPropertyBinding Path="era_eligibilitycheck_MailboxTrackingFolders" Target="mailboxtrackingfolders" />
           <NavigationPropertyBinding Path="era_eligibilitycheck_PrincipalObjectAttributeAccesses" Target="principalobjectattributeaccessset" />
           <NavigationPropertyBinding Path="era_eligibilitycheck_ProcessSession" Target="processsessions" />
@@ -46009,6 +46022,7 @@
         <EntitySet Name="era_selfservesupportlimitses" EntityType="Microsoft.Dynamics.CRM.era_selfservesupportlimits">
           <NavigationPropertyBinding Path="createdby" Target="systemusers" />
           <NavigationPropertyBinding Path="createdonbehalfby" Target="systemusers" />
+          <NavigationPropertyBinding Path="era_eligibilitycheck_era_selfservesupport" Target="era_eligibilitychecks" />
           <NavigationPropertyBinding Path="era_selfservesupportlimits_AsyncOperations" Target="asyncoperations" />
           <NavigationPropertyBinding Path="era_selfservesupportlimits_BulkDeleteFailures" Target="bulkdeletefailures" />
           <NavigationPropertyBinding Path="era_selfservesupportlimits_MailboxTrackingFolders" Target="mailboxtrackingfolders" />

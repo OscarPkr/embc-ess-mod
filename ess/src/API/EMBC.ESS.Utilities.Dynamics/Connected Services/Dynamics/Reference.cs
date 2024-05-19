@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-// Generation date: 2024-05-10 2:09:25 PM
+// Generation date: 2024-05-18 9:52:24 AM
 namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
 {
     /// <summary>
@@ -2321,6 +2321,23 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::Microsoft.OData.Client.DataServiceQuery<era_customautonumberrequest> _era_customautonumberrequests;
+        /// <summary>
+        /// There are no comments for era_eligibilitycheck_era_selfservesupportset in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<era_eligibilitycheck_era_selfservesupport> era_eligibilitycheck_era_selfservesupportset
+        {
+            get
+            {
+                if ((this._era_eligibilitycheck_era_selfservesupportset == null))
+                {
+                    this._era_eligibilitycheck_era_selfservesupportset = base.CreateQuery<era_eligibilitycheck_era_selfservesupport>("era_eligibilitycheck_era_selfservesupportset");
+                }
+                return this._era_eligibilitycheck_era_selfservesupportset;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<era_eligibilitycheck_era_selfservesupport> _era_eligibilitycheck_era_selfservesupportset;
         /// <summary>
         /// There are no comments for era_eligibilitychecks in the schema.
         /// </summary>
@@ -8850,6 +8867,14 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         public virtual void AddToera_customautonumberrequests(era_customautonumberrequest era_customautonumberrequest)
         {
             base.AddObject("era_customautonumberrequests", era_customautonumberrequest);
+        }
+        /// <summary>
+        /// There are no comments for era_eligibilitycheck_era_selfservesupportset in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual void AddToera_eligibilitycheck_era_selfservesupportset(era_eligibilitycheck_era_selfservesupport era_eligibilitycheck_era_selfservesupport)
+        {
+            base.AddObject("era_eligibilitycheck_era_selfservesupportset", era_eligibilitycheck_era_selfservesupport);
         }
         /// <summary>
         /// There are no comments for era_eligibilitychecks in the schema.
@@ -263523,6 +263548,128 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         partial void Onera_customautonumberrequest_PrincipalObjectAttributeAccessesChanged();
     }
     /// <summary>
+    /// There are no comments for era_eligibilitycheck_era_selfservesupportSingle in the schema.
+    /// </summary>
+    public partial class era_eligibilitycheck_era_selfservesupportSingle : global::Microsoft.OData.Client.DataServiceQuerySingle<era_eligibilitycheck_era_selfservesupport>
+    {
+        /// <summary>
+        /// Initialize a new era_eligibilitycheck_era_selfservesupportSingle object.
+        /// </summary>
+        public era_eligibilitycheck_era_selfservesupportSingle(global::Microsoft.OData.Client.DataServiceContext context, string path)
+            : base(context, path) {}
+
+        /// <summary>
+        /// Initialize a new era_eligibilitycheck_era_selfservesupportSingle object.
+        /// </summary>
+        public era_eligibilitycheck_era_selfservesupportSingle(global::Microsoft.OData.Client.DataServiceContext context, string path, bool isComposable)
+            : base(context, path, isComposable) {}
+
+        /// <summary>
+        /// Initialize a new era_eligibilitycheck_era_selfservesupportSingle object.
+        /// </summary>
+        public era_eligibilitycheck_era_selfservesupportSingle(global::Microsoft.OData.Client.DataServiceQuerySingle<era_eligibilitycheck_era_selfservesupport> query)
+            : base(query) {}
+
+    }
+    /// <summary>
+    /// There are no comments for era_eligibilitycheck_era_selfservesupport in the schema.
+    /// </summary>
+    /// <KeyProperties>
+    /// era_eligibilitycheck_era_selfservesupportid
+    /// </KeyProperties>
+    [global::Microsoft.OData.Client.Key("era_eligibilitycheck_era_selfservesupportid")]
+    public partial class era_eligibilitycheck_era_selfservesupport : crmbaseentity
+    {
+        /// <summary>
+        /// There are no comments for Property versionnumber in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+
+        public virtual global::System.Nullable<long> versionnumber
+        {
+            get
+            {
+                return this._versionnumber;
+            }
+            set
+            {
+                this.OnversionnumberChanging(value);
+                this._versionnumber = value;
+                this.OnversionnumberChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<long> _versionnumber;
+        partial void OnversionnumberChanging(global::System.Nullable<long> value);
+        partial void OnversionnumberChanged();
+        /// <summary>
+        /// There are no comments for Property era_selfservesupportlimitsid in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+
+        public virtual global::System.Nullable<global::System.Guid> era_selfservesupportlimitsid
+        {
+            get
+            {
+                return this._era_selfservesupportlimitsid;
+            }
+            set
+            {
+                this.Onera_selfservesupportlimitsidChanging(value);
+                this._era_selfservesupportlimitsid = value;
+                this.Onera_selfservesupportlimitsidChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> _era_selfservesupportlimitsid;
+        partial void Onera_selfservesupportlimitsidChanging(global::System.Nullable<global::System.Guid> value);
+        partial void Onera_selfservesupportlimitsidChanged();
+        /// <summary>
+        /// There are no comments for Property era_eligibilitycheck_era_selfservesupportid in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+
+        public virtual global::System.Nullable<global::System.Guid> era_eligibilitycheck_era_selfservesupportid
+        {
+            get
+            {
+                return this._era_eligibilitycheck_era_selfservesupportid;
+            }
+            set
+            {
+                this.Onera_eligibilitycheck_era_selfservesupportidChanging(value);
+                this._era_eligibilitycheck_era_selfservesupportid = value;
+                this.Onera_eligibilitycheck_era_selfservesupportidChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> _era_eligibilitycheck_era_selfservesupportid;
+        partial void Onera_eligibilitycheck_era_selfservesupportidChanging(global::System.Nullable<global::System.Guid> value);
+        partial void Onera_eligibilitycheck_era_selfservesupportidChanged();
+        /// <summary>
+        /// There are no comments for Property era_eligibilitycheckid in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+
+        public virtual global::System.Nullable<global::System.Guid> era_eligibilitycheckid
+        {
+            get
+            {
+                return this._era_eligibilitycheckid;
+            }
+            set
+            {
+                this.Onera_eligibilitycheckidChanging(value);
+                this._era_eligibilitycheckid = value;
+                this.Onera_eligibilitycheckidChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Nullable<global::System.Guid> _era_eligibilitycheckid;
+        partial void Onera_eligibilitycheckidChanging(global::System.Nullable<global::System.Guid> value);
+        partial void Onera_eligibilitycheckidChanged();
+    }
+    /// <summary>
     /// There are no comments for era_eligibilitycheckSingle in the schema.
     /// </summary>
     public partial class era_eligibilitycheckSingle : global::Microsoft.OData.Client.DataServiceQuerySingle<era_eligibilitycheck>
@@ -263965,6 +264112,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_needassessmentSingle _era_NeedsAssessment;
+        /// <summary>
+        /// There are no comments for era_eligibilitycheck_era_selfservesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_selfservesupportlimits> era_eligibilitycheck_era_selfservesupport
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_eligibilitycheck_era_selfservesupport == null))
+                {
+                    this._era_eligibilitycheck_era_selfservesupport = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_selfservesupportlimits>(GetPath("era_eligibilitycheck_era_selfservesupport"));
+                }
+                return this._era_eligibilitycheck_era_selfservesupport;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_selfservesupportlimits> _era_eligibilitycheck_era_selfservesupport;
     }
     /// <summary>
     /// There are no comments for era_eligibilitycheck in the schema.
@@ -265135,6 +265303,28 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_needassessment _era_NeedsAssessment;
         partial void Onera_NeedsAssessmentChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_needassessment value);
         partial void Onera_NeedsAssessmentChanged();
+        /// <summary>
+        /// There are no comments for Property era_eligibilitycheck_era_selfservesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_selfservesupportlimits> era_eligibilitycheck_era_selfservesupport
+        {
+            get
+            {
+                return this._era_eligibilitycheck_era_selfservesupport;
+            }
+            set
+            {
+                this.Onera_eligibilitycheck_era_selfservesupportChanging(value);
+                this._era_eligibilitycheck_era_selfservesupport = value;
+                this.Onera_eligibilitycheck_era_selfservesupportChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_selfservesupportlimits> _era_eligibilitycheck_era_selfservesupport = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_selfservesupportlimits>();
+        partial void Onera_eligibilitycheck_era_selfservesupportChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_selfservesupportlimits> value);
+        partial void Onera_eligibilitycheck_era_selfservesupportChanged();
     }
     /// <summary>
     /// There are no comments for era_embcregionSingle in the schema.
@@ -302181,6 +302371,27 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         }
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.transactioncurrencySingle _transactioncurrencyid;
+        /// <summary>
+        /// There are no comments for era_eligibilitycheck_era_selfservesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        public virtual global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_eligibilitycheck> era_eligibilitycheck_era_selfservesupport
+        {
+            get
+            {
+                if (!this.IsComposable)
+                {
+                    throw new global::System.NotSupportedException("The previous function is not composable.");
+                }
+                if ((this._era_eligibilitycheck_era_selfservesupport == null))
+                {
+                    this._era_eligibilitycheck_era_selfservesupport = Context.CreateQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_eligibilitycheck>(GetPath("era_eligibilitycheck_era_selfservesupport"));
+                }
+                return this._era_eligibilitycheck_era_selfservesupport;
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_eligibilitycheck> _era_eligibilitycheck_era_selfservesupport;
     }
     /// <summary>
     /// There are no comments for era_selfservesupportlimits in the schema.
@@ -303343,6 +303554,28 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         private global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.transactioncurrency _transactioncurrencyid;
         partial void OntransactioncurrencyidChanging(global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.transactioncurrency value);
         partial void OntransactioncurrencyidChanged();
+        /// <summary>
+        /// There are no comments for Property era_eligibilitycheck_era_selfservesupport in the schema.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+
+        public virtual global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_eligibilitycheck> era_eligibilitycheck_era_selfservesupport
+        {
+            get
+            {
+                return this._era_eligibilitycheck_era_selfservesupport;
+            }
+            set
+            {
+                this.Onera_eligibilitycheck_era_selfservesupportChanging(value);
+                this._era_eligibilitycheck_era_selfservesupport = value;
+                this.Onera_eligibilitycheck_era_selfservesupportChanged();
+            }
+        }
+        [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.OData.Client.Design.T4", "#VersionNumber#")]
+        private global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_eligibilitycheck> _era_eligibilitycheck_era_selfservesupport = new global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_eligibilitycheck>();
+        partial void Onera_eligibilitycheck_era_selfservesupportChanging(global::System.Collections.ObjectModel.Collection<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_eligibilitycheck> value);
+        partial void Onera_eligibilitycheck_era_selfservesupportChanged();
     }
     /// <summary>
     /// There are no comments for era_suppliercontactSingle in the schema.
@@ -901529,6 +901762,38 @@ namespace EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM
         {
             global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_customautonumberrequest> query = _source.CastTo<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_customautonumberrequest>();
             return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_customautonumberrequestSingle(_source.Context, query.GetPath(null));
+        }
+        /// <summary>
+        /// Get an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_eligibilitycheck_era_selfservesupport as global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_eligibilitycheck_era_selfservesupportSingle specified by key from an entity set
+        /// </summary>
+        /// <param name="_source">source entity set</param>
+        /// <param name="_keys">dictionary with the names and values of keys</param>
+        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_eligibilitycheck_era_selfservesupportSingle ByKey(this global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_eligibilitycheck_era_selfservesupport> _source, global::System.Collections.Generic.IDictionary<string, object> _keys)
+        {
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_eligibilitycheck_era_selfservesupportSingle(_source.Context, _source.GetKeyPath(global::Microsoft.OData.Client.Serializer.GetKeyString(_source.Context, _keys)));
+        }
+        /// <summary>
+        /// Get an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_eligibilitycheck_era_selfservesupport as global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_eligibilitycheck_era_selfservesupportSingle specified by key from an entity set
+        /// </summary>
+        /// <param name="_source">source entity set</param>
+        /// <param name="era_eligibilitycheck_era_selfservesupportid">The value of era_eligibilitycheck_era_selfservesupportid</param>
+        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_eligibilitycheck_era_selfservesupportSingle ByKey(this global::Microsoft.OData.Client.DataServiceQuery<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_eligibilitycheck_era_selfservesupport> _source,
+            global::System.Nullable<global::System.Guid> era_eligibilitycheck_era_selfservesupportid)
+        {
+            global::System.Collections.Generic.IDictionary<string, object> _keys = new global::System.Collections.Generic.Dictionary<string, object>
+            {
+                { "era_eligibilitycheck_era_selfservesupportid", era_eligibilitycheck_era_selfservesupportid }
+            };
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_eligibilitycheck_era_selfservesupportSingle(_source.Context, _source.GetKeyPath(global::Microsoft.OData.Client.Serializer.GetKeyString(_source.Context, _keys)));
+        }
+        /// <summary>
+        /// Cast an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.crmbaseentity to its derived type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_eligibilitycheck_era_selfservesupport
+        /// </summary>
+        /// <param name="_source">source entity</param>
+        public static global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_eligibilitycheck_era_selfservesupportSingle CastToera_eligibilitycheck_era_selfservesupport(this global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.crmbaseentity> _source)
+        {
+            global::Microsoft.OData.Client.DataServiceQuerySingle<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_eligibilitycheck_era_selfservesupport> query = _source.CastTo<global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_eligibilitycheck_era_selfservesupport>();
+            return new global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_eligibilitycheck_era_selfservesupportSingle(_source.Context, query.GetPath(null));
         }
         /// <summary>
         /// Get an entity of type global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_eligibilitycheck as global::EMBC.ESS.Utilities.Dynamics.Microsoft.Dynamics.CRM.era_eligibilitycheckSingle specified by key from an entity set
