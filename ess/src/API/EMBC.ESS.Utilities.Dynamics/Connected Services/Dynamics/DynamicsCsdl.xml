@@ -2579,11 +2579,17 @@
         <NavigationProperty Name="regardingobjectid_era_eligibilitycheck" Type="mscrm.era_eligibilitycheck" Nullable="false" Partner="era_eligibilitycheck_AsyncOperations">
           <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_eligibilitycheckid" />
         </NavigationProperty>
+        <NavigationProperty Name="regardingobjectid_era_eligiblesupport" Type="mscrm.era_eligiblesupport" Nullable="false" Partner="era_eligiblesupport_AsyncOperations">
+          <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_eligiblesupportid" />
+        </NavigationProperty>
         <NavigationProperty Name="regardingobjectid_era_portalaccessauditlogs" Type="mscrm.era_portalaccessauditlogs" Nullable="false" Partner="era_portalaccessauditlogs_AsyncOperations">
           <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_portalaccessauditlogsid" />
         </NavigationProperty>
-        <NavigationProperty Name="regardingobjectid_era_eligiblesupport" Type="mscrm.era_eligiblesupport" Nullable="false" Partner="era_eligiblesupport_AsyncOperations">
-          <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_eligiblesupportid" />
+        <NavigationProperty Name="regardingobjectid_mbs_pluginprofile" Type="mscrm.mbs_pluginprofile" Nullable="false" Partner="mbs_pluginprofile_AsyncOperations">
+          <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="mbs_pluginprofileid" />
+        </NavigationProperty>
+        <NavigationProperty Name="regardingobjectid_era_supportlimit" Type="mscrm.era_supportlimit" Nullable="false" Partner="era_supportlimit_AsyncOperations">
+          <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_supportlimitid" />
         </NavigationProperty>
       </EntityType>
       <EntityType Name="attachment" BaseType="mscrm.crmbaseentity">
@@ -4356,11 +4362,17 @@
         <NavigationProperty Name="regardingobjectid_era_eligibilitycheck" Type="mscrm.era_eligibilitycheck" Nullable="false" Partner="era_eligibilitycheck_BulkDeleteFailures">
           <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_eligibilitycheckid" />
         </NavigationProperty>
+        <NavigationProperty Name="regardingobjectid_era_eligiblesupport" Type="mscrm.era_eligiblesupport" Nullable="false" Partner="era_eligiblesupport_BulkDeleteFailures">
+          <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_eligiblesupportid" />
+        </NavigationProperty>
         <NavigationProperty Name="regardingobjectid_era_portalaccessauditlogs" Type="mscrm.era_portalaccessauditlogs" Nullable="false" Partner="era_portalaccessauditlogs_BulkDeleteFailures">
           <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_portalaccessauditlogsid" />
         </NavigationProperty>
-        <NavigationProperty Name="regardingobjectid_era_eligiblesupport" Type="mscrm.era_eligiblesupport" Nullable="false" Partner="era_eligiblesupport_BulkDeleteFailures">
-          <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_eligiblesupportid" />
+        <NavigationProperty Name="regardingobjectid_mbs_pluginprofile" Type="mscrm.mbs_pluginprofile" Nullable="false" Partner="mbs_pluginprofile_BulkDeleteFailures">
+          <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="mbs_pluginprofileid" />
+        </NavigationProperty>
+        <NavigationProperty Name="regardingobjectid_era_supportlimit" Type="mscrm.era_supportlimit" Nullable="false" Partner="era_supportlimit_BulkDeleteFailures">
+          <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_supportlimitid" />
         </NavigationProperty>
       </EntityType>
       <EntityType Name="bulkdeleteoperation" BaseType="mscrm.crmbaseentity">
@@ -4883,8 +4895,10 @@
         <NavigationProperty Name="business_unit_era_selfservesupportlimits" Type="Collection(mscrm.era_selfservesupportlimits)" Partner="owningbusinessunit" />
         <NavigationProperty Name="business_unit_era_bcscaddress" Type="Collection(mscrm.era_bcscaddress)" Partner="owningbusinessunit" />
         <NavigationProperty Name="business_unit_era_eligibilitycheck" Type="Collection(mscrm.era_eligibilitycheck)" Partner="owningbusinessunit" />
-        <NavigationProperty Name="business_unit_era_portalaccessauditlogs" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="owningbusinessunit" />
         <NavigationProperty Name="business_unit_era_eligiblesupport" Type="Collection(mscrm.era_eligiblesupport)" Partner="owningbusinessunit" />
+        <NavigationProperty Name="business_unit_era_portalaccessauditlogs" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="owningbusinessunit" />
+        <NavigationProperty Name="mbs_businessunit_mbs_pluginprofile" Type="Collection(mscrm.mbs_pluginprofile)" Partner="mbs_BusinessUnitId" />
+        <NavigationProperty Name="business_unit_era_supportlimit" Type="Collection(mscrm.era_supportlimit)" Partner="owningbusinessunit" />
       </EntityType>
       <EntityType Name="calendarrule" BaseType="mscrm.crmbaseentity">
         <Key>
@@ -6802,7 +6816,6 @@
         <Property Name="address2_freighttermscode" Type="Edm.Int32" />
         <Property Name="versionnumber" Type="Edm.Int64" />
         <Property Name="address1_county" Type="Edm.String" Unicode="false" />
-        <Property Name="era_lastlogin" Type="Edm.DateTimeOffset" />
         <Property Name="_masterid_value" Type="Edm.Guid" />
         <Property Name="aging90_base" Type="Edm.Decimal" Scale="Variable" />
         <Property Name="era_restriction" Type="Edm.Boolean" />
@@ -6885,7 +6898,7 @@
         <Property Name="address1_utcoffset" Type="Edm.Int32" />
         <Property Name="address2_telephone2" Type="Edm.String" Unicode="false" />
         <Property Name="annualincome" Type="Edm.Decimal" Scale="Variable" />
-        <Property Name="yomimiddlename" Type="Edm.String" Unicode="false" />
+        <Property Name="_slaid_value" Type="Edm.Guid" />
         <Property Name="stageid" Type="Edm.Guid" />
         <Property Name="address1_telephone1" Type="Edm.String" Unicode="false" />
         <Property Name="era_securityquestiontext3" Type="Edm.String" Unicode="false" />
@@ -6947,6 +6960,7 @@
         <Property Name="department" Type="Edm.String" Unicode="false" />
         <Property Name="utcconversiontimezonecode" Type="Edm.Int32" />
         <Property Name="creditlimit_base" Type="Edm.Decimal" Scale="Variable" />
+        <Property Name="yomimiddlename" Type="Edm.String" Unicode="false" />
         <Property Name="address1_telephone2" Type="Edm.String" Unicode="false" />
         <Property Name="_defaultpricelevelid_value" Type="Edm.Guid" />
         <Property Name="address3_composite" Type="Edm.String" Unicode="false" />
@@ -6954,6 +6968,7 @@
         <Property Name="address3_addressid" Type="Edm.Guid" />
         <Property Name="era_verified" Type="Edm.Boolean" />
         <Property Name="address2_telephone3" Type="Edm.String" Unicode="false" />
+        <Property Name="era_lastlogin" Type="Edm.DateTimeOffset" />
         <Property Name="assistantphone" Type="Edm.String" Unicode="false" />
         <Property Name="entityimage_timestamp" Type="Edm.Int64" />
         <Property Name="address3_freighttermscode" Type="Edm.Int32" />
@@ -6971,14 +6986,13 @@
         <Property Name="address1_shippingmethodcode" Type="Edm.Int32" />
         <Property Name="address3_addresstypecode" Type="Edm.Int32" />
         <Property Name="middlename" Type="Edm.String" Unicode="false" />
-        <Property Name="era_bcservicescardid" Type="Edm.String" Unicode="false" />
         <Property Name="address3_country" Type="Edm.String" Unicode="false" />
-        <Property Name="_era_bcscaddress_value" Type="Edm.Guid" />
+        <Property Name="era_bcservicescardid" Type="Edm.String" Unicode="false" />
         <Property Name="address3_utcoffset" Type="Edm.Int32" />
         <Property Name="address2_longitude" Type="Edm.Double" />
         <Property Name="era_securityquestion3answer" Type="Edm.String" Unicode="false" />
         <Property Name="_owningbusinessunit_value" Type="Edm.Guid" />
-        <Property Name="_slaid_value" Type="Edm.Guid" />
+        <Property Name="_era_bcscaddress_value" Type="Edm.Guid" />
         <Property Name="_ownerid_value" Type="Edm.Guid" />
         <NavigationProperty Name="contact_principalobjectattributeaccess" Type="Collection(mscrm.principalobjectattributeaccess)" Partner="objectid_contact" />
         <NavigationProperty Name="contact_connections1" Type="Collection(mscrm.connection)" Partner="record1id_contact" />
@@ -9446,6 +9460,12 @@
         <NavigationProperty Name="baserecordid_msdyn_icebreakersconfig" Type="mscrm.msdyn_icebreakersconfig" Nullable="false" Partner="msdyn_icebreakersconfig_DuplicateBaseRecord">
           <ReferentialConstraint Property="_baserecordid_value" ReferencedProperty="msdyn_icebreakersconfigid" />
         </NavigationProperty>
+        <NavigationProperty Name="duplicaterecordid_era_supportlimit" Type="mscrm.era_supportlimit" Nullable="false" Partner="era_supportlimit_DuplicateMatchingRecord">
+          <ReferentialConstraint Property="_duplicaterecordid_value" ReferencedProperty="era_supportlimitid" />
+        </NavigationProperty>
+        <NavigationProperty Name="baserecordid_era_supportlimit" Type="mscrm.era_supportlimit" Nullable="false" Partner="era_supportlimit_DuplicateBaseRecord">
+          <ReferentialConstraint Property="_baserecordid_value" ReferencedProperty="era_supportlimitid" />
+        </NavigationProperty>
       </EntityType>
       <EntityType Name="duplicaterulecondition" BaseType="mscrm.crmbaseentity">
         <Key>
@@ -10945,34 +10965,34 @@
         <Key>
           <PropertyRef Name="era_bcscaddressid" />
         </Key>
-        <Property Name="utcconversiontimezonecode" Type="Edm.Int32" />
         <Property Name="_era_registrant_value" Type="Edm.Guid" />
-        <Property Name="era_address" Type="Edm.String" Unicode="false" />
-        <Property Name="era_latitude" Type="Edm.Double" />
-        <Property Name="era_longitude" Type="Edm.Double" />
-        <Property Name="_modifiedby_value" Type="Edm.Guid" />
-        <Property Name="statecode" Type="Edm.Int32" />
-        <Property Name="era_bcscaddressid" Type="Edm.Guid" />
-        <Property Name="era_resolvedaddress" Type="Edm.String" Unicode="false" />
-        <Property Name="statuscode" Type="Edm.Int32" />
-        <Property Name="versionnumber" Type="Edm.Int64" />
-        <Property Name="_owninguser_value" Type="Edm.Guid" />
-        <Property Name="_createdby_value" Type="Edm.Guid" />
-        <Property Name="modifiedon" Type="Edm.DateTimeOffset" />
-        <Property Name="importsequencenumber" Type="Edm.Int32" />
-        <Property Name="era_postalcode" Type="Edm.String" Unicode="false" />
-        <Property Name="_createdonbehalfby_value" Type="Edm.Guid" />
         <Property Name="_ownerid_value" Type="Edm.Guid" />
+        <Property Name="era_resolvedaddress" Type="Edm.String" Unicode="false" />
         <Property Name="era_geocodescore" Type="Edm.Int32" />
+        <Property Name="utcconversiontimezonecode" Type="Edm.Int32" />
+        <Property Name="_modifiedby_value" Type="Edm.Guid" />
+        <Property Name="era_bcscaddressid" Type="Edm.Guid" />
         <Property Name="timezoneruleversionnumber" Type="Edm.Int32" />
-        <Property Name="era_locality" Type="Edm.String" Unicode="false" />
+        <Property Name="era_longitude" Type="Edm.Double" />
         <Property Name="overriddencreatedon" Type="Edm.DateTimeOffset" />
-        <Property Name="_owningbusinessunit_value" Type="Edm.Guid" />
-        <Property Name="createdon" Type="Edm.DateTimeOffset" />
-        <Property Name="_modifiedonbehalfby_value" Type="Edm.Guid" />
-        <Property Name="_owningteam_value" Type="Edm.Guid" />
-        <Property Name="era_name" Type="Edm.String" Unicode="false" />
+        <Property Name="_createdonbehalfby_value" Type="Edm.Guid" />
         <Property Name="era_province" Type="Edm.String" Unicode="false" />
+        <Property Name="_modifiedonbehalfby_value" Type="Edm.Guid" />
+        <Property Name="era_postalcode" Type="Edm.String" Unicode="false" />
+        <Property Name="era_latitude" Type="Edm.Double" />
+        <Property Name="importsequencenumber" Type="Edm.Int32" />
+        <Property Name="statuscode" Type="Edm.Int32" />
+        <Property Name="era_locality" Type="Edm.String" Unicode="false" />
+        <Property Name="era_name" Type="Edm.String" Unicode="false" />
+        <Property Name="_createdby_value" Type="Edm.Guid" />
+        <Property Name="createdon" Type="Edm.DateTimeOffset" />
+        <Property Name="_owningbusinessunit_value" Type="Edm.Guid" />
+        <Property Name="era_address" Type="Edm.String" Unicode="false" />
+        <Property Name="statecode" Type="Edm.Int32" />
+        <Property Name="modifiedon" Type="Edm.DateTimeOffset" />
+        <Property Name="versionnumber" Type="Edm.Int64" />
+        <Property Name="_owningteam_value" Type="Edm.Guid" />
+        <Property Name="_owninguser_value" Type="Edm.Guid" />
         <NavigationProperty Name="createdby" Type="mscrm.systemuser" Nullable="false" Partner="lk_era_bcscaddress_createdby">
           <ReferentialConstraint Property="_createdby_value" ReferencedProperty="systemuserid" />
         </NavigationProperty>
@@ -11227,34 +11247,34 @@
         <Key>
           <PropertyRef Name="era_eligibilitycheckid" />
         </Key>
-        <Property Name="era_eligibilityperiodfrom" Type="Edm.DateTimeOffset" />
-        <Property Name="_owningteam_value" Type="Edm.Guid" />
-        <Property Name="_era_needsassessment_value" Type="Edm.Guid" />
-        <Property Name="versionnumber" Type="Edm.Int64" />
-        <Property Name="statuscode" Type="Edm.Int32" />
-        <Property Name="era_eligibilitycheckid" Type="Edm.Guid" />
-        <Property Name="era_iseligible" Type="Edm.Int32" />
         <Property Name="modifiedon" Type="Edm.DateTimeOffset" />
+        <Property Name="statuscode" Type="Edm.Int32" />
         <Property Name="era_name" Type="Edm.String" Unicode="false" />
-        <Property Name="_createdonbehalfby_value" Type="Edm.Guid" />
-        <Property Name="_era_essfile_value" Type="Edm.Guid" />
-        <Property Name="statecode" Type="Edm.Int32" />
-        <Property Name="era_eligibilityperiodto" Type="Edm.DateTimeOffset" />
-        <Property Name="era_selfserveoptout" Type="Edm.Boolean" />
-        <Property Name="_owningbusinessunit_value" Type="Edm.Guid" />
-        <Property Name="createdon" Type="Edm.DateTimeOffset" />
-        <Property Name="timezoneruleversionnumber" Type="Edm.Int32" />
-        <Property Name="utcconversiontimezonecode" Type="Edm.Int32" />
         <Property Name="_ownerid_value" Type="Edm.Guid" />
-        <Property Name="_createdby_value" Type="Edm.Guid" />
-        <Property Name="_modifiedby_value" Type="Edm.Guid" />
+        <Property Name="_era_needsassessment_value" Type="Edm.Guid" />
+        <Property Name="createdon" Type="Edm.DateTimeOffset" />
+        <Property Name="statecode" Type="Edm.Int32" />
+        <Property Name="_owningteam_value" Type="Edm.Guid" />
         <Property Name="era_reason" Type="Edm.String" Unicode="false" />
-        <Property Name="_era_task_value" Type="Edm.Guid" />
-        <Property Name="overriddencreatedon" Type="Edm.DateTimeOffset" />
         <Property Name="_owninguser_value" Type="Edm.Guid" />
         <Property Name="_modifiedonbehalfby_value" Type="Edm.Guid" />
+        <Property Name="era_eligibilityperiodto" Type="Edm.DateTimeOffset" />
+        <Property Name="era_eligibilitycheckid" Type="Edm.Guid" />
+        <Property Name="_createdby_value" Type="Edm.Guid" />
         <Property Name="_era_bcscaddress_value" Type="Edm.Guid" />
+        <Property Name="utcconversiontimezonecode" Type="Edm.Int32" />
+        <Property Name="_owningbusinessunit_value" Type="Edm.Guid" />
+        <Property Name="versionnumber" Type="Edm.Int64" />
+        <Property Name="_createdonbehalfby_value" Type="Edm.Guid" />
+        <Property Name="overriddencreatedon" Type="Edm.DateTimeOffset" />
+        <Property Name="_era_task_value" Type="Edm.Guid" />
+        <Property Name="era_eligibilityperiodfrom" Type="Edm.DateTimeOffset" />
         <Property Name="importsequencenumber" Type="Edm.Int32" />
+        <Property Name="_era_essfile_value" Type="Edm.Guid" />
+        <Property Name="_modifiedby_value" Type="Edm.Guid" />
+        <Property Name="era_selfserveoptout" Type="Edm.Boolean" />
+        <Property Name="timezoneruleversionnumber" Type="Edm.Int32" />
+        <Property Name="era_iseligible" Type="Edm.Int32" />
         <NavigationProperty Name="createdby" Type="mscrm.systemuser" Nullable="false" Partner="lk_era_eligibilitycheck_createdby">
           <ReferentialConstraint Property="_createdby_value" ReferencedProperty="systemuserid" />
         </NavigationProperty>
@@ -11285,48 +11305,49 @@
         <NavigationProperty Name="era_eligibilitycheck_ProcessSession" Type="Collection(mscrm.processsession)" Partner="regardingobjectid_era_eligibilitycheck" />
         <NavigationProperty Name="era_eligibilitycheck_BulkDeleteFailures" Type="Collection(mscrm.bulkdeletefailure)" Partner="regardingobjectid_era_eligibilitycheck" />
         <NavigationProperty Name="era_eligibilitycheck_PrincipalObjectAttributeAccesses" Type="Collection(mscrm.principalobjectattributeaccess)" Partner="objectid_era_eligibilitycheck" />
+        <NavigationProperty Name="era_BCSCAddress" Type="mscrm.era_bcscaddress" Nullable="false" Partner="era_era_bcscaddress_era_eligibilitycheck_BCSCAddress">
+          <ReferentialConstraint Property="_era_bcscaddress_value" ReferencedProperty="era_bcscaddressid" />
+        </NavigationProperty>
         <NavigationProperty Name="era_ESSFile" Type="mscrm.era_evacuationfile" Nullable="false" Partner="era_era_evacuationfile_era_eligibilitycheck_ESSFile">
           <ReferentialConstraint Property="_era_essfile_value" ReferencedProperty="era_evacuationfileid" />
+        </NavigationProperty>
+        <NavigationProperty Name="era_NeedsAssessment" Type="mscrm.era_needassessment" Nullable="false" Partner="era_era_needassessment_era_eligibilitycheck_NeedsAssessment">
+          <ReferentialConstraint Property="_era_needsassessment_value" ReferencedProperty="era_needassessmentid" />
         </NavigationProperty>
         <NavigationProperty Name="era_Task" Type="mscrm.era_task" Nullable="false" Partner="era_era_task_era_eligibilitycheck_Task">
           <ReferentialConstraint Property="_era_task_value" ReferencedProperty="era_taskid" />
         </NavigationProperty>
-        <NavigationProperty Name="era_BCSCAddress" Type="mscrm.era_bcscaddress" Nullable="false" Partner="era_era_bcscaddress_era_eligibilitycheck_BCSCAddress">
-          <ReferentialConstraint Property="_era_bcscaddress_value" ReferencedProperty="era_bcscaddressid" />
-        </NavigationProperty>
-        <NavigationProperty Name="era_era_eligibilitycheck_era_task_Eligibility" Type="Collection(mscrm.era_task)" Partner="era_EligibilityCheck" />
-        <NavigationProperty Name="era_era_eligibilitycheck_era_needassessment_EligibilityCheck" Type="Collection(mscrm.era_needassessment)" Partner="era_EligibilityCheck" />
-        <NavigationProperty Name="era_NeedsAssessment" Type="mscrm.era_needassessment" Nullable="false" Partner="era_era_needassessment_era_eligibilitycheck_NeedsAssessment">
-          <ReferentialConstraint Property="_era_needsassessment_value" ReferencedProperty="era_needassessmentid" />
-        </NavigationProperty>
         <NavigationProperty Name="era_era_eligibilitycheck_era_eligiblesupport_EligibilityCheck" Type="Collection(mscrm.era_eligiblesupport)" Partner="era_EligibilityCheck" />
+        <NavigationProperty Name="era_era_eligibilitycheck_era_needassessment_EligibilityCheck" Type="Collection(mscrm.era_needassessment)" Partner="era_EligibilityCheck" />
+        <NavigationProperty Name="era_era_eligibilitycheck_era_task_Eligibility" Type="Collection(mscrm.era_task)" Partner="era_EligibilityCheck" />
       </EntityType>
       <EntityType Name="era_eligiblesupport" BaseType="mscrm.crmbaseentity">
         <Key>
           <PropertyRef Name="era_eligiblesupportid" />
         </Key>
-        <Property Name="_owninguser_value" Type="Edm.Guid" />
-        <Property Name="_era_eligibilitycheck_value" Type="Edm.Guid" />
-        <Property Name="era_name" Type="Edm.String" Unicode="false" />
-        <Property Name="_ownerid_value" Type="Edm.Guid" />
-        <Property Name="_owningbusinessunit_value" Type="Edm.Guid" />
-        <Property Name="era_eligiblesupportid" Type="Edm.Guid" />
-        <Property Name="importsequencenumber" Type="Edm.Int32" />
-        <Property Name="_createdonbehalfby_value" Type="Edm.Guid" />
-        <Property Name="statecode" Type="Edm.Int32" />
-        <Property Name="overriddencreatedon" Type="Edm.DateTimeOffset" />
-        <Property Name="timezoneruleversionnumber" Type="Edm.Int32" />
         <Property Name="modifiedon" Type="Edm.DateTimeOffset" />
-        <Property Name="_owningteam_value" Type="Edm.Guid" />
+        <Property Name="importsequencenumber" Type="Edm.Int32" />
+        <Property Name="_ownerid_value" Type="Edm.Guid" />
+        <Property Name="_owninguser_value" Type="Edm.Guid" />
+        <Property Name="statuscode" Type="Edm.Int32" />
+        <Property Name="timezoneruleversionnumber" Type="Edm.Int32" />
+        <Property Name="statecode" Type="Edm.Int32" />
+        <Property Name="_createdonbehalfby_value" Type="Edm.Guid" />
+        <Property Name="era_eligiblesupportid" Type="Edm.Guid" />
+        <Property Name="_owningbusinessunit_value" Type="Edm.Guid" />
         <Property Name="_modifiedonbehalfby_value" Type="Edm.Guid" />
+        <Property Name="_era_eligibilitycheck_value" Type="Edm.Guid" />
+        <Property Name="_era_selfservesupportlimit_value" Type="Edm.Guid" />
+        <Property Name="era_name" Type="Edm.String" Unicode="false" />
+        <Property Name="versionnumber" Type="Edm.Int64" />
+        <Property Name="utcconversiontimezonecode" Type="Edm.Int32" />
+        <Property Name="era_supporteligible" Type="Edm.Int32" />
         <Property Name="createdon" Type="Edm.DateTimeOffset" />
+        <Property Name="overriddencreatedon" Type="Edm.DateTimeOffset" />
         <Property Name="_createdby_value" Type="Edm.Guid" />
         <Property Name="_modifiedby_value" Type="Edm.Guid" />
-        <Property Name="era_supporteligible" Type="Edm.Int32" />
-        <Property Name="utcconversiontimezonecode" Type="Edm.Int32" />
-        <Property Name="_era_selfservesupportlimit_value" Type="Edm.Guid" />
-        <Property Name="statuscode" Type="Edm.Int32" />
-        <Property Name="versionnumber" Type="Edm.Int64" />
+        <Property Name="_owningteam_value" Type="Edm.Guid" />
+        <Property Name="_era_supportlimitid_value" Type="Edm.Guid" />
         <NavigationProperty Name="createdby" Type="mscrm.systemuser" Nullable="false" Partner="lk_era_eligiblesupport_createdby">
           <ReferentialConstraint Property="_createdby_value" ReferencedProperty="systemuserid" />
         </NavigationProperty>
@@ -11357,11 +11378,14 @@
         <NavigationProperty Name="era_eligiblesupport_ProcessSession" Type="Collection(mscrm.processsession)" Partner="regardingobjectid_era_eligiblesupport" />
         <NavigationProperty Name="era_eligiblesupport_BulkDeleteFailures" Type="Collection(mscrm.bulkdeletefailure)" Partner="regardingobjectid_era_eligiblesupport" />
         <NavigationProperty Name="era_eligiblesupport_PrincipalObjectAttributeAccesses" Type="Collection(mscrm.principalobjectattributeaccess)" Partner="objectid_era_eligiblesupport" />
+        <NavigationProperty Name="era_EligibilityCheck" Type="mscrm.era_eligibilitycheck" Nullable="false" Partner="era_era_eligibilitycheck_era_eligiblesupport_EligibilityCheck">
+          <ReferentialConstraint Property="_era_eligibilitycheck_value" ReferencedProperty="era_eligibilitycheckid" />
+        </NavigationProperty>
         <NavigationProperty Name="era_SelfServeSupportLimit" Type="mscrm.era_selfservesupportlimits" Nullable="false" Partner="era_era_selfservesupportlimits_era_eligiblesupport_SelfServeSupportLimit">
           <ReferentialConstraint Property="_era_selfservesupportlimit_value" ReferencedProperty="era_selfservesupportlimitsid" />
         </NavigationProperty>
-        <NavigationProperty Name="era_EligibilityCheck" Type="mscrm.era_eligibilitycheck" Nullable="false" Partner="era_era_eligibilitycheck_era_eligiblesupport_EligibilityCheck">
-          <ReferentialConstraint Property="_era_eligibilitycheck_value" ReferencedProperty="era_eligibilitycheckid" />
+        <NavigationProperty Name="era_SupportLimitId" Type="mscrm.era_supportlimit" Nullable="false" Partner="era_era_supportlimit_era_eligiblesupport">
+          <ReferentialConstraint Property="_era_supportlimitid_value" ReferencedProperty="era_supportlimitid" />
         </NavigationProperty>
       </EntityType>
       <EntityType Name="era_embcregion" BaseType="mscrm.crmbaseentity">
@@ -11531,9 +11555,9 @@
         <Property Name="_modifiedonbehalfby_value" Type="Edm.Guid" />
         <Property Name="versionnumber" Type="Edm.Int64" />
         <Property Name="timezoneruleversionnumber" Type="Edm.Int32" />
+        <Property Name="era_important" Type="Edm.Boolean" />
         <Property Name="createdon" Type="Edm.DateTimeOffset" />
         <Property Name="_createdby_value" Type="Edm.Guid" />
-        <Property Name="era_important" Type="Edm.Boolean" />
         <Property Name="_era_essfileid_value" Type="Edm.Guid" />
         <Property Name="_modifiedby_value" Type="Edm.Guid" />
         <Property Name="modifiedon" Type="Edm.DateTimeOffset" />
@@ -12075,60 +12099,70 @@
         <Key>
           <PropertyRef Name="era_evacuationfileid" />
         </Key>
-        <Property Name="era_supportprovided" Type="Edm.Int32" />
-        <Property Name="statuscode" Type="Edm.Int32" />
-        <Property Name="era_totalhouseholdanimals_date" Type="Edm.DateTimeOffset" />
-        <Property Name="era_haspetfood" Type="Edm.Int32" />
-        <Property Name="era_registrationcompleteddate" Type="Edm.DateTimeOffset" />
-        <Property Name="era_numberofassessments" Type="Edm.Int32" />
-        <Property Name="_era_currentneedsassessmentid_value" Type="Edm.Guid" />
-        <Property Name="era_totalhouseholdmembers_date" Type="Edm.DateTimeOffset" />
-        <Property Name="modifiedon" Type="Edm.DateTimeOffset" />
+        <Property Name="era_totalhouseholdanimals2_state" Type="Edm.Int32" />
+        <Property Name="era_paperbasedessfile" Type="Edm.String" Unicode="false" />
+        <Property Name="era_numberofassessments_state" Type="Edm.Int32" />
+        <Property Name="era_supportstotalamountsincludingpaid_date" Type="Edm.DateTimeOffset" />
+        <Property Name="_owningteam_value" Type="Edm.Guid" />
+        <Property Name="era_totalhouseholdmembers2_date" Type="Edm.DateTimeOffset" />
+        <Property Name="era_supportstotalamountsummary_base" Type="Edm.Decimal" Scale="Variable" />
+        <Property Name="era_hasrestriction" Type="Edm.Int32" />
+        <Property Name="era_totalhouseholdanimals2" Type="Edm.Int32" />
+        <Property Name="exchangerate" Type="Edm.Decimal" Scale="Variable" />
+        <Property Name="era_totalhouseholdanimals2_date" Type="Edm.DateTimeOffset" />
+        <Property Name="era_totalhouseholdmembers_state" Type="Edm.Int32" />
+        <Property Name="era_selfregistrationdate" Type="Edm.DateTimeOffset" />
+        <Property Name="_transactioncurrencyid_value" Type="Edm.Guid" />
         <Property Name="_era_registrant_value" Type="Edm.Guid" />
+        <Property Name="era_supportstotalamountsincludingpaid_state" Type="Edm.Int32" />
+        <Property Name="overriddencreatedon" Type="Edm.DateTimeOffset" />
+        <Property Name="era_numberofassessments2_date" Type="Edm.DateTimeOffset" />
+        <Property Name="era_hasrestriction_state" Type="Edm.Int32" />
+        <Property Name="era_registrationcomplete" Type="Edm.Boolean" />
+        <Property Name="era_numberofassessments" Type="Edm.Int32" />
+        <Property Name="_era_taskid_value" Type="Edm.Guid" />
+        <Property Name="versionnumber" Type="Edm.Int64" />
+        <Property Name="era_totalhouseholdmembers" Type="Edm.Int32" />
+        <Property Name="era_supportstotalamountsincludingpaid" Type="Edm.Int32" />
+        <Property Name="era_totalhouseholdmembers_date" Type="Edm.DateTimeOffset" />
+        <Property Name="era_supportprovided" Type="Edm.Int32" />
         <Property Name="era_name" Type="Edm.String" Unicode="false" />
         <Property Name="era_totalhouseholdanimals" Type="Edm.Int32" />
-        <Property Name="era_hasrestriction" Type="Edm.Int32" />
-        <Property Name="utcconversiontimezonecode" Type="Edm.Int32" />
-        <Property Name="era_dayssincecreated" Type="Edm.Int32" />
-        <Property Name="_modifiedby_value" Type="Edm.Guid" />
-        <Property Name="era_totalhouseholdmembers_state" Type="Edm.Int32" />
-        <Property Name="era_hasrestriction_date" Type="Edm.DateTimeOffset" />
-        <Property Name="_owningbusinessunit_value" Type="Edm.Guid" />
-        <Property Name="era_interviewername" Type="Edm.String" Unicode="false" />
-        <Property Name="_createdby_value" Type="Edm.Guid" />
-        <Property Name="era_supportstotalamountsincludingpaid_state" Type="Edm.Int32" />
-        <Property Name="_owninguser_value" Type="Edm.Guid" />
-        <Property Name="era_supportstotalamountsummary" Type="Edm.Decimal" Scale="Variable" />
-        <Property Name="era_supportstotalamountsincludingpaid" Type="Edm.Int32" />
-        <Property Name="era_evacuationfileid" Type="Edm.Guid" />
-        <Property Name="era_petcareplans" Type="Edm.String" Unicode="false" />
-        <Property Name="era_registrationcomplete" Type="Edm.Boolean" />
-        <Property Name="_createdonbehalfby_value" Type="Edm.Guid" />
-        <Property Name="era_paperbasedessfile" Type="Edm.String" Unicode="false" />
-        <Property Name="era_totalhouseholdmembers" Type="Edm.Int32" />
-        <Property Name="statecode" Type="Edm.Int32" />
-        <Property Name="exchangerate" Type="Edm.Decimal" Scale="Variable" />
-        <Property Name="overriddencreatedon" Type="Edm.DateTimeOffset" />
-        <Property Name="importsequencenumber" Type="Edm.Int32" />
-        <Property Name="era_numberofassessments_state" Type="Edm.Int32" />
-        <Property Name="era_numberofassessments_date" Type="Edm.DateTimeOffset" />
-        <Property Name="_transactioncurrencyid_value" Type="Edm.Guid" />
-        <Property Name="era_totalhouseholdanimals_state" Type="Edm.Int32" />
-        <Property Name="era_securityphrase" Type="Edm.String" Unicode="false" />
-        <Property Name="_ownerid_value" Type="Edm.Guid" />
-        <Property Name="era_supportstotalamountsincludingpaid_date" Type="Edm.DateTimeOffset" />
-        <Property Name="createdon" Type="Edm.DateTimeOffset" />
-        <Property Name="era_selfregistrationdate" Type="Edm.DateTimeOffset" />
-        <Property Name="_modifiedonbehalfby_value" Type="Edm.Guid" />
-        <Property Name="_era_evacuatedfromid_value" Type="Edm.Guid" />
-        <Property Name="_owningteam_value" Type="Edm.Guid" />
-        <Property Name="era_supportstotalamountsummary_base" Type="Edm.Decimal" Scale="Variable" />
-        <Property Name="era_evacuationfiledate" Type="Edm.DateTimeOffset" />
         <Property Name="timezoneruleversionnumber" Type="Edm.Int32" />
+        <Property Name="era_numberofassessments2" Type="Edm.Int32" />
+        <Property Name="era_evacuationfileid" Type="Edm.Guid" />
+        <Property Name="era_totalhouseholdmembers2" Type="Edm.Int32" />
+        <Property Name="era_haspetfood" Type="Edm.Int32" />
+        <Property Name="era_evacuationfiledate" Type="Edm.DateTimeOffset" />
+        <Property Name="era_hasrestriction_date" Type="Edm.DateTimeOffset" />
+        <Property Name="statecode" Type="Edm.Int32" />
+        <Property Name="_owningbusinessunit_value" Type="Edm.Guid" />
+        <Property Name="era_securityphrase" Type="Edm.String" Unicode="false" />
+        <Property Name="era_interviewername" Type="Edm.String" Unicode="false" />
+        <Property Name="utcconversiontimezonecode" Type="Edm.Int32" />
+        <Property Name="_createdonbehalfby_value" Type="Edm.Guid" />
+        <Property Name="era_totalhouseholdmembers2_state" Type="Edm.Int32" />
+        <Property Name="era_petcareplans" Type="Edm.String" Unicode="false" />
+        <Property Name="era_dayssincecreated" Type="Edm.Int32" />
+        <Property Name="era_totalhouseholdanimals_date" Type="Edm.DateTimeOffset" />
+        <Property Name="era_supportstotalamountsummary" Type="Edm.Decimal" Scale="Variable" />
+        <Property Name="_owninguser_value" Type="Edm.Guid" />
+        <Property Name="_ownerid_value" Type="Edm.Guid" />
+        <Property Name="era_totalhouseholdanimals_state" Type="Edm.Int32" />
+        <Property Name="_modifiedby_value" Type="Edm.Guid" />
+        <Property Name="importsequencenumber" Type="Edm.Int32" />
+        <Property Name="_createdby_value" Type="Edm.Guid" />
+        <Property Name="statuscode" Type="Edm.Int32" />
+        <Property Name="createdon" Type="Edm.DateTimeOffset" />
+        <Property Name="era_numberofassessments2_state" Type="Edm.Int32" />
+        <Property Name="_modifiedonbehalfby_value" Type="Edm.Guid" />
+        <Property Name="era_registrationcompleteddate" Type="Edm.DateTimeOffset" />
+        <Property Name="_era_currentneedsassessmentid_value" Type="Edm.Guid" />
+        <Property Name="modifiedon" Type="Edm.DateTimeOffset" />
+        <Property Name="era_numberofassessments_date" Type="Edm.DateTimeOffset" />
+        <Property Name="_era_evacuatedfromid_value" Type="Edm.Guid" />
+        <Property Name="era_recalculatetotal" Type="Edm.Boolean" />
         <Property Name="era_essfilestatus" Type="Edm.Int32" />
-        <Property Name="versionnumber" Type="Edm.Int64" />
-        <Property Name="era_hasrestriction_state" Type="Edm.Int32" />
-        <Property Name="_era_taskid_value" Type="Edm.Guid" />
         <NavigationProperty Name="createdby" Type="mscrm.systemuser" Nullable="false" Partner="lk_era_evacuationfile_createdby">
           <ReferentialConstraint Property="_createdby_value" ReferencedProperty="systemuserid" />
         </NavigationProperty>
@@ -12257,39 +12291,40 @@
         <Property Name="era_approveditems" Type="Edm.String" Unicode="false" />
         <Property Name="traversedpath" Type="Edm.String" Unicode="false" />
         <Property Name="era_paperissuedby" Type="Edm.String" Unicode="false" />
+        <Property Name="_era_task_value" Type="Edm.Guid" />
         <Property Name="_ownerid_value" Type="Edm.Guid" />
-        <Property Name="era_supportoverrideauthority" Type="Edm.String" Unicode="false" />
-        <Property Name="era_selfservesupport" Type="Edm.Boolean" />
         <Property Name="_createdonbehalfby_value" Type="Edm.Guid" />
         <Property Name="era_numberofdinners" Type="Edm.Int32" />
         <Property Name="timezoneruleversionnumber" Type="Edm.Int32" />
         <Property Name="era_lodgingname" Type="Edm.String" Unicode="false" />
         <Property Name="_era_issuedbyid_value" Type="Edm.Guid" />
         <Property Name="era_qualifiedreceivercomments" Type="Edm.String" Unicode="false" />
-        <Property Name="_era_task_value" Type="Edm.Guid" />
+        <Property Name="era_fromaddress" Type="Edm.String" Unicode="false" />
+        <Property Name="era_supportoverrideauthority" Type="Edm.String" Unicode="false" />
         <Property Name="_createdby_value" Type="Edm.Guid" />
         <Property Name="era_purchaserofgoods" Type="Edm.String" Unicode="false" />
         <Property Name="era_numberofrooms" Type="Edm.Int32" />
         <Property Name="utcconversiontimezonecode" Type="Edm.Int32" />
         <Property Name="createdon" Type="Edm.DateTimeOffset" />
-        <Property Name="era_numberofdays" Type="Edm.Int32" />
         <Property Name="era_lastcontactattempt" Type="Edm.DateTimeOffset" />
         <Property Name="era_lodgingcontactnumber" Type="Edm.String" Unicode="false" />
         <Property Name="era_notificationemailaddress" Type="Edm.String" Unicode="false" />
-        <Property Name="era_validto" Type="Edm.DateTimeOffset" />
+        <Property Name="era_etransfercontactemail" Type="Edm.String" Unicode="false" />
         <Property Name="era_totalamount_base" Type="Edm.Decimal" Scale="Variable" />
         <Property Name="era_paperreferralcompletedon" Type="Edm.DateTimeOffset" />
         <Property Name="era_expenseauthoritycomments" Type="Edm.String" Unicode="false" />
-        <Property Name="era_etransfercontactemail" Type="Edm.String" Unicode="false" />
+        <Property Name="era_selfservesupport" Type="Edm.Boolean" />
+        <Property Name="era_evacueesupportid" Type="Edm.Guid" />
         <Property Name="_owninguser_value" Type="Edm.Guid" />
         <Property Name="era_billetinglodgingcity" Type="Edm.String" Unicode="false" />
         <Property Name="_modifiedonbehalfby_value" Type="Edm.Guid" />
+        <Property Name="era_validto" Type="Edm.DateTimeOffset" />
         <Property Name="era_numberofbreakfasts" Type="Edm.Int32" />
         <Property Name="era_numberofmeals" Type="Edm.Int32" />
         <Property Name="era_suppliernote" Type="Edm.String" Unicode="false" />
         <Property Name="_modifiedby_value" Type="Edm.Guid" />
         <Property Name="modifiedon" Type="Edm.DateTimeOffset" />
-        <Property Name="era_evacueesupportid" Type="Edm.Guid" />
+        <Property Name="era_numberofdays" Type="Edm.Int32" />
         <Property Name="statuscode" Type="Edm.Int32" />
         <Property Name="era_numberofnights" Type="Edm.Int32" />
         <Property Name="era_lodgingemailaddress" Type="Edm.String" Unicode="false" />
@@ -12330,7 +12365,6 @@
         <Property Name="_era_needsassessmentid_value" Type="Edm.Guid" />
         <Property Name="era_voidreason" Type="Edm.Int32" />
         <Property Name="era_notificationphonenumber" Type="Edm.String" Unicode="false" />
-        <Property Name="era_fromaddress" Type="Edm.String" Unicode="false" />
         <NavigationProperty Name="createdby" Type="mscrm.systemuser" Nullable="false" Partner="lk_era_evacueesupport_createdby">
           <ReferentialConstraint Property="_createdby_value" ReferencedProperty="systemuserid" />
         </NavigationProperty>
@@ -12422,19 +12456,19 @@
         <Property Name="_modifiedonbehalfby_value" Type="Edm.Guid" />
         <Property Name="utcconversiontimezonecode" Type="Edm.Int32" />
         <Property Name="modifiedon" Type="Edm.DateTimeOffset" />
-        <Property Name="era_telephonemobile" Type="Edm.String" Unicode="false" />
         <Property Name="_era_evacuationfileid_value" Type="Edm.Guid" />
         <Property Name="statecode" Type="Edm.Int32" />
         <Property Name="timezoneruleversionnumber" Type="Edm.Int32" />
         <Property Name="era_isunder19" Type="Edm.Boolean" />
         <Property Name="_createdby_value" Type="Edm.Guid" />
         <Property Name="era_householdmemberid" Type="Edm.Guid" />
+        <Property Name="era_emailaddress" Type="Edm.String" Unicode="false" />
         <Property Name="_modifiedby_value" Type="Edm.Guid" />
         <Property Name="createdon" Type="Edm.DateTimeOffset" />
         <Property Name="era_gender" Type="Edm.Int32" />
         <Property Name="_era_registrant_value" Type="Edm.Guid" />
+        <Property Name="era_telephonemobile" Type="Edm.String" Unicode="false" />
         <Property Name="versionnumber" Type="Edm.Int64" />
-        <Property Name="era_emailaddress" Type="Edm.String" Unicode="false" />
         <Property Name="_owningbusinessunit_value" Type="Edm.Guid" />
         <Property Name="_createdonbehalfby_value" Type="Edm.Guid" />
         <NavigationProperty Name="createdby" Type="mscrm.systemuser" Nullable="false" Partner="lk_era_householdmember_createdby">
@@ -12560,44 +12594,45 @@
         <Key>
           <PropertyRef Name="era_needassessmentid" />
         </Key>
-        <Property Name="era_needassessmentid" Type="Edm.Guid" />
         <Property Name="_era_jurisdictionid_value" Type="Edm.Guid" />
         <Property Name="era_dietaryrequirement" Type="Edm.Boolean" />
+        <Property Name="_era_eligibilitycheck_value" Type="Edm.Guid" />
         <Property Name="timezoneruleversionnumber" Type="Edm.Int32" />
         <Property Name="statuscode" Type="Edm.Int32" />
-        <Property Name="era_externalreferralsdetails" Type="Edm.String" Unicode="false" />
         <Property Name="era_postalcode" Type="Edm.String" Unicode="false" />
+        <Property Name="era_externalreferralsdetails" Type="Edm.String" Unicode="false" />
         <Property Name="era_dietaryrequirementdetails" Type="Edm.String" Unicode="false" />
         <Property Name="era_medicationrequirement" Type="Edm.Boolean" />
         <Property Name="_modifiedby_value" Type="Edm.Guid" />
         <Property Name="era_canevacueeprovidetransportation" Type="Edm.Int32" />
         <Property Name="era_haschildcarereferral" Type="Edm.Boolean" />
-        <Property Name="_era_tasknumber_value" Type="Edm.Guid" />
+        <Property Name="era_shelteroptions" Type="Edm.Int32" />
+        <Property Name="statecode" Type="Edm.Int32" />
         <Property Name="era_registrationlocation" Type="Edm.String" Unicode="false" />
         <Property Name="era_hasfirstaidreferral" Type="Edm.Boolean" />
         <Property Name="_era_evacuationfile_value" Type="Edm.Guid" />
         <Property Name="modifiedon" Type="Edm.DateTimeOffset" />
         <Property Name="utcconversiontimezonecode" Type="Edm.Int32" />
         <Property Name="era_canevacueeprovidelodging" Type="Edm.Int32" />
-        <Property Name="statecode" Type="Edm.Int32" />
+        <Property Name="_era_tasknumber_value" Type="Edm.Guid" />
         <Property Name="_owningbusinessunit_value" Type="Edm.Guid" />
         <Property Name="era_addressline2" Type="Edm.String" Unicode="false" />
         <Property Name="versionnumber" Type="Edm.Int64" />
         <Property Name="era_haspetcarereferral" Type="Edm.Boolean" />
+        <Property Name="_createdonbehalfby_value" Type="Edm.Guid" />
         <Property Name="importsequencenumber" Type="Edm.Int32" />
         <Property Name="_ownerid_value" Type="Edm.Guid" />
         <Property Name="era_hashealthservicesreferral" Type="Edm.Boolean" />
         <Property Name="era_haspersonalservicesreferral" Type="Edm.Boolean" />
-        <Property Name="_era_eligibilitycheck_value" Type="Edm.Guid" />
+        <Property Name="era_addressline1" Type="Edm.String" Unicode="false" />
         <Property Name="era_canevacueeprovidefood" Type="Edm.Int32" />
         <Property Name="era_hasenoughsupply" Type="Edm.Boolean" />
         <Property Name="overriddencreatedon" Type="Edm.DateTimeOffset" />
         <Property Name="era_insurancecoverage" Type="Edm.Int32" />
-        <Property Name="era_addressline1" Type="Edm.String" Unicode="false" />
+        <Property Name="era_needassessmentid" Type="Edm.Guid" />
         <Property Name="era_needsassessmenttype" Type="Edm.Int32" />
         <Property Name="era_canevacueeprovideincidentals" Type="Edm.Int32" />
         <Property Name="era_hasinquiryreferral" Type="Edm.Boolean" />
-        <Property Name="_createdonbehalfby_value" Type="Edm.Guid" />
         <Property Name="era_evacuationimpacttohousehold" Type="Edm.String" Unicode="false" />
         <Property Name="_owningteam_value" Type="Edm.Guid" />
         <Property Name="_modifiedonbehalfby_value" Type="Edm.Guid" />
@@ -12605,7 +12640,6 @@
         <Property Name="_owninguser_value" Type="Edm.Guid" />
         <Property Name="_era_reviewedbyid_value" Type="Edm.Guid" />
         <Property Name="_era_payeeid_value" Type="Edm.Guid" />
-        <Property Name="era_shelteroptions" Type="Edm.Int32" />
         <Property Name="era_name" Type="Edm.String" Unicode="false" />
         <Property Name="era_canevacueeprovideclothing" Type="Edm.Int32" />
         <Property Name="createdon" Type="Edm.DateTimeOffset" />
@@ -12658,42 +12692,42 @@
         <NavigationProperty Name="era_PayeeId" Type="mscrm.contact" Nullable="false" Partner="era_contact_era_needassessment">
           <ReferentialConstraint Property="_era_payeeid_value" ReferencedProperty="contactid" />
         </NavigationProperty>
-        <NavigationProperty Name="era_TaskNumber" Type="mscrm.era_task" Nullable="false" Partner="era_era_task_era_needassessment_TaskNumber">
-          <ReferentialConstraint Property="_era_tasknumber_value" ReferencedProperty="era_taskid" />
-        </NavigationProperty>
+        <NavigationProperty Name="era_era_needassessment_era_eligibilitycheck_NeedsAssessment" Type="Collection(mscrm.era_eligibilitycheck)" Partner="era_NeedsAssessment" />
         <NavigationProperty Name="era_EligibilityCheck" Type="mscrm.era_eligibilitycheck" Nullable="false" Partner="era_era_eligibilitycheck_era_needassessment_EligibilityCheck">
           <ReferentialConstraint Property="_era_eligibilitycheck_value" ReferencedProperty="era_eligibilitycheckid" />
         </NavigationProperty>
-        <NavigationProperty Name="era_era_needassessment_era_eligibilitycheck_NeedsAssessment" Type="Collection(mscrm.era_eligibilitycheck)" Partner="era_NeedsAssessment" />
+        <NavigationProperty Name="era_TaskNumber" Type="mscrm.era_task" Nullable="false" Partner="era_era_task_era_needassessment_TaskNumber">
+          <ReferentialConstraint Property="_era_tasknumber_value" ReferencedProperty="era_taskid" />
+        </NavigationProperty>
       </EntityType>
       <EntityType Name="era_portalaccessauditlogs" BaseType="mscrm.crmbaseentity">
         <Key>
           <PropertyRef Name="era_portalaccessauditlogsid" />
         </Key>
-        <Property Name="versionnumber" Type="Edm.Int64" />
+        <Property Name="importsequencenumber" Type="Edm.Int32" />
+        <Property Name="statecode" Type="Edm.Int32" />
+        <Property Name="createdon" Type="Edm.DateTimeOffset" />
+        <Property Name="_owninguser_value" Type="Edm.Guid" />
+        <Property Name="_owningbusinessunit_value" Type="Edm.Guid" />
+        <Property Name="era_name" Type="Edm.String" Unicode="false" />
+        <Property Name="era_portalaccessauditlogsid" Type="Edm.Guid" />
+        <Property Name="_era_evacueeprofile_value" Type="Edm.Guid" />
+        <Property Name="overriddencreatedon" Type="Edm.DateTimeOffset" />
+        <Property Name="statuscode" Type="Edm.Int32" />
+        <Property Name="_modifiedby_value" Type="Edm.Guid" />
+        <Property Name="_era_essfilenumber_value" Type="Edm.Guid" />
+        <Property Name="_era_responder_value" Type="Edm.Guid" />
+        <Property Name="_ownerid_value" Type="Edm.Guid" />
+        <Property Name="era_fileaccessreason" Type="Edm.Int32" />
+        <Property Name="_createdby_value" Type="Edm.Guid" />
+        <Property Name="modifiedon" Type="Edm.DateTimeOffset" />
         <Property Name="_owningteam_value" Type="Edm.Guid" />
         <Property Name="timezoneruleversionnumber" Type="Edm.Int32" />
-        <Property Name="_createdby_value" Type="Edm.Guid" />
         <Property Name="utcconversiontimezonecode" Type="Edm.Int32" />
-        <Property Name="statecode" Type="Edm.Int32" />
-        <Property Name="modifiedon" Type="Edm.DateTimeOffset" />
-        <Property Name="statuscode" Type="Edm.Int32" />
-        <Property Name="_owninguser_value" Type="Edm.Guid" />
-        <Property Name="overriddencreatedon" Type="Edm.DateTimeOffset" />
-        <Property Name="era_name" Type="Edm.String" Unicode="false" />
-        <Property Name="era_fileaccessreason" Type="Edm.Int32" />
-        <Property Name="_era_essfilenumber_value" Type="Edm.Guid" />
-        <Property Name="_era_evacueeprofile_value" Type="Edm.Guid" />
-        <Property Name="_createdonbehalfby_value" Type="Edm.Guid" />
-        <Property Name="_ownerid_value" Type="Edm.Guid" />
-        <Property Name="era_datetimeaccessed" Type="Edm.DateTimeOffset" />
-        <Property Name="_modifiedby_value" Type="Edm.Guid" />
-        <Property Name="_era_responder_value" Type="Edm.Guid" />
-        <Property Name="era_portalaccessauditlogsid" Type="Edm.Guid" />
         <Property Name="_modifiedonbehalfby_value" Type="Edm.Guid" />
-        <Property Name="createdon" Type="Edm.DateTimeOffset" />
-        <Property Name="_owningbusinessunit_value" Type="Edm.Guid" />
-        <Property Name="importsequencenumber" Type="Edm.Int32" />
+        <Property Name="era_datetimeaccessed" Type="Edm.DateTimeOffset" />
+        <Property Name="_createdonbehalfby_value" Type="Edm.Guid" />
+        <Property Name="versionnumber" Type="Edm.Int64" />
         <NavigationProperty Name="createdby" Type="mscrm.systemuser" Nullable="false" Partner="lk_era_portalaccessauditlogs_createdby">
           <ReferentialConstraint Property="_createdby_value" ReferencedProperty="systemuserid" />
         </NavigationProperty>
@@ -12724,14 +12758,14 @@
         <NavigationProperty Name="era_portalaccessauditlogs_ProcessSession" Type="Collection(mscrm.processsession)" Partner="regardingobjectid_era_portalaccessauditlogs" />
         <NavigationProperty Name="era_portalaccessauditlogs_BulkDeleteFailures" Type="Collection(mscrm.bulkdeletefailure)" Partner="regardingobjectid_era_portalaccessauditlogs" />
         <NavigationProperty Name="era_portalaccessauditlogs_PrincipalObjectAttributeAccesses" Type="Collection(mscrm.principalobjectattributeaccess)" Partner="objectid_era_portalaccessauditlogs" />
+        <NavigationProperty Name="era_EvacueeProfile" Type="mscrm.contact" Nullable="false" Partner="era_contact_era_portalaccessauditlogs_EvacueeProfile">
+          <ReferentialConstraint Property="_era_evacueeprofile_value" ReferencedProperty="contactid" />
+        </NavigationProperty>
         <NavigationProperty Name="era_Responder" Type="mscrm.era_essteamuser" Nullable="false" Partner="era_era_essteamuser_era_portalaccessauditlogs_Responder">
           <ReferentialConstraint Property="_era_responder_value" ReferencedProperty="era_essteamuserid" />
         </NavigationProperty>
         <NavigationProperty Name="era_ESSFileNumber" Type="mscrm.era_evacuationfile" Nullable="false" Partner="era_era_evacuationfile_era_portalaccessauditlogs_ESSFileNumber">
           <ReferentialConstraint Property="_era_essfilenumber_value" ReferencedProperty="era_evacuationfileid" />
-        </NavigationProperty>
-        <NavigationProperty Name="era_EvacueeProfile" Type="mscrm.contact" Nullable="false" Partner="era_contact_era_portalaccessauditlogs_EvacueeProfile">
-          <ReferentialConstraint Property="_era_evacueeprofile_value" ReferencedProperty="contactid" />
         </NavigationProperty>
       </EntityType>
       <EntityType Name="era_portalbanner" BaseType="mscrm.crmbaseentity">
@@ -13059,37 +13093,37 @@
         <Key>
           <PropertyRef Name="era_selfservesupportlimitsid" />
         </Key>
-        <Property Name="_era_supporttype_value" Type="Edm.Guid" />
         <Property Name="_transactioncurrencyid_value" Type="Edm.Guid" />
         <Property Name="era_dollarlimit" Type="Edm.Decimal" Scale="Variable" />
         <Property Name="_owninguser_value" Type="Edm.Guid" />
-        <Property Name="era_taskstartdate" Type="Edm.DateTimeOffset" />
+        <Property Name="_era_supporttype_value" Type="Edm.Guid" />
         <Property Name="exchangerate" Type="Edm.Decimal" Scale="Variable" />
-        <Property Name="statuscode" Type="Edm.Int32" />
         <Property Name="era_supportlimitenddatedefault" Type="Edm.DateTimeOffset" />
         <Property Name="_owningteam_value" Type="Edm.Guid" />
         <Property Name="importsequencenumber" Type="Edm.Int32" />
+        <Property Name="era_taskenddate" Type="Edm.DateTimeOffset" />
         <Property Name="_modifiedby_value" Type="Edm.Guid" />
         <Property Name="overriddencreatedon" Type="Edm.DateTimeOffset" />
         <Property Name="era_supportlimitstartdate" Type="Edm.DateTimeOffset" />
         <Property Name="createdon" Type="Edm.DateTimeOffset" />
         <Property Name="modifiedon" Type="Edm.DateTimeOffset" />
         <Property Name="era_name" Type="Edm.String" Unicode="false" />
+        <Property Name="utcconversiontimezonecode" Type="Edm.Int32" />
         <Property Name="_era_task_value" Type="Edm.Guid" />
         <Property Name="era_dollarlimit_base" Type="Edm.Decimal" Scale="Variable" />
         <Property Name="statecode" Type="Edm.Int32" />
         <Property Name="_modifiedonbehalfby_value" Type="Edm.Guid" />
-        <Property Name="_owningbusinessunit_value" Type="Edm.Guid" />
+        <Property Name="era_supporttypeoption" Type="Edm.Int32" />
+        <Property Name="era_taskstartdate" Type="Edm.DateTimeOffset" />
         <Property Name="timezoneruleversionnumber" Type="Edm.Int32" />
         <Property Name="era_supportlimitenddate" Type="Edm.DateTimeOffset" />
-        <Property Name="utcconversiontimezonecode" Type="Edm.Int32" />
+        <Property Name="_owningbusinessunit_value" Type="Edm.Guid" />
         <Property Name="_createdby_value" Type="Edm.Guid" />
-        <Property Name="_createdonbehalfby_value" Type="Edm.Guid" />
-        <Property Name="era_supporttypeoption" Type="Edm.Int32" />
-        <Property Name="era_selfservesupportlimitsid" Type="Edm.Guid" />
+        <Property Name="statuscode" Type="Edm.Int32" />
         <Property Name="_ownerid_value" Type="Edm.Guid" />
+        <Property Name="_createdonbehalfby_value" Type="Edm.Guid" />
+        <Property Name="era_selfservesupportlimitsid" Type="Edm.Guid" />
         <Property Name="era_extensionavailable" Type="Edm.Boolean" />
-        <Property Name="era_taskenddate" Type="Edm.DateTimeOffset" />
         <Property Name="versionnumber" Type="Edm.Int64" />
         <NavigationProperty Name="createdby" Type="mscrm.systemuser" Nullable="false" Partner="lk_era_selfservesupportlimits_createdby">
           <ReferentialConstraint Property="_createdby_value" ReferencedProperty="systemuserid" />
@@ -13663,6 +13697,84 @@
         <NavigationProperty Name="era_supportflagtype_PrincipalObjectAttributeAccesses" Type="Collection(mscrm.principalobjectattributeaccess)" Partner="objectid_era_supportflagtype" />
         <NavigationProperty Name="era_era_supportflagtype_era_supportflag_FlagType" Type="Collection(mscrm.era_supportflag)" Partner="era_FlagType" />
       </EntityType>
+      <EntityType Name="era_supportlimit" BaseType="mscrm.crmbaseentity">
+        <Key>
+          <PropertyRef Name="era_supportlimitid" />
+        </Key>
+        <Property Name="era_extensionavailable" Type="Edm.Boolean" />
+        <Property Name="exchangerate" Type="Edm.Decimal" Scale="Variable" />
+        <Property Name="_modifiedby_value" Type="Edm.Guid" />
+        <Property Name="era_taskenddate" Type="Edm.DateTimeOffset" />
+        <Property Name="_createdonbehalfby_value" Type="Edm.Guid" />
+        <Property Name="statuscode" Type="Edm.Int32" />
+        <Property Name="_owninguser_value" Type="Edm.Guid" />
+        <Property Name="era_supportlimitenddate" Type="Edm.DateTimeOffset" />
+        <Property Name="era_dollarlimit" Type="Edm.Decimal" Scale="Variable" />
+        <Property Name="versionnumber" Type="Edm.Int64" />
+        <Property Name="importsequencenumber" Type="Edm.Int32" />
+        <Property Name="era_name" Type="Edm.String" Unicode="false" />
+        <Property Name="statecode" Type="Edm.Int32" />
+        <Property Name="_owningbusinessunit_value" Type="Edm.Guid" />
+        <Property Name="createdon" Type="Edm.DateTimeOffset" />
+        <Property Name="era_taskstartdate" Type="Edm.DateTimeOffset" />
+        <Property Name="utcconversiontimezonecode" Type="Edm.Int32" />
+        <Property Name="era_supportlimitstartdate" Type="Edm.DateTimeOffset" />
+        <Property Name="_era_task_value" Type="Edm.Guid" />
+        <Property Name="era_supporttypeoption" Type="Edm.Int32" />
+        <Property Name="_modifiedonbehalfby_value" Type="Edm.Guid" />
+        <Property Name="_ownerid_value" Type="Edm.Guid" />
+        <Property Name="era_supportlimitid" Type="Edm.Guid" />
+        <Property Name="overriddencreatedon" Type="Edm.DateTimeOffset" />
+        <Property Name="_createdby_value" Type="Edm.Guid" />
+        <Property Name="_transactioncurrencyid_value" Type="Edm.Guid" />
+        <Property Name="timezoneruleversionnumber" Type="Edm.Int32" />
+        <Property Name="era_dollarlimit_base" Type="Edm.Decimal" Scale="Variable" />
+        <Property Name="modifiedon" Type="Edm.DateTimeOffset" />
+        <Property Name="_era_supporttype_value" Type="Edm.Guid" />
+        <Property Name="_owningteam_value" Type="Edm.Guid" />
+        <NavigationProperty Name="createdby" Type="mscrm.systemuser" Nullable="false" Partner="lk_era_supportlimit_createdby">
+          <ReferentialConstraint Property="_createdby_value" ReferencedProperty="systemuserid" />
+        </NavigationProperty>
+        <NavigationProperty Name="createdonbehalfby" Type="mscrm.systemuser" Nullable="false" Partner="lk_era_supportlimit_createdonbehalfby">
+          <ReferentialConstraint Property="_createdonbehalfby_value" ReferencedProperty="systemuserid" />
+        </NavigationProperty>
+        <NavigationProperty Name="modifiedby" Type="mscrm.systemuser" Nullable="false" Partner="lk_era_supportlimit_modifiedby">
+          <ReferentialConstraint Property="_modifiedby_value" ReferencedProperty="systemuserid" />
+        </NavigationProperty>
+        <NavigationProperty Name="modifiedonbehalfby" Type="mscrm.systemuser" Nullable="false" Partner="lk_era_supportlimit_modifiedonbehalfby">
+          <ReferentialConstraint Property="_modifiedonbehalfby_value" ReferencedProperty="systemuserid" />
+        </NavigationProperty>
+        <NavigationProperty Name="owninguser" Type="mscrm.systemuser" Nullable="false" Partner="user_era_supportlimit">
+          <ReferentialConstraint Property="_owninguser_value" ReferencedProperty="systemuserid" />
+        </NavigationProperty>
+        <NavigationProperty Name="owningteam" Type="mscrm.team" Nullable="false" Partner="team_era_supportlimit">
+          <ReferentialConstraint Property="_owningteam_value" ReferencedProperty="teamid" />
+        </NavigationProperty>
+        <NavigationProperty Name="ownerid" Type="mscrm.principal" Nullable="false" Partner="owner_era_supportlimit">
+          <ReferentialConstraint Property="_ownerid_value" ReferencedProperty="ownerid" />
+        </NavigationProperty>
+        <NavigationProperty Name="owningbusinessunit" Type="mscrm.businessunit" Nullable="false" Partner="business_unit_era_supportlimit">
+          <ReferentialConstraint Property="_owningbusinessunit_value" ReferencedProperty="businessunitid" />
+        </NavigationProperty>
+        <NavigationProperty Name="era_supportlimit_SyncErrors" Type="Collection(mscrm.syncerror)" Partner="regardingobjectid_era_supportlimit" />
+        <NavigationProperty Name="era_supportlimit_DuplicateMatchingRecord" Type="Collection(mscrm.duplicaterecord)" Partner="duplicaterecordid_era_supportlimit" />
+        <NavigationProperty Name="era_supportlimit_DuplicateBaseRecord" Type="Collection(mscrm.duplicaterecord)" Partner="baserecordid_era_supportlimit" />
+        <NavigationProperty Name="era_supportlimit_AsyncOperations" Type="Collection(mscrm.asyncoperation)" Partner="regardingobjectid_era_supportlimit" />
+        <NavigationProperty Name="era_supportlimit_MailboxTrackingFolders" Type="Collection(mscrm.mailboxtrackingfolder)" Partner="regardingobjectid_era_supportlimit" />
+        <NavigationProperty Name="era_supportlimit_ProcessSession" Type="Collection(mscrm.processsession)" Partner="regardingobjectid_era_supportlimit" />
+        <NavigationProperty Name="era_supportlimit_BulkDeleteFailures" Type="Collection(mscrm.bulkdeletefailure)" Partner="regardingobjectid_era_supportlimit" />
+        <NavigationProperty Name="era_supportlimit_PrincipalObjectAttributeAccesses" Type="Collection(mscrm.principalobjectattributeaccess)" Partner="objectid_era_supportlimit" />
+        <NavigationProperty Name="era_Task" Type="mscrm.era_task" Nullable="false" Partner="era_era_task_era_supportlimit_Task">
+          <ReferentialConstraint Property="_era_task_value" ReferencedProperty="era_taskid" />
+        </NavigationProperty>
+        <NavigationProperty Name="era_SupportType" Type="mscrm.era_support" Nullable="false" Partner="era_era_support_era_supportlimit_SupportType">
+          <ReferentialConstraint Property="_era_supporttype_value" ReferencedProperty="era_supportid" />
+        </NavigationProperty>
+        <NavigationProperty Name="transactioncurrencyid" Type="mscrm.transactioncurrency" Nullable="false" Partner="TransactionCurrency_era_supportlimit">
+          <ReferentialConstraint Property="_transactioncurrencyid_value" ReferencedProperty="transactioncurrencyid" />
+        </NavigationProperty>
+        <NavigationProperty Name="era_era_supportlimit_era_eligiblesupport" Type="Collection(mscrm.era_eligiblesupport)" Partner="era_SupportLimitId" />
+      </EntityType>
       <EntityType Name="era_supportlineitem" BaseType="mscrm.crmbaseentity">
         <Key>
           <PropertyRef Name="era_supportlineitemid" />
@@ -13755,7 +13867,7 @@
           <PropertyRef Name="era_supportid" />
         </Key>
         <Property Name="versionnumber" Type="Edm.Int64" />
-        <Property Name="era_extensionavailable" Type="Edm.Boolean" />
+        <Property Name="_createdby_value" Type="Edm.Guid" />
         <Property Name="_owningbusinessunit_value" Type="Edm.Guid" />
         <Property Name="era_enabledforselfserve" Type="Edm.Boolean" />
         <Property Name="_modifiedby_value" Type="Edm.Guid" />
@@ -13765,10 +13877,11 @@
         <Property Name="era_selfservenumberofdayslimit" Type="Edm.Int32" />
         <Property Name="_owningteam_value" Type="Edm.Guid" />
         <Property Name="statuscode" Type="Edm.Int32" />
+        <Property Name="utcconversiontimezonecode" Type="Edm.Int32" />
         <Property Name="_owninguser_value" Type="Edm.Guid" />
         <Property Name="statecode" Type="Edm.Int32" />
-        <Property Name="_createdby_value" Type="Edm.Guid" />
         <Property Name="overriddencreatedon" Type="Edm.DateTimeOffset" />
+        <Property Name="era_extensionavailable" Type="Edm.Boolean" />
         <Property Name="era_selfservedollarlimit_base" Type="Edm.Decimal" Scale="Variable" />
         <Property Name="era_name" Type="Edm.String" Unicode="false" />
         <Property Name="_modifiedonbehalfby_value" Type="Edm.Guid" />
@@ -13779,7 +13892,6 @@
         <Property Name="_ownerid_value" Type="Edm.Guid" />
         <Property Name="modifiedon" Type="Edm.DateTimeOffset" />
         <Property Name="era_supportid" Type="Edm.Guid" />
-        <Property Name="utcconversiontimezonecode" Type="Edm.Int32" />
         <NavigationProperty Name="createdby" Type="mscrm.systemuser" Nullable="false" Partner="lk_era_support_createdby">
           <ReferentialConstraint Property="_createdby_value" ReferencedProperty="systemuserid" />
         </NavigationProperty>
@@ -13818,6 +13930,7 @@
         <NavigationProperty Name="transactioncurrencyid" Type="mscrm.transactioncurrency" Nullable="false" Partner="TransactionCurrency_era_support">
           <ReferentialConstraint Property="_transactioncurrencyid_value" ReferencedProperty="transactioncurrencyid" />
         </NavigationProperty>
+        <NavigationProperty Name="era_era_support_era_supportlimit_SupportType" Type="Collection(mscrm.era_supportlimit)" Partner="era_SupportType" />
       </EntityType>
       <EntityType Name="era_systemconfig" BaseType="mscrm.crmbaseentity">
         <Key>
@@ -13884,9 +13997,11 @@
         </Key>
         <Property Name="era_selfservesupportlimitscreated" Type="Edm.Boolean" />
         <Property Name="_owninguser_value" Type="Edm.Guid" />
+        <Property Name="era_supportextensionlimitscreated" Type="Edm.Boolean" />
+        <Property Name="_ownerid_value" Type="Edm.Guid" />
+        <Property Name="era_supportextensionlimits" Type="Edm.Boolean" />
         <Property Name="statecode" Type="Edm.Int32" />
         <Property Name="era_serviceline" Type="Edm.String" Unicode="false" />
-        <Property Name="_ownerid_value" Type="Edm.Guid" />
         <Property Name="era_stob" Type="Edm.String" Unicode="false" />
         <Property Name="versionnumber" Type="Edm.Int64" />
         <Property Name="era_projectnumber" Type="Edm.String" Unicode="false" />
@@ -13896,10 +14011,10 @@
         <Property Name="era_taskenddate" Type="Edm.DateTimeOffset" />
         <Property Name="era_responsiblecenter" Type="Edm.String" Unicode="false" />
         <Property Name="_era_jurisdictionid_value" Type="Edm.Guid" />
-        <Property Name="_era_eligibilitycheck_value" Type="Edm.Guid" />
         <Property Name="era_taskid" Type="Edm.Guid" />
         <Property Name="era_remoteextensiontoggle" Type="Edm.Boolean" />
         <Property Name="importsequencenumber" Type="Edm.Int32" />
+        <Property Name="_era_eligibilitycheck_value" Type="Edm.Guid" />
         <Property Name="utcconversiontimezonecode" Type="Edm.Int32" />
         <Property Name="modifiedon" Type="Edm.DateTimeOffset" />
         <Property Name="statuscode" Type="Edm.Int32" />
@@ -13957,12 +14072,13 @@
         <NavigationProperty Name="era_era_task_era_supplierpayments_ESSTask" Type="Collection(mscrm.era_supplierpayments)" Partner="era_ESSTask" />
         <NavigationProperty Name="era_task_era_esstaskchangerequest_ESSTask" Type="Collection(mscrm.era_esstaskchangerequest)" Partner="era_ESSTask" />
         <NavigationProperty Name="era_era_task_era_selfservesupportlimits_Task" Type="Collection(mscrm.era_selfservesupportlimits)" Partner="era_Task" />
-        <NavigationProperty Name="era_era_task_era_needassessment_TaskNumber" Type="Collection(mscrm.era_needassessment)" Partner="era_TaskNumber" />
         <NavigationProperty Name="era_era_task_era_eligibilitycheck_Task" Type="Collection(mscrm.era_eligibilitycheck)" Partner="era_Task" />
         <NavigationProperty Name="era_EligibilityCheck" Type="mscrm.era_eligibilitycheck" Nullable="false" Partner="era_era_eligibilitycheck_era_task_Eligibility">
           <ReferentialConstraint Property="_era_eligibilitycheck_value" ReferencedProperty="era_eligibilitycheckid" />
         </NavigationProperty>
         <NavigationProperty Name="era_era_task_era_evacueesupport_Task" Type="Collection(mscrm.era_evacueesupport)" Partner="era_Task" />
+        <NavigationProperty Name="era_era_task_era_needassessment_TaskNumber" Type="Collection(mscrm.era_needassessment)" Partner="era_TaskNumber" />
+        <NavigationProperty Name="era_era_task_era_supportlimit_Task" Type="Collection(mscrm.era_supportlimit)" Partner="era_Task" />
       </EntityType>
       <EntityType Name="exchangesyncidmapping" BaseType="mscrm.crmbaseentity">
         <Key>
@@ -17999,11 +18115,17 @@
         <NavigationProperty Name="regardingobjectid_era_eligibilitycheck" Type="mscrm.era_eligibilitycheck" Nullable="false" Partner="era_eligibilitycheck_MailboxTrackingFolders">
           <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_eligibilitycheckid" />
         </NavigationProperty>
+        <NavigationProperty Name="regardingobjectid_era_eligiblesupport" Type="mscrm.era_eligiblesupport" Nullable="false" Partner="era_eligiblesupport_MailboxTrackingFolders">
+          <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_eligiblesupportid" />
+        </NavigationProperty>
         <NavigationProperty Name="regardingobjectid_era_portalaccessauditlogs" Type="mscrm.era_portalaccessauditlogs" Nullable="false" Partner="era_portalaccessauditlogs_MailboxTrackingFolders">
           <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_portalaccessauditlogsid" />
         </NavigationProperty>
-        <NavigationProperty Name="regardingobjectid_era_eligiblesupport" Type="mscrm.era_eligiblesupport" Nullable="false" Partner="era_eligiblesupport_MailboxTrackingFolders">
-          <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_eligiblesupportid" />
+        <NavigationProperty Name="regardingobjectid_mbs_pluginprofile" Type="mscrm.mbs_pluginprofile" Nullable="false" Partner="mbs_pluginprofile_MailboxTrackingFolders">
+          <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="mbs_pluginprofileid" />
+        </NavigationProperty>
+        <NavigationProperty Name="regardingobjectid_era_supportlimit" Type="mscrm.era_supportlimit" Nullable="false" Partner="era_supportlimit_MailboxTrackingFolders">
+          <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_supportlimitid" />
         </NavigationProperty>
       </EntityType>
       <EntityType Name="mailmergetemplate" BaseType="mscrm.crmbaseentity">
@@ -18132,6 +18254,73 @@
         <NavigationProperty Name="marketingformdisplayattributes_ProcessSession" Type="Collection(mscrm.processsession)" Partner="regardingobjectid_marketingformdisplayattributes" />
         <NavigationProperty Name="marketingformdisplayattributes_BulkDeleteFailures" Type="Collection(mscrm.bulkdeletefailure)" Partner="regardingobjectid_marketingformdisplayattributes" />
         <NavigationProperty Name="marketingformdisplayattributes_PrincipalObjectAttributeAccesses" Type="Collection(mscrm.principalobjectattributeaccess)" Partner="objectid_marketingformdisplayattributes" />
+      </EntityType>
+      <EntityType Name="mbs_pluginprofile" BaseType="mscrm.crmbaseentity">
+        <Key>
+          <PropertyRef Name="mbs_pluginprofileid" />
+        </Key>
+        <Property Name="mbs_pluginprofileid" Type="Edm.Guid" />
+        <Property Name="mbs_configuration" Type="Edm.String" Unicode="false" />
+        <Property Name="mbs_primaryentity" Type="Edm.String" Unicode="false" />
+        <Property Name="_mbs_initiatinguserid_value" Type="Edm.Guid" />
+        <Property Name="mbs_performanceconstructorstarttime" Type="Edm.DateTimeOffset" />
+        <Property Name="mbs_depth" Type="Edm.Int32" />
+        <Property Name="mbs_label" Type="Edm.String" Unicode="false" />
+        <Property Name="overriddencreatedon" Type="Edm.DateTimeOffset" />
+        <Property Name="mbs_performanceexecutionduration" Type="Edm.Int32" />
+        <Property Name="utcconversiontimezonecode" Type="Edm.Int32" />
+        <Property Name="mbs_mode" Type="Edm.Int32" />
+        <Property Name="mbs_requestid" Type="Edm.String" Unicode="false" />
+        <Property Name="_organizationid_value" Type="Edm.Guid" />
+        <Property Name="_createdby_value" Type="Edm.Guid" />
+        <Property Name="statecode" Type="Edm.Int32" />
+        <Property Name="mbs_workflowstepid" Type="Edm.String" Unicode="false" />
+        <Property Name="versionnumber" Type="Edm.Int64" />
+        <Property Name="mbs_performanceconstructorduration" Type="Edm.Int32" />
+        <Property Name="mbs_profile" Type="Edm.String" Unicode="false" />
+        <Property Name="importsequencenumber" Type="Edm.Int32" />
+        <Property Name="mbs_persistencekey" Type="Edm.String" Unicode="false" />
+        <Property Name="statuscode" Type="Edm.Int32" />
+        <Property Name="mbs_correlationid" Type="Edm.String" Unicode="false" />
+        <Property Name="_modifiedby_value" Type="Edm.Guid" />
+        <Property Name="modifiedon" Type="Edm.DateTimeOffset" />
+        <Property Name="mbs_typename" Type="Edm.String" Unicode="false" />
+        <Property Name="timezoneruleversionnumber" Type="Edm.Int32" />
+        <Property Name="_mbs_businessunitid_value" Type="Edm.Guid" />
+        <Property Name="mbs_messagename" Type="Edm.String" Unicode="false" />
+        <Property Name="mbs_operationtype" Type="Edm.Int32" />
+        <Property Name="_modifiedonbehalfby_value" Type="Edm.Guid" />
+        <Property Name="mbs_secureconfiguration" Type="Edm.String" Unicode="false" />
+        <Property Name="mbs_performanceexecutionstarttime" Type="Edm.DateTimeOffset" />
+        <Property Name="_createdonbehalfby_value" Type="Edm.Guid" />
+        <Property Name="createdon" Type="Edm.DateTimeOffset" />
+        <NavigationProperty Name="createdby" Type="mscrm.systemuser" Nullable="false" Partner="lk_mbs_pluginprofile_createdby">
+          <ReferentialConstraint Property="_createdby_value" ReferencedProperty="systemuserid" />
+        </NavigationProperty>
+        <NavigationProperty Name="createdonbehalfby" Type="mscrm.systemuser" Nullable="false" Partner="lk_mbs_pluginprofile_createdonbehalfby">
+          <ReferentialConstraint Property="_createdonbehalfby_value" ReferencedProperty="systemuserid" />
+        </NavigationProperty>
+        <NavigationProperty Name="modifiedby" Type="mscrm.systemuser" Nullable="false" Partner="lk_mbs_pluginprofile_modifiedby">
+          <ReferentialConstraint Property="_modifiedby_value" ReferencedProperty="systemuserid" />
+        </NavigationProperty>
+        <NavigationProperty Name="modifiedonbehalfby" Type="mscrm.systemuser" Nullable="false" Partner="lk_mbs_pluginprofile_modifiedonbehalfby">
+          <ReferentialConstraint Property="_modifiedonbehalfby_value" ReferencedProperty="systemuserid" />
+        </NavigationProperty>
+        <NavigationProperty Name="organizationid" Type="mscrm.organization" Nullable="false" Partner="organization_mbs_pluginprofile">
+          <ReferentialConstraint Property="_organizationid_value" ReferencedProperty="organizationid" />
+        </NavigationProperty>
+        <NavigationProperty Name="mbs_pluginprofile_SyncErrors" Type="Collection(mscrm.syncerror)" Partner="regardingobjectid_mbs_pluginprofile" />
+        <NavigationProperty Name="mbs_pluginprofile_AsyncOperations" Type="Collection(mscrm.asyncoperation)" Partner="regardingobjectid_mbs_pluginprofile" />
+        <NavigationProperty Name="mbs_pluginprofile_MailboxTrackingFolders" Type="Collection(mscrm.mailboxtrackingfolder)" Partner="regardingobjectid_mbs_pluginprofile" />
+        <NavigationProperty Name="mbs_pluginprofile_ProcessSession" Type="Collection(mscrm.processsession)" Partner="regardingobjectid_mbs_pluginprofile" />
+        <NavigationProperty Name="mbs_pluginprofile_BulkDeleteFailures" Type="Collection(mscrm.bulkdeletefailure)" Partner="regardingobjectid_mbs_pluginprofile" />
+        <NavigationProperty Name="mbs_pluginprofile_PrincipalObjectAttributeAccesses" Type="Collection(mscrm.principalobjectattributeaccess)" Partner="objectid_mbs_pluginprofile" />
+        <NavigationProperty Name="mbs_BusinessUnitId" Type="mscrm.businessunit" Nullable="false" Partner="mbs_businessunit_mbs_pluginprofile">
+          <ReferentialConstraint Property="_mbs_businessunitid_value" ReferencedProperty="businessunitid" />
+        </NavigationProperty>
+        <NavigationProperty Name="mbs_InitiatingUserId" Type="mscrm.systemuser" Nullable="false" Partner="mbs_systemuser_mbs_pluginprofile">
+          <ReferentialConstraint Property="_mbs_initiatinguserid_value" ReferencedProperty="systemuserid" />
+        </NavigationProperty>
       </EntityType>
       <EntityType Name="metric" BaseType="mscrm.crmbaseentity">
         <Key>
@@ -23509,6 +23698,7 @@
         <NavigationProperty Name="organization_msdyn_upgradestep" Type="Collection(mscrm.msdyn_upgradestep)" Partner="organizationid" />
         <NavigationProperty Name="organization_msdyn_upgradeversion" Type="Collection(mscrm.msdyn_upgradeversion)" Partner="organizationid" />
         <NavigationProperty Name="organization_msdyn_sikeyvalueconfig" Type="Collection(mscrm.msdyn_sikeyvalueconfig)" Partner="organizationid" />
+        <NavigationProperty Name="organization_mbs_pluginprofile" Type="Collection(mscrm.mbs_pluginprofile)" Partner="organizationid" />
       </EntityType>
       <EntityType Name="ownermapping" BaseType="mscrm.crmbaseentity">
         <Key>
@@ -23739,8 +23929,9 @@
         <NavigationProperty Name="owner_era_selfservesupportlimits" Type="Collection(mscrm.era_selfservesupportlimits)" Partner="ownerid" />
         <NavigationProperty Name="owner_era_bcscaddress" Type="Collection(mscrm.era_bcscaddress)" Partner="ownerid" />
         <NavigationProperty Name="owner_era_eligibilitycheck" Type="Collection(mscrm.era_eligibilitycheck)" Partner="ownerid" />
-        <NavigationProperty Name="owner_era_portalaccessauditlogs" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="ownerid" />
         <NavigationProperty Name="owner_era_eligiblesupport" Type="Collection(mscrm.era_eligiblesupport)" Partner="ownerid" />
+        <NavigationProperty Name="owner_era_portalaccessauditlogs" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="ownerid" />
+        <NavigationProperty Name="owner_era_supportlimit" Type="Collection(mscrm.era_supportlimit)" Partner="ownerid" />
       </EntityType>
       <EntityType Name="package_solution" BaseType="mscrm.crmbaseentity">
         <Key>
@@ -25321,11 +25512,17 @@
         <NavigationProperty Name="objectid_era_eligibilitycheck" Type="mscrm.era_eligibilitycheck" Nullable="false" Partner="era_eligibilitycheck_PrincipalObjectAttributeAccesses">
           <ReferentialConstraint Property="_objectid_value" ReferencedProperty="era_eligibilitycheckid" />
         </NavigationProperty>
+        <NavigationProperty Name="objectid_era_eligiblesupport" Type="mscrm.era_eligiblesupport" Nullable="false" Partner="era_eligiblesupport_PrincipalObjectAttributeAccesses">
+          <ReferentialConstraint Property="_objectid_value" ReferencedProperty="era_eligiblesupportid" />
+        </NavigationProperty>
         <NavigationProperty Name="objectid_era_portalaccessauditlogs" Type="mscrm.era_portalaccessauditlogs" Nullable="false" Partner="era_portalaccessauditlogs_PrincipalObjectAttributeAccesses">
           <ReferentialConstraint Property="_objectid_value" ReferencedProperty="era_portalaccessauditlogsid" />
         </NavigationProperty>
-        <NavigationProperty Name="objectid_era_eligiblesupport" Type="mscrm.era_eligiblesupport" Nullable="false" Partner="era_eligiblesupport_PrincipalObjectAttributeAccesses">
-          <ReferentialConstraint Property="_objectid_value" ReferencedProperty="era_eligiblesupportid" />
+        <NavigationProperty Name="objectid_mbs_pluginprofile" Type="mscrm.mbs_pluginprofile" Nullable="false" Partner="mbs_pluginprofile_PrincipalObjectAttributeAccesses">
+          <ReferentialConstraint Property="_objectid_value" ReferencedProperty="mbs_pluginprofileid" />
+        </NavigationProperty>
+        <NavigationProperty Name="objectid_era_supportlimit" Type="mscrm.era_supportlimit" Nullable="false" Partner="era_supportlimit_PrincipalObjectAttributeAccesses">
+          <ReferentialConstraint Property="_objectid_value" ReferencedProperty="era_supportlimitid" />
         </NavigationProperty>
       </EntityType>
       <EntityType Name="privilege" BaseType="mscrm.crmbaseentity">
@@ -26107,11 +26304,17 @@
         <NavigationProperty Name="regardingobjectid_era_eligibilitycheck" Type="mscrm.era_eligibilitycheck" Nullable="false" Partner="era_eligibilitycheck_ProcessSession">
           <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_eligibilitycheckid" />
         </NavigationProperty>
+        <NavigationProperty Name="regardingobjectid_era_eligiblesupport" Type="mscrm.era_eligiblesupport" Nullable="false" Partner="era_eligiblesupport_ProcessSession">
+          <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_eligiblesupportid" />
+        </NavigationProperty>
         <NavigationProperty Name="regardingobjectid_era_portalaccessauditlogs" Type="mscrm.era_portalaccessauditlogs" Nullable="false" Partner="era_portalaccessauditlogs_ProcessSession">
           <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_portalaccessauditlogsid" />
         </NavigationProperty>
-        <NavigationProperty Name="regardingobjectid_era_eligiblesupport" Type="mscrm.era_eligiblesupport" Nullable="false" Partner="era_eligiblesupport_ProcessSession">
-          <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_eligiblesupportid" />
+        <NavigationProperty Name="regardingobjectid_mbs_pluginprofile" Type="mscrm.mbs_pluginprofile" Nullable="false" Partner="mbs_pluginprofile_ProcessSession">
+          <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="mbs_pluginprofileid" />
+        </NavigationProperty>
+        <NavigationProperty Name="regardingobjectid_era_supportlimit" Type="mscrm.era_supportlimit" Nullable="false" Partner="era_supportlimit_ProcessSession">
+          <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_supportlimitid" />
         </NavigationProperty>
       </EntityType>
       <EntityType Name="processstageparameter" BaseType="mscrm.crmbaseentity">
@@ -31628,11 +31831,17 @@
         <NavigationProperty Name="regardingobjectid_era_eligibilitycheck" Type="mscrm.era_eligibilitycheck" Nullable="false" Partner="era_eligibilitycheck_SyncErrors">
           <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_eligibilitycheckid" />
         </NavigationProperty>
+        <NavigationProperty Name="regardingobjectid_era_eligiblesupport" Type="mscrm.era_eligiblesupport" Nullable="false" Partner="era_eligiblesupport_SyncErrors">
+          <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_eligiblesupportid" />
+        </NavigationProperty>
         <NavigationProperty Name="regardingobjectid_era_portalaccessauditlogs" Type="mscrm.era_portalaccessauditlogs" Nullable="false" Partner="era_portalaccessauditlogs_SyncErrors">
           <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_portalaccessauditlogsid" />
         </NavigationProperty>
-        <NavigationProperty Name="regardingobjectid_era_eligiblesupport" Type="mscrm.era_eligiblesupport" Nullable="false" Partner="era_eligiblesupport_SyncErrors">
-          <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_eligiblesupportid" />
+        <NavigationProperty Name="regardingobjectid_mbs_pluginprofile" Type="mscrm.mbs_pluginprofile" Nullable="false" Partner="mbs_pluginprofile_SyncErrors">
+          <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="mbs_pluginprofileid" />
+        </NavigationProperty>
+        <NavigationProperty Name="regardingobjectid_era_supportlimit" Type="mscrm.era_supportlimit" Nullable="false" Partner="era_supportlimit_SyncErrors">
+          <ReferentialConstraint Property="_regardingobjectid_value" ReferencedProperty="era_supportlimitid" />
         </NavigationProperty>
       </EntityType>
       <EntityType Name="systemform" BaseType="mscrm.crmbaseentity">
@@ -33441,16 +33650,26 @@
         <NavigationProperty Name="lk_era_eligibilitycheck_modifiedby" Type="Collection(mscrm.era_eligibilitycheck)" Partner="modifiedby" />
         <NavigationProperty Name="lk_era_eligibilitycheck_modifiedonbehalfby" Type="Collection(mscrm.era_eligibilitycheck)" Partner="modifiedonbehalfby" />
         <NavigationProperty Name="user_era_eligibilitycheck" Type="Collection(mscrm.era_eligibilitycheck)" Partner="owninguser" />
-        <NavigationProperty Name="lk_era_portalaccessauditlogs_createdby" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="createdby" />
-        <NavigationProperty Name="lk_era_portalaccessauditlogs_createdonbehalfby" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="createdonbehalfby" />
-        <NavigationProperty Name="lk_era_portalaccessauditlogs_modifiedby" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="modifiedby" />
-        <NavigationProperty Name="lk_era_portalaccessauditlogs_modifiedonbehalfby" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="modifiedonbehalfby" />
-        <NavigationProperty Name="user_era_portalaccessauditlogs" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="owninguser" />
         <NavigationProperty Name="lk_era_eligiblesupport_createdby" Type="Collection(mscrm.era_eligiblesupport)" Partner="createdby" />
         <NavigationProperty Name="lk_era_eligiblesupport_createdonbehalfby" Type="Collection(mscrm.era_eligiblesupport)" Partner="createdonbehalfby" />
         <NavigationProperty Name="lk_era_eligiblesupport_modifiedby" Type="Collection(mscrm.era_eligiblesupport)" Partner="modifiedby" />
         <NavigationProperty Name="lk_era_eligiblesupport_modifiedonbehalfby" Type="Collection(mscrm.era_eligiblesupport)" Partner="modifiedonbehalfby" />
         <NavigationProperty Name="user_era_eligiblesupport" Type="Collection(mscrm.era_eligiblesupport)" Partner="owninguser" />
+        <NavigationProperty Name="lk_era_portalaccessauditlogs_createdby" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="createdby" />
+        <NavigationProperty Name="lk_era_portalaccessauditlogs_createdonbehalfby" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="createdonbehalfby" />
+        <NavigationProperty Name="lk_era_portalaccessauditlogs_modifiedby" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="modifiedby" />
+        <NavigationProperty Name="lk_era_portalaccessauditlogs_modifiedonbehalfby" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="modifiedonbehalfby" />
+        <NavigationProperty Name="user_era_portalaccessauditlogs" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="owninguser" />
+        <NavigationProperty Name="lk_mbs_pluginprofile_createdby" Type="Collection(mscrm.mbs_pluginprofile)" Partner="createdby" />
+        <NavigationProperty Name="lk_mbs_pluginprofile_createdonbehalfby" Type="Collection(mscrm.mbs_pluginprofile)" Partner="createdonbehalfby" />
+        <NavigationProperty Name="lk_mbs_pluginprofile_modifiedby" Type="Collection(mscrm.mbs_pluginprofile)" Partner="modifiedby" />
+        <NavigationProperty Name="lk_mbs_pluginprofile_modifiedonbehalfby" Type="Collection(mscrm.mbs_pluginprofile)" Partner="modifiedonbehalfby" />
+        <NavigationProperty Name="mbs_systemuser_mbs_pluginprofile" Type="Collection(mscrm.mbs_pluginprofile)" Partner="mbs_InitiatingUserId" />
+        <NavigationProperty Name="lk_era_supportlimit_createdby" Type="Collection(mscrm.era_supportlimit)" Partner="createdby" />
+        <NavigationProperty Name="lk_era_supportlimit_createdonbehalfby" Type="Collection(mscrm.era_supportlimit)" Partner="createdonbehalfby" />
+        <NavigationProperty Name="lk_era_supportlimit_modifiedby" Type="Collection(mscrm.era_supportlimit)" Partner="modifiedby" />
+        <NavigationProperty Name="lk_era_supportlimit_modifiedonbehalfby" Type="Collection(mscrm.era_supportlimit)" Partner="modifiedonbehalfby" />
+        <NavigationProperty Name="user_era_supportlimit" Type="Collection(mscrm.era_supportlimit)" Partner="owninguser" />
       </EntityType>
       <EntityType Name="systemusersyncmappingprofiles" BaseType="mscrm.crmbaseentity">
         <Key>
@@ -33821,8 +34040,9 @@
         <NavigationProperty Name="team_era_selfservesupportlimits" Type="Collection(mscrm.era_selfservesupportlimits)" Partner="owningteam" />
         <NavigationProperty Name="team_era_bcscaddress" Type="Collection(mscrm.era_bcscaddress)" Partner="owningteam" />
         <NavigationProperty Name="team_era_eligibilitycheck" Type="Collection(mscrm.era_eligibilitycheck)" Partner="owningteam" />
-        <NavigationProperty Name="team_era_portalaccessauditlogs" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="owningteam" />
         <NavigationProperty Name="team_era_eligiblesupport" Type="Collection(mscrm.era_eligiblesupport)" Partner="owningteam" />
+        <NavigationProperty Name="team_era_portalaccessauditlogs" Type="Collection(mscrm.era_portalaccessauditlogs)" Partner="owningteam" />
+        <NavigationProperty Name="team_era_supportlimit" Type="Collection(mscrm.era_supportlimit)" Partner="owningteam" />
         <Annotation Term="OData.Community.Keys.V1.AlternateKeys">
           <Collection>
             <Record Type="OData.Community.Keys.V1.AlternateKey">
@@ -34442,6 +34662,7 @@
         <NavigationProperty Name="transactioncurrency_opportunitysalesprocess" Type="Collection(mscrm.opportunitysalesprocess)" Partner="transactioncurrencyid" />
         <NavigationProperty Name="TransactionCurrency_era_selfservesupportlimits" Type="Collection(mscrm.era_selfservesupportlimits)" Partner="transactioncurrencyid" />
         <NavigationProperty Name="TransactionCurrency_era_support" Type="Collection(mscrm.era_support)" Partner="transactioncurrencyid" />
+        <NavigationProperty Name="TransactionCurrency_era_supportlimit" Type="Collection(mscrm.era_supportlimit)" Partner="transactioncurrencyid" />
       </EntityType>
       <EntityType Name="transformationmapping" BaseType="mscrm.crmbaseentity">
         <Key>
@@ -42744,6 +42965,7 @@
           <NavigationPropertyBinding Path="regardingobjectid_era_support" Target="era_supports" />
           <NavigationPropertyBinding Path="regardingobjectid_era_supportflag" Target="era_supportflags" />
           <NavigationPropertyBinding Path="regardingobjectid_era_supportflagtype" Target="era_supportflagtypes" />
+          <NavigationPropertyBinding Path="regardingobjectid_era_supportlimit" Target="era_supportlimits" />
           <NavigationPropertyBinding Path="regardingobjectid_era_supportlineitem" Target="era_supportlineitems" />
           <NavigationPropertyBinding Path="regardingobjectid_era_systemconfig" Target="era_systemconfigs" />
           <NavigationPropertyBinding Path="regardingobjectid_era_task" Target="era_tasks" />
@@ -42781,6 +43003,7 @@
           <NavigationPropertyBinding Path="regardingobjectid_mailbox" Target="mailboxes" />
           <NavigationPropertyBinding Path="regardingobjectid_mailmergetemplate" Target="mailmergetemplates" />
           <NavigationPropertyBinding Path="regardingobjectid_marketingformdisplayattributes" Target="marketingformdisplayattributesset" />
+          <NavigationPropertyBinding Path="regardingobjectid_mbs_pluginprofile" Target="mbs_pluginprofiles" />
           <NavigationPropertyBinding Path="regardingobjectid_metric" Target="metrics" />
           <NavigationPropertyBinding Path="regardingobjectid_monthlyfiscalcalendar" Target="monthlyfiscalcalendars" />
           <NavigationPropertyBinding Path="regardingobjectid_msdyn_actioncardregarding" Target="msdyn_actioncardregardings" />
@@ -43322,6 +43545,7 @@
           <NavigationPropertyBinding Path="regardingobjectid_era_support" Target="era_supports" />
           <NavigationPropertyBinding Path="regardingobjectid_era_supportflag" Target="era_supportflags" />
           <NavigationPropertyBinding Path="regardingobjectid_era_supportflagtype" Target="era_supportflagtypes" />
+          <NavigationPropertyBinding Path="regardingobjectid_era_supportlimit" Target="era_supportlimits" />
           <NavigationPropertyBinding Path="regardingobjectid_era_supportlineitem" Target="era_supportlineitems" />
           <NavigationPropertyBinding Path="regardingobjectid_era_systemconfig" Target="era_systemconfigs" />
           <NavigationPropertyBinding Path="regardingobjectid_era_task" Target="era_tasks" />
@@ -43355,6 +43579,7 @@
           <NavigationPropertyBinding Path="regardingobjectid_listmember" Target="listmembers" />
           <NavigationPropertyBinding Path="regardingobjectid_listoperation" Target="listoperations" />
           <NavigationPropertyBinding Path="regardingobjectid_marketingformdisplayattributes" Target="marketingformdisplayattributesset" />
+          <NavigationPropertyBinding Path="regardingobjectid_mbs_pluginprofile" Target="mbs_pluginprofiles" />
           <NavigationPropertyBinding Path="regardingobjectid_monthlyfiscalcalendar" Target="monthlyfiscalcalendars" />
           <NavigationPropertyBinding Path="regardingobjectid_msdyn_actioncardregarding" Target="msdyn_actioncardregardings" />
           <NavigationPropertyBinding Path="regardingobjectid_msdyn_actioncardrolesetting" Target="msdyn_actioncardrolesettings" />
@@ -43647,6 +43872,7 @@
           <NavigationPropertyBinding Path="business_unit_era_supplierpayments" Target="era_supplierpaymentses" />
           <NavigationPropertyBinding Path="business_unit_era_support" Target="era_supports" />
           <NavigationPropertyBinding Path="business_unit_era_supportflag" Target="era_supportflags" />
+          <NavigationPropertyBinding Path="business_unit_era_supportlimit" Target="era_supportlimits" />
           <NavigationPropertyBinding Path="business_unit_era_supportlineitem" Target="era_supportlineitems" />
           <NavigationPropertyBinding Path="business_unit_era_systemconfig" Target="era_systemconfigs" />
           <NavigationPropertyBinding Path="business_unit_era_task" Target="era_tasks" />
@@ -43773,6 +43999,7 @@
           <NavigationPropertyBinding Path="calendarid" Target="calendars" />
           <NavigationPropertyBinding Path="createdby" Target="systemusers" />
           <NavigationPropertyBinding Path="createdonbehalfby" Target="systemusers" />
+          <NavigationPropertyBinding Path="mbs_businessunit_mbs_pluginprofile" Target="mbs_pluginprofiles" />
           <NavigationPropertyBinding Path="modifiedby" Target="systemusers" />
           <NavigationPropertyBinding Path="modifiedonbehalfby" Target="systemusers" />
           <NavigationPropertyBinding Path="organizationid" Target="organizations" />
@@ -44844,6 +45071,7 @@
           <NavigationPropertyBinding Path="baserecordid_era_support" Target="era_supports" />
           <NavigationPropertyBinding Path="baserecordid_era_supportflag" Target="era_supportflags" />
           <NavigationPropertyBinding Path="baserecordid_era_supportflagtype" Target="era_supportflagtypes" />
+          <NavigationPropertyBinding Path="baserecordid_era_supportlimit" Target="era_supportlimits" />
           <NavigationPropertyBinding Path="baserecordid_era_supportlineitem" Target="era_supportlineitems" />
           <NavigationPropertyBinding Path="baserecordid_era_systemconfig" Target="era_systemconfigs" />
           <NavigationPropertyBinding Path="baserecordid_era_task" Target="era_tasks" />
@@ -44981,6 +45209,7 @@
           <NavigationPropertyBinding Path="duplicaterecordid_era_support" Target="era_supports" />
           <NavigationPropertyBinding Path="duplicaterecordid_era_supportflag" Target="era_supportflags" />
           <NavigationPropertyBinding Path="duplicaterecordid_era_supportflagtype" Target="era_supportflagtypes" />
+          <NavigationPropertyBinding Path="duplicaterecordid_era_supportlimit" Target="era_supportlimits" />
           <NavigationPropertyBinding Path="duplicaterecordid_era_supportlineitem" Target="era_supportlineitems" />
           <NavigationPropertyBinding Path="duplicaterecordid_era_systemconfig" Target="era_systemconfigs" />
           <NavigationPropertyBinding Path="duplicaterecordid_era_task" Target="era_tasks" />
@@ -45628,6 +45857,7 @@
           <NavigationPropertyBinding Path="era_eligiblesupport_ProcessSession" Target="processsessions" />
           <NavigationPropertyBinding Path="era_eligiblesupport_SyncErrors" Target="syncerrors" />
           <NavigationPropertyBinding Path="era_SelfServeSupportLimit" Target="era_selfservesupportlimitses" />
+          <NavigationPropertyBinding Path="era_SupportLimitId" Target="era_supportlimits" />
           <NavigationPropertyBinding Path="modifiedby" Target="systemusers" />
           <NavigationPropertyBinding Path="modifiedonbehalfby" Target="systemusers" />
           <NavigationPropertyBinding Path="ownerid" Target="owners" />
@@ -46321,6 +46551,28 @@
           <NavigationPropertyBinding Path="modifiedonbehalfby" Target="systemusers" />
           <NavigationPropertyBinding Path="organizationid" Target="organizations" />
         </EntitySet>
+        <EntitySet Name="era_supportlimits" EntityType="Microsoft.Dynamics.CRM.era_supportlimit">
+          <NavigationPropertyBinding Path="createdby" Target="systemusers" />
+          <NavigationPropertyBinding Path="createdonbehalfby" Target="systemusers" />
+          <NavigationPropertyBinding Path="era_era_supportlimit_era_eligiblesupport" Target="era_eligiblesupports" />
+          <NavigationPropertyBinding Path="era_supportlimit_AsyncOperations" Target="asyncoperations" />
+          <NavigationPropertyBinding Path="era_supportlimit_BulkDeleteFailures" Target="bulkdeletefailures" />
+          <NavigationPropertyBinding Path="era_supportlimit_DuplicateBaseRecord" Target="duplicaterecords" />
+          <NavigationPropertyBinding Path="era_supportlimit_DuplicateMatchingRecord" Target="duplicaterecords" />
+          <NavigationPropertyBinding Path="era_supportlimit_MailboxTrackingFolders" Target="mailboxtrackingfolders" />
+          <NavigationPropertyBinding Path="era_supportlimit_PrincipalObjectAttributeAccesses" Target="principalobjectattributeaccessset" />
+          <NavigationPropertyBinding Path="era_supportlimit_ProcessSession" Target="processsessions" />
+          <NavigationPropertyBinding Path="era_supportlimit_SyncErrors" Target="syncerrors" />
+          <NavigationPropertyBinding Path="era_SupportType" Target="era_supports" />
+          <NavigationPropertyBinding Path="era_Task" Target="era_tasks" />
+          <NavigationPropertyBinding Path="modifiedby" Target="systemusers" />
+          <NavigationPropertyBinding Path="modifiedonbehalfby" Target="systemusers" />
+          <NavigationPropertyBinding Path="ownerid" Target="owners" />
+          <NavigationPropertyBinding Path="owningbusinessunit" Target="businessunits" />
+          <NavigationPropertyBinding Path="owningteam" Target="teams" />
+          <NavigationPropertyBinding Path="owninguser" Target="systemusers" />
+          <NavigationPropertyBinding Path="transactioncurrencyid" Target="transactioncurrencies" />
+        </EntitySet>
         <EntitySet Name="era_supportlineitems" EntityType="Microsoft.Dynamics.CRM.era_supportlineitem">
           <NavigationPropertyBinding Path="createdby" Target="systemusers" />
           <NavigationPropertyBinding Path="createdonbehalfby" Target="systemusers" />
@@ -46348,6 +46600,7 @@
           <NavigationPropertyBinding Path="createdonbehalfby" Target="systemusers" />
           <NavigationPropertyBinding Path="era_era_support_era_esssupportrate_SupportTypeId" Target="era_esssupportrates" />
           <NavigationPropertyBinding Path="era_era_support_era_selfservesupportlimits_SupportType" Target="era_selfservesupportlimitses" />
+          <NavigationPropertyBinding Path="era_era_support_era_supportlimit_SupportType" Target="era_supportlimits" />
           <NavigationPropertyBinding Path="era_support_AsyncOperations" Target="asyncoperations" />
           <NavigationPropertyBinding Path="era_support_BulkDeleteFailures" Target="bulkdeletefailures" />
           <NavigationPropertyBinding Path="era_support_DuplicateBaseRecord" Target="duplicaterecords" />
@@ -46394,6 +46647,7 @@
           <NavigationPropertyBinding Path="era_era_task_era_selfservesupportlimits_Task" Target="era_selfservesupportlimitses" />
           <NavigationPropertyBinding Path="era_era_task_era_supplierinvoice_ESSTask" Target="era_supplierinvoices" />
           <NavigationPropertyBinding Path="era_era_task_era_supplierpayments_ESSTask" Target="era_supplierpaymentses" />
+          <NavigationPropertyBinding Path="era_era_task_era_supportlimit_Task" Target="era_supportlimits" />
           <NavigationPropertyBinding Path="era_JurisdictionID" Target="era_jurisdictions" />
           <NavigationPropertyBinding Path="era_task_AsyncOperations" Target="asyncoperations" />
           <NavigationPropertyBinding Path="era_task_BulkDeleteFailures" Target="bulkdeletefailures" />
@@ -47519,6 +47773,7 @@
           <NavigationPropertyBinding Path="regardingobjectid_era_support" Target="era_supports" />
           <NavigationPropertyBinding Path="regardingobjectid_era_supportflag" Target="era_supportflags" />
           <NavigationPropertyBinding Path="regardingobjectid_era_supportflagtype" Target="era_supportflagtypes" />
+          <NavigationPropertyBinding Path="regardingobjectid_era_supportlimit" Target="era_supportlimits" />
           <NavigationPropertyBinding Path="regardingobjectid_era_supportlineitem" Target="era_supportlineitems" />
           <NavigationPropertyBinding Path="regardingobjectid_era_systemconfig" Target="era_systemconfigs" />
           <NavigationPropertyBinding Path="regardingobjectid_era_task" Target="era_tasks" />
@@ -47539,6 +47794,7 @@
           <NavigationPropertyBinding Path="regardingobjectid_listmember" Target="listmembers" />
           <NavigationPropertyBinding Path="regardingobjectid_listoperation" Target="listoperations" />
           <NavigationPropertyBinding Path="regardingobjectid_marketingformdisplayattributes" Target="marketingformdisplayattributesset" />
+          <NavigationPropertyBinding Path="regardingobjectid_mbs_pluginprofile" Target="mbs_pluginprofiles" />
           <NavigationPropertyBinding Path="regardingobjectid_msdyn_actioncardregarding" Target="msdyn_actioncardregardings" />
           <NavigationPropertyBinding Path="regardingobjectid_msdyn_actioncardrolesetting" Target="msdyn_actioncardrolesettings" />
           <NavigationPropertyBinding Path="regardingobjectid_msdyn_aibdataset" Target="msdyn_aibdatasets" />
@@ -47664,6 +47920,21 @@
           <NavigationPropertyBinding Path="marketingformdisplayattributes_PrincipalObjectAttributeAccesses" Target="principalobjectattributeaccessset" />
           <NavigationPropertyBinding Path="marketingformdisplayattributes_ProcessSession" Target="processsessions" />
           <NavigationPropertyBinding Path="marketingformdisplayattributes_SyncErrors" Target="syncerrors" />
+          <NavigationPropertyBinding Path="modifiedby" Target="systemusers" />
+          <NavigationPropertyBinding Path="modifiedonbehalfby" Target="systemusers" />
+          <NavigationPropertyBinding Path="organizationid" Target="organizations" />
+        </EntitySet>
+        <EntitySet Name="mbs_pluginprofiles" EntityType="Microsoft.Dynamics.CRM.mbs_pluginprofile">
+          <NavigationPropertyBinding Path="createdby" Target="systemusers" />
+          <NavigationPropertyBinding Path="createdonbehalfby" Target="systemusers" />
+          <NavigationPropertyBinding Path="mbs_BusinessUnitId" Target="businessunits" />
+          <NavigationPropertyBinding Path="mbs_InitiatingUserId" Target="systemusers" />
+          <NavigationPropertyBinding Path="mbs_pluginprofile_AsyncOperations" Target="asyncoperations" />
+          <NavigationPropertyBinding Path="mbs_pluginprofile_BulkDeleteFailures" Target="bulkdeletefailures" />
+          <NavigationPropertyBinding Path="mbs_pluginprofile_MailboxTrackingFolders" Target="mailboxtrackingfolders" />
+          <NavigationPropertyBinding Path="mbs_pluginprofile_PrincipalObjectAttributeAccesses" Target="principalobjectattributeaccessset" />
+          <NavigationPropertyBinding Path="mbs_pluginprofile_ProcessSession" Target="processsessions" />
+          <NavigationPropertyBinding Path="mbs_pluginprofile_SyncErrors" Target="syncerrors" />
           <NavigationPropertyBinding Path="modifiedby" Target="systemusers" />
           <NavigationPropertyBinding Path="modifiedonbehalfby" Target="systemusers" />
           <NavigationPropertyBinding Path="organizationid" Target="organizations" />
@@ -49087,6 +49358,7 @@
           <NavigationPropertyBinding Path="organization_mailbox" Target="mailboxes" />
           <NavigationPropertyBinding Path="Organization_MailboxTrackingFolder" Target="mailboxtrackingfolders" />
           <NavigationPropertyBinding Path="organization_marketingformdisplayattributes" Target="marketingformdisplayattributesset" />
+          <NavigationPropertyBinding Path="organization_mbs_pluginprofile" Target="mbs_pluginprofiles" />
           <NavigationPropertyBinding Path="organization_metric" Target="metrics" />
           <NavigationPropertyBinding Path="organization_msdyn_databaseversion" Target="msdyn_databaseversions" />
           <NavigationPropertyBinding Path="organization_msdyn_federatedarticleincident" Target="msdyn_federatedarticleincidents" />
@@ -49533,6 +49805,7 @@
           <NavigationPropertyBinding Path="objectid_era_support" Target="era_supports" />
           <NavigationPropertyBinding Path="objectid_era_supportflag" Target="era_supportflags" />
           <NavigationPropertyBinding Path="objectid_era_supportflagtype" Target="era_supportflagtypes" />
+          <NavigationPropertyBinding Path="objectid_era_supportlimit" Target="era_supportlimits" />
           <NavigationPropertyBinding Path="objectid_era_supportlineitem" Target="era_supportlineitems" />
           <NavigationPropertyBinding Path="objectid_era_systemconfig" Target="era_systemconfigs" />
           <NavigationPropertyBinding Path="objectid_era_task" Target="era_tasks" />
@@ -49562,6 +49835,7 @@
           <NavigationPropertyBinding Path="objectid_listoperation" Target="listoperations" />
           <NavigationPropertyBinding Path="objectid_mailmergetemplate" Target="mailmergetemplates" />
           <NavigationPropertyBinding Path="objectid_marketingformdisplayattributes" Target="marketingformdisplayattributesset" />
+          <NavigationPropertyBinding Path="objectid_mbs_pluginprofile" Target="mbs_pluginprofiles" />
           <NavigationPropertyBinding Path="objectid_msdyn_actioncardregarding" Target="msdyn_actioncardregardings" />
           <NavigationPropertyBinding Path="objectid_msdyn_actioncardrolesetting" Target="msdyn_actioncardrolesettings" />
           <NavigationPropertyBinding Path="objectid_msdyn_aibdataset" Target="msdyn_aibdatasets" />
@@ -49804,6 +50078,7 @@
           <NavigationPropertyBinding Path="regardingobjectid_era_support" Target="era_supports" />
           <NavigationPropertyBinding Path="regardingobjectid_era_supportflag" Target="era_supportflags" />
           <NavigationPropertyBinding Path="regardingobjectid_era_supportflagtype" Target="era_supportflagtypes" />
+          <NavigationPropertyBinding Path="regardingobjectid_era_supportlimit" Target="era_supportlimits" />
           <NavigationPropertyBinding Path="regardingobjectid_era_supportlineitem" Target="era_supportlineitems" />
           <NavigationPropertyBinding Path="regardingobjectid_era_systemconfig" Target="era_systemconfigs" />
           <NavigationPropertyBinding Path="regardingobjectid_era_task" Target="era_tasks" />
@@ -49829,6 +50104,7 @@
           <NavigationPropertyBinding Path="regardingobjectid_mailbox" Target="mailboxes" />
           <NavigationPropertyBinding Path="regardingobjectid_mailmergetemplate" Target="mailmergetemplates" />
           <NavigationPropertyBinding Path="regardingobjectid_marketingformdisplayattributes" Target="marketingformdisplayattributesset" />
+          <NavigationPropertyBinding Path="regardingobjectid_mbs_pluginprofile" Target="mbs_pluginprofiles" />
           <NavigationPropertyBinding Path="regardingobjectid_metric" Target="metrics" />
           <NavigationPropertyBinding Path="regardingobjectid_msdyn_actioncardregarding" Target="msdyn_actioncardregardings" />
           <NavigationPropertyBinding Path="regardingobjectid_msdyn_actioncardrolesetting" Target="msdyn_actioncardrolesettings" />
@@ -51422,6 +51698,7 @@
           <NavigationPropertyBinding Path="regardingobjectid_era_support" Target="era_supports" />
           <NavigationPropertyBinding Path="regardingobjectid_era_supportflag" Target="era_supportflags" />
           <NavigationPropertyBinding Path="regardingobjectid_era_supportflagtype" Target="era_supportflagtypes" />
+          <NavigationPropertyBinding Path="regardingobjectid_era_supportlimit" Target="era_supportlimits" />
           <NavigationPropertyBinding Path="regardingobjectid_era_supportlineitem" Target="era_supportlineitems" />
           <NavigationPropertyBinding Path="regardingobjectid_era_systemconfig" Target="era_systemconfigs" />
           <NavigationPropertyBinding Path="regardingobjectid_era_task" Target="era_tasks" />
@@ -51455,6 +51732,7 @@
           <NavigationPropertyBinding Path="regardingobjectid_mailbox_syncerror" Target="mailboxes" />
           <NavigationPropertyBinding Path="regardingobjectid_mailmergetemplate_syncerror" Target="mailmergetemplates" />
           <NavigationPropertyBinding Path="regardingobjectid_marketingformdisplayattributes" Target="marketingformdisplayattributesset" />
+          <NavigationPropertyBinding Path="regardingobjectid_mbs_pluginprofile" Target="mbs_pluginprofiles" />
           <NavigationPropertyBinding Path="regardingobjectid_metric_syncerror" Target="metrics" />
           <NavigationPropertyBinding Path="regardingobjectid_msdyn_actioncardregarding" Target="msdyn_actioncardregardings" />
           <NavigationPropertyBinding Path="regardingobjectid_msdyn_actioncardrolesetting" Target="msdyn_actioncardrolesettings" />
@@ -52104,6 +52382,10 @@
           <NavigationPropertyBinding Path="lk_era_supportflagtype_createdonbehalfby" Target="era_supportflagtypes" />
           <NavigationPropertyBinding Path="lk_era_supportflagtype_modifiedby" Target="era_supportflagtypes" />
           <NavigationPropertyBinding Path="lk_era_supportflagtype_modifiedonbehalfby" Target="era_supportflagtypes" />
+          <NavigationPropertyBinding Path="lk_era_supportlimit_createdby" Target="era_supportlimits" />
+          <NavigationPropertyBinding Path="lk_era_supportlimit_createdonbehalfby" Target="era_supportlimits" />
+          <NavigationPropertyBinding Path="lk_era_supportlimit_modifiedby" Target="era_supportlimits" />
+          <NavigationPropertyBinding Path="lk_era_supportlimit_modifiedonbehalfby" Target="era_supportlimits" />
           <NavigationPropertyBinding Path="lk_era_supportlineitem_createdby" Target="era_supportlineitems" />
           <NavigationPropertyBinding Path="lk_era_supportlineitem_createdonbehalfby" Target="era_supportlineitems" />
           <NavigationPropertyBinding Path="lk_era_supportlineitem_modifiedby" Target="era_supportlineitems" />
@@ -52274,6 +52556,10 @@
           <NavigationPropertyBinding Path="lk_marketingformdisplayattributes_createdonbehalfby" Target="marketingformdisplayattributesset" />
           <NavigationPropertyBinding Path="lk_marketingformdisplayattributes_modifiedby" Target="marketingformdisplayattributesset" />
           <NavigationPropertyBinding Path="lk_marketingformdisplayattributes_modifiedonbehalfby" Target="marketingformdisplayattributesset" />
+          <NavigationPropertyBinding Path="lk_mbs_pluginprofile_createdby" Target="mbs_pluginprofiles" />
+          <NavigationPropertyBinding Path="lk_mbs_pluginprofile_createdonbehalfby" Target="mbs_pluginprofiles" />
+          <NavigationPropertyBinding Path="lk_mbs_pluginprofile_modifiedby" Target="mbs_pluginprofiles" />
+          <NavigationPropertyBinding Path="lk_mbs_pluginprofile_modifiedonbehalfby" Target="mbs_pluginprofiles" />
           <NavigationPropertyBinding Path="lk_metric_createdby" Target="metrics" />
           <NavigationPropertyBinding Path="lk_metric_createdonbehalfby" Target="metrics" />
           <NavigationPropertyBinding Path="lk_metric_modifiedby" Target="metrics" />
@@ -52931,6 +53217,7 @@
           <NavigationPropertyBinding Path="lk_workflowlog_modifiedby" Target="workflowlogs" />
           <NavigationPropertyBinding Path="lk_workflowlog_modifiedonbehalfby" Target="workflowlogs" />
           <NavigationPropertyBinding Path="mailbox_regarding_systemuser" Target="mailboxes" />
+          <NavigationPropertyBinding Path="mbs_systemuser_mbs_pluginprofile" Target="mbs_pluginprofiles" />
           <NavigationPropertyBinding Path="mobileofflineprofileid" Target="mobileofflineprofiles" />
           <NavigationPropertyBinding Path="modifiedby" Target="systemusers" />
           <NavigationPropertyBinding Path="modifiedby_connection" Target="connections" />
@@ -53097,6 +53384,7 @@
           <NavigationPropertyBinding Path="user_era_supplierpayments" Target="era_supplierpaymentses" />
           <NavigationPropertyBinding Path="user_era_support" Target="era_supports" />
           <NavigationPropertyBinding Path="user_era_supportflag" Target="era_supportflags" />
+          <NavigationPropertyBinding Path="user_era_supportlimit" Target="era_supportlimits" />
           <NavigationPropertyBinding Path="user_era_supportlineitem" Target="era_supportlineitems" />
           <NavigationPropertyBinding Path="user_era_systemconfig" Target="era_systemconfigs" />
           <NavigationPropertyBinding Path="user_era_task" Target="era_tasks" />
@@ -53347,6 +53635,7 @@
           <NavigationPropertyBinding Path="team_era_supplierpayments" Target="era_supplierpaymentses" />
           <NavigationPropertyBinding Path="team_era_support" Target="era_supports" />
           <NavigationPropertyBinding Path="team_era_supportflag" Target="era_supportflags" />
+          <NavigationPropertyBinding Path="team_era_supportlimit" Target="era_supportlimits" />
           <NavigationPropertyBinding Path="team_era_supportlineitem" Target="era_supportlineitems" />
           <NavigationPropertyBinding Path="team_era_systemconfig" Target="era_systemconfigs" />
           <NavigationPropertyBinding Path="team_era_task" Target="era_tasks" />
@@ -53616,6 +53905,7 @@
           <NavigationPropertyBinding Path="TransactionCurrency_era_supplierinvoice" Target="era_supplierinvoices" />
           <NavigationPropertyBinding Path="TransactionCurrency_era_supplierpayments" Target="era_supplierpaymentses" />
           <NavigationPropertyBinding Path="TransactionCurrency_era_support" Target="era_supports" />
+          <NavigationPropertyBinding Path="TransactionCurrency_era_supportlimit" Target="era_supportlimits" />
           <NavigationPropertyBinding Path="TransactionCurrency_era_supportlineitem" Target="era_supportlineitems" />
           <NavigationPropertyBinding Path="transactioncurrency_expiredprocess" Target="expiredprocesses" />
           <NavigationPropertyBinding Path="TransactionCurrency_Fax" Target="faxes" />
